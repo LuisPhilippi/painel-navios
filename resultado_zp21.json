@@ -1,66 +1,6 @@
 {
-  "gerado_em": "2026-11-28T12:40:38.418132",
+  "gerado_em": "2026-11-28T20:43:18.679668",
   "navios": [
-    {
-      "navio": "COSCO SHIPPING MEXICO",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "28/11/2026",
-      "data_hora_iso": "2026-11-28T00:00:00",
-      "calado": "10,50/10,80",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
-      "navio": "RUNAWAY BAY",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "28/11/2026",
-      "data_hora_iso": "2026-11-28T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "BRASKARNE",
-      "posicao": null
-    },
-    {
-      "navio": "MSC AINO",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "28/11/2026",
-      "data_hora_iso": "2026-11-28T00:00:00",
-      "calado": "11,60/11,70",
-      "rota": "",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
-      "navio": "MERCOSUL SUAPE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "28/11/2026",
-      "data_hora_iso": "2026-11-28T00:00:00",
-      "calado": "8,46/9,22",
-      "rota": "Bacia 1",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
-    {
-      "navio": "BBC NAPLES",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "28/11/2026",
-      "data_hora_iso": "2026-11-28T00:00:00",
-      "calado": "4,60/5,30",
-      "rota": "",
-      "berco": "TEPORTI",
-      "posicao": null
-    },
-    {
-      "navio": "CETUS BOTTLENOSE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "28/11/2026",
-      "data_hora_iso": "2026-11-28T00:00:00",
-      "calado": "5,30/6,30",
-      "rota": "",
-      "berco": "BARRA DO RIO",
-      "posicao": null
-    },
     {
       "navio": "COSTA DIADEMA",
       "status": "ManobraPrevista",
@@ -82,16 +22,6 @@
       "posicao": null
     },
     {
-      "navio": "EMERALD",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "29/11/2026",
-      "data_hora_iso": "2026-11-29T00:00:00",
-      "calado": "3,30/7,10",
-      "rota": "",
-      "berco": "BRASKARNE",
-      "posicao": null
-    },
-    {
       "navio": "GARNET",
       "status": "ManobraPrevista",
       "data_hora_texto": "29/11/2026",
@@ -102,13 +32,33 @@
       "posicao": null
     },
     {
-      "navio": "MSC JEONGMIN",
+      "navio": "CETUS BOTTLENOSE",
       "status": "ManobraPrevista",
       "data_hora_texto": "29/11/2026",
       "data_hora_iso": "2026-11-29T00:00:00",
-      "calado": "10,50/11,40",
+      "calado": "5,30/6,30",
       "rota": "",
-      "berco": "JBS 4",
+      "berco": "BARRA DO RIO",
+      "posicao": null
+    },
+    {
+      "navio": "BBC NAPLES",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "29/11/2026",
+      "data_hora_iso": "2026-11-29T00:00:00",
+      "calado": "4,60/5,30",
+      "rota": "",
+      "berco": "TEPORTI",
+      "posicao": null
+    },
+    {
+      "navio": "EMERALD",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "29/11/2026",
+      "data_hora_iso": "2026-11-29T00:00:00",
+      "calado": "3,30/7,10",
+      "rota": "",
+      "berco": "BRASKARNE",
       "posicao": null
     },
     {
@@ -122,6 +72,16 @@
       "posicao": null
     },
     {
+      "navio": "MSC JEONGMIN",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "29/11/2026",
+      "data_hora_iso": "2026-11-29T00:00:00",
+      "calado": "10,50/11,40",
+      "rota": "",
+      "berco": "JBS 4",
+      "posicao": null
+    },
+    {
       "navio": "DANUBE",
       "status": "ManobraPrevista",
       "data_hora_texto": "29/11/2026",
@@ -132,23 +92,13 @@
       "posicao": null
     },
     {
-      "navio": "MSC MARIA LAURA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "29/11/2026",
-      "data_hora_iso": "2026-11-29T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE",
-      "posicao": null
-    },
-    {
       "navio": "LOG-IN RESILIENTE",
       "status": "ManobraPrevista",
       "data_hora_texto": "29/11/2026",
       "data_hora_iso": "2026-11-29T00:00:00",
       "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE",
+      "rota": "Bacia 1",
+      "berco": "PNAVE 02",
       "posicao": null
     },
     {
@@ -162,6 +112,16 @@
       "posicao": null
     },
     {
+      "navio": "MSC AINO",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "29/11/2026",
+      "data_hora_iso": "2026-11-29T00:00:00",
+      "calado": "9,60/9,65",
+      "rota": "Bacia 2",
+      "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
       "navio": "MSC INIYA V",
       "status": "ManobraPrevista",
       "data_hora_texto": "29/11/2026",
@@ -169,6 +129,16 @@
       "calado": "11,10 EK",
       "rota": "",
       "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "MSC ALBANY",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "29/11/2026",
+      "data_hora_iso": "2026-11-29T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE 03",
       "posicao": null
     },
     {
@@ -192,7 +162,7 @@
       "posicao": null
     },
     {
-      "navio": "MSC ALBANY",
+      "navio": "MSC MARIA LAURA",
       "status": "ManobraPrevista",
       "data_hora_texto": "30/11/2026",
       "data_hora_iso": "2026-11-30T00:00:00",
