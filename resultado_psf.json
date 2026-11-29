@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-11-29T09:48:21.492886",
+  "gerado_em": "2026-11-29T18:28:54.683783",
   "navios": [
     {
       "navio": "Cap San Tainaro",
@@ -8,10 +8,10 @@
       "data_chegada_texto": "27/11/2026 19:59",
       "data_chegada_iso": "2026-11-27T19:59:00",
       "manobra": "Entrada e Atracação",
-      "data_manobra": "29/11/2026 09:30",
-      "data_manobra_iso": "2026-11-29T09:30:00",
+      "data_manobra": "29/11/2026 15:45",
+      "data_manobra_iso": "2026-11-29T15:45:00",
       "berco": "BARRA 901",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -21,62 +21,10 @@
       "data_chegada_texto": "26/11/2026 07:29",
       "data_chegada_iso": "2026-11-26T07:29:00",
       "manobra": "Desatracação e Saída",
-      "data_manobra": "29/11/2026 09:30",
-      "data_manobra_iso": "2026-11-29T09:30:00",
+      "data_manobra": "29/11/2026 15:45",
+      "data_manobra_iso": "2026-11-29T15:45:00",
       "berco": "901 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Koszalin",
-      "imo": "9594236",
-      "agencia": "SEATRADE",
-      "data_chegada_texto": "21/11/2026 01:15",
-      "data_chegada_iso": "2026-11-21T01:15:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "29/11/2026 10:30",
-      "data_manobra_iso": "2026-11-29T10:30:00",
-      "berco": "300 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Valiant Topaz",
-      "imo": "9969728",
-      "agencia": "LITORAL",
-      "data_chegada_texto": "15/11/2026 07:42",
-      "data_chegada_iso": "2026-11-15T07:42:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "29/11/2026 11:00",
-      "data_manobra_iso": "2026-11-29T11:00:00",
-      "berco": "BARRA 201",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Tomini Harmony",
-      "imo": "9718131",
-      "agencia": "SEATRADE",
-      "data_chegada_texto": "14/11/2026 16:50",
-      "data_chegada_iso": "2026-11-14T16:50:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "29/11/2026 11:00",
-      "data_manobra_iso": "2026-11-29T11:00:00",
-      "berco": "201 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Equinox Dream",
-      "imo": "9503964",
-      "agencia": "BPA",
-      "data_chegada_texto": "22/11/2026 01:36",
-      "data_chegada_iso": "2026-11-22T01:36:00",
-      "manobra": "Desatracação e Fundeio",
-      "data_manobra": "29/11/2026 17:15",
-      "data_manobra_iso": "2026-11-29T17:15:00",
-      "berco": "301 F3",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -128,6 +76,32 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "102",
+      "situacao": null,
+      "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Tomini Harmony",
+      "imo": "9718131",
+      "agencia": "SEATRADE",
+      "data_chegada_texto": "14/11/2026 16:50",
+      "data_chegada_iso": "2026-11-14T16:50:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "201",
+      "situacao": null,
+      "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Equinox Dream",
+      "imo": "9503964",
+      "agencia": "BPA",
+      "data_chegada_texto": "22/11/2026 01:36",
+      "data_chegada_iso": "2026-11-22T01:36:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "301",
       "situacao": null,
       "secao": "Navios Atracados"
     },
@@ -193,6 +167,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "TESC",
+      "situacao": null,
+      "secao": "Navios Fundeados (Barra)"
+    },
+    {
+      "navio": "Valiant Topaz",
+      "imo": "9969728",
+      "agencia": "LITORAL",
+      "data_chegada_texto": "15/11/2026 07:42",
+      "data_chegada_iso": "2026-11-15T07:42:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": null,
       "situacao": null,
       "secao": "Navios Fundeados (Barra)"
     },
