@@ -1,32 +1,6 @@
 {
-  "gerado_em": "2026-11-30T01:03:51.483016",
+  "gerado_em": "2026-11-30T10:59:34.753583",
   "navios": [
-    {
-      "navio": "Valiant Topaz",
-      "imo": "9969728",
-      "agencia": "LITORAL",
-      "data_chegada_texto": "15/11/2026 07:42",
-      "data_chegada_iso": "2026-11-15T07:42:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "30/11/2026 12:00",
-      "data_manobra_iso": "2026-11-30T12:00:00",
-      "berco": "BARRA 201",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Tomini Harmony",
-      "imo": "9718131",
-      "agencia": "SEATRADE",
-      "data_chegada_texto": "14/11/2026 16:50",
-      "data_chegada_iso": "2026-11-14T16:50:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "30/11/2026 12:00",
-      "data_manobra_iso": "2026-11-30T12:00:00",
-      "berco": "201 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
     {
       "navio": "Equinox Dream",
       "imo": "9503964",
@@ -44,14 +18,14 @@
       "navio": "Santa Ines",
       "imo": "9444845",
       "agencia": "LACHMANN",
-      "data_chegada_texto": "30/11/2026 10:00",
-      "data_chegada_iso": "2026-11-30T10:00:00",
+      "data_chegada_texto": "29/11/2026 23:00",
+      "data_chegada_iso": "2026-11-29T23:00:00",
       "manobra": "Entrada e Atracação",
       "data_manobra": "30/11/2026 16:15",
       "data_manobra_iso": "2026-11-30T16:15:00",
       "berco": "BARRA 901",
       "situacao": "A Confirmar",
-      "secao": "Navios Esperados"
+      "secao": "Movimentações"
     },
     {
       "navio": "Cap San Tainaro",
@@ -63,6 +37,32 @@
       "data_manobra": "30/11/2026 16:15",
       "data_manobra_iso": "2026-11-30T16:15:00",
       "berco": "901 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Tomini Harmony",
+      "imo": "9718131",
+      "agencia": "SEATRADE",
+      "data_chegada_texto": "14/11/2026 16:50",
+      "data_chegada_iso": "2026-11-14T16:50:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "30/11/2026 17:45",
+      "data_manobra_iso": "2026-11-30T17:45:00",
+      "berco": "201 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Valiant Topaz",
+      "imo": "9969728",
+      "agencia": "LITORAL",
+      "data_chegada_texto": "15/11/2026 07:42",
+      "data_chegada_iso": "2026-11-15T07:42:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "30/11/2026 18:00",
+      "data_manobra_iso": "2026-11-30T18:00:00",
+      "berco": "BARRA 201",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
