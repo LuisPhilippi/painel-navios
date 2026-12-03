@@ -1,74 +1,44 @@
 {
-  "gerado_em": "2026-12-02T13:30:50.204029",
+  "gerado_em": "2026-12-03T16:17:17.026545",
   "navios": [
     {
-      "navio": "LOG-IN POLARIS",
+      "navio": "NC BRUMA",
       "status": "ManobraPrevista",
-      "data_hora_texto": "02/12/2026",
-      "data_hora_iso": "2026-12-02T00:00:00",
-      "calado": "10,40/10,50",
-      "rota": "",
-      "berco": "PNAVE 01",
-      "posicao": null
-    },
-    {
-      "navio": "KOTA ELOK",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "02/12/2026",
-      "data_hora_iso": "2026-12-02T00:00:00",
-      "calado": "8,40/10,40",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
-      "navio": "CMA CGM PACIFIC",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "02/12/2026",
-      "data_hora_iso": "2026-12-02T00:00:00",
-      "calado": "10,60/11,30",
+      "data_hora_texto": "03/12/2026",
+      "data_hora_iso": "2026-12-03T00:00:00",
+      "calado": "10,30 EK",
       "rota": "Bacia 1",
-      "berco": "JBS 2",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
       "navio": "ANDROUSA",
       "status": "ManobraPrevista",
-      "data_hora_texto": "02/12/2026",
-      "data_hora_iso": "2026-12-02T00:00:00",
-      "calado": "9,20/9,60",
+      "data_hora_texto": "03/12/2026",
+      "data_hora_iso": "2026-12-03T00:00:00",
+      "calado": "8,40/9,40",
+      "rota": "Bacia 1",
+      "berco": "JBS 2",
+      "posicao": null
+    },
+    {
+      "navio": "CMA CGM GEORGE SAND",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "03/12/2026",
+      "data_hora_iso": "2026-12-03T00:00:00",
+      "calado": "10,30/10,60",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
     },
     {
-      "navio": "COSTA DIADEMA",
+      "navio": "LOG-IN JATOBÁ",
       "status": "ManobraPrevista",
-      "data_hora_texto": "02/12/2026",
-      "data_hora_iso": "2026-12-02T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS 4",
-      "posicao": null
-    },
-    {
-      "navio": "NC BRUMA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "02/12/2026",
-      "data_hora_iso": "2026-12-02T00:00:00",
-      "calado": "9,75/9,80",
-      "rota": "",
-      "berco": "JBS 1",
-      "posicao": null
-    },
-    {
-      "navio": "SANTA INES",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "02/12/2026",
-      "data_hora_iso": "2026-12-02T00:00:00",
-      "calado": "10,30/10,50",
-      "rota": "",
-      "berco": "JBS 4",
+      "data_hora_texto": "03/12/2026",
+      "data_hora_iso": "2026-12-03T00:00:00",
+      "calado": "9,30/9,40",
+      "rota": "Bacia 1",
+      "berco": "PNAVE 01",
       "posicao": null
     },
     {
@@ -77,102 +47,32 @@
       "data_hora_texto": "03/12/2026",
       "data_hora_iso": "2026-12-03T00:00:00",
       "calado": "9,00 EK",
-      "rota": "",
-      "berco": "JBS",
-      "posicao": null
-    },
-    {
-      "navio": "CETUS BOTTLENOSE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "03/12/2026",
-      "data_hora_iso": "2026-12-03T00:00:00",
-      "calado": "3,10/5,10",
-      "rota": "",
-      "berco": "BARRA DO RIO",
-      "posicao": null
-    },
-    {
-      "navio": "DIQUE FLUTUANTE DOCKSHORE I",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "03/12/2026",
-      "data_hora_iso": "2026-12-03T00:00:00",
-      "calado": "2,20 EK",
-      "rota": "",
-      "berco": "BRASIL SUL",
-      "posicao": null
-    },
-    {
-      "navio": "BBC NAPLES",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "03/12/2026",
-      "data_hora_iso": "2026-12-03T00:00:00",
-      "calado": "4,60/5,30",
-      "rota": "",
-      "berco": "TEPORTI",
-      "posicao": null
-    },
-    {
-      "navio": "CMA CGM GEORGE SAND",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "03/12/2026",
-      "data_hora_iso": "2026-12-03T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS",
-      "posicao": null
-    },
-    {
-      "navio": "COSTA RICA EXPRESS",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "03/12/2026",
-      "data_hora_iso": "2026-12-03T00:00:00",
-      "calado": "10,30/10,70",
-      "rota": "",
-      "berco": "JBS",
-      "posicao": null
-    },
-    {
-      "navio": "DANUBE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "03/12/2026",
-      "data_hora_iso": "2026-12-03T00:00:00",
-      "calado": "11,70 EK",
-      "rota": "",
-      "berco": "JBS",
-      "posicao": null
-    },
-    {
-      "navio": "STELLAR ONTARIO",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "03/12/2026",
-      "data_hora_iso": "2026-12-03T00:00:00",
-      "calado": "3,30/5,46",
-      "rota": "",
-      "berco": "TEPORTI",
+      "rota": "Bacia 1",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
       "navio": "ONE AMAZON",
       "status": "ManobraPrevista",
-      "data_hora_texto": "03/12/2026",
-      "data_hora_iso": "2026-12-03T00:00:00",
-      "calado": "TBC",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
-      "navio": "LOG-IN JATOBÁ",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "03/12/2026",
-      "data_hora_iso": "2026-12-03T00:00:00",
+      "data_hora_texto": "04/12/2026",
+      "data_hora_iso": "2026-12-04T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "PNAVE",
+      "berco": "PNAVE 02",
       "posicao": null
     },
     {
-      "navio": "LE HAVRE",
+      "navio": "MAERSK CHACHAI",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "04/12/2026",
+      "data_hora_iso": "2026-12-04T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "MSC DOMITILLE",
       "status": "ManobraPrevista",
       "data_hora_texto": "04/12/2026",
       "data_hora_iso": "2026-12-04T00:00:00",
@@ -187,18 +87,18 @@
       "data_hora_texto": "04/12/2026",
       "data_hora_iso": "2026-12-04T00:00:00",
       "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE 01",
+      "rota": "Bacia 2",
+      "berco": "PNAVE 03",
       "posicao": null
     },
     {
-      "navio": "MAERSK CHACHAI",
+      "navio": "BBC NAPLES",
       "status": "ManobraPrevista",
       "data_hora_texto": "04/12/2026",
       "data_hora_iso": "2026-12-04T00:00:00",
-      "calado": "TBC",
+      "calado": "7,15/7,40",
       "rota": "",
-      "berco": "JBS",
+      "berco": "TEPORTI",
       "posicao": null
     },
     {
@@ -209,6 +109,16 @@
       "calado": "11,50 EK",
       "rota": "",
       "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "STELLAR ONTARIO",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "04/12/2026",
+      "data_hora_iso": "2026-12-04T00:00:00",
+      "calado": "3,30/5,46",
+      "rota": "",
+      "berco": "TEPORTI",
       "posicao": null
     },
     {
@@ -232,7 +142,7 @@
       "posicao": null
     },
     {
-      "navio": "MSC DOMITILLE",
+      "navio": "LE HAVRE",
       "status": "ManobraPrevista",
       "data_hora_texto": "05/12/2026",
       "data_hora_iso": "2026-12-05T00:00:00",
@@ -272,13 +182,13 @@
       "posicao": null
     },
     {
-      "navio": "MARIA H",
+      "navio": "SANTA CATARINA EXPRESS",
       "status": "ManobraPrevista",
-      "data_hora_texto": "09/12/2026",
-      "data_hora_iso": "2026-12-09T00:00:00",
+      "data_hora_texto": "11/12/2026",
+      "data_hora_iso": "2026-12-11T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "JBS",
+      "berco": "PNAVE",
       "posicao": null
     },
     {
@@ -289,6 +199,26 @@
       "calado": "TBC",
       "rota": "",
       "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "MARIA H",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "18/12/2026",
+      "data_hora_iso": "2026-12-18T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "DIQUE FLUTUANTE DOCKSHORE I",
+      "status": "Atracado",
+      "data_hora_texto": "02/12/2026 - 12:30",
+      "data_hora_iso": "2026-12-02T12:30:00",
+      "calado": null,
+      "rota": "",
+      "berco": "BRASIL SUL",
       "posicao": null
     },
     {
