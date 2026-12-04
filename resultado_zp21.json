@@ -1,86 +1,6 @@
 {
-  "gerado_em": "2026-12-04T09:05:20.280970",
+  "gerado_em": "2026-12-04T18:40:17.543198",
   "navios": [
-    {
-      "navio": "LOG-IN JATOBÁ",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "04/12/2026",
-      "data_hora_iso": "2026-12-04T00:00:00",
-      "calado": "8,00/8,40",
-      "rota": "Bacia 1",
-      "berco": "PNAVE 01",
-      "posicao": null
-    },
-    {
-      "navio": "BRASILIA HIGHWAY",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "04/12/2026",
-      "data_hora_iso": "2026-12-04T00:00:00",
-      "calado": "8,64 EK",
-      "rota": "",
-      "berco": "JBS 4",
-      "posicao": null
-    },
-    {
-      "navio": "CMA CGM GEORGE SAND",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "04/12/2026",
-      "data_hora_iso": "2026-12-04T00:00:00",
-      "calado": "10,30/10,60",
-      "rota": "Bacia 2",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "BBC NAPLES",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "04/12/2026",
-      "data_hora_iso": "2026-12-04T00:00:00",
-      "calado": "7,30/7,50",
-      "rota": "",
-      "berco": "TEPORTI",
-      "posicao": null
-    },
-    {
-      "navio": "SAO PAULO EXPRESS",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "04/12/2026",
-      "data_hora_iso": "2026-12-04T00:00:00",
-      "calado": "11,43/11,45",
-      "rota": "",
-      "berco": "PNAVE 01",
-      "posicao": null
-    },
-    {
-      "navio": "MSC DOMITILLE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "04/12/2026",
-      "data_hora_iso": "2026-12-04T00:00:00",
-      "calado": "9,20/10,50",
-      "rota": "Bacia 2",
-      "berco": "JBS 4",
-      "posicao": null
-    },
-    {
-      "navio": "ONE AMAZON",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "04/12/2026",
-      "data_hora_iso": "2026-12-04T00:00:00",
-      "calado": "11,40 MAX",
-      "rota": "",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
-    {
-      "navio": "MAERSK CHACHAI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "04/12/2026",
-      "data_hora_iso": "2026-12-04T00:00:00",
-      "calado": "11,38/11,40",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
     {
       "navio": "EMERALD",
       "status": "ManobraPrevista",
@@ -94,11 +14,21 @@
     {
       "navio": "SANTORINI",
       "status": "ManobraPrevista",
-      "data_hora_texto": "05/12/2026",
-      "data_hora_iso": "2026-12-05T00:00:00",
+      "data_hora_texto": "04/12/2026",
+      "data_hora_iso": "2026-12-04T00:00:00",
       "calado": "5,60 EK",
       "rota": "",
       "berco": "BRASKARNE",
+      "posicao": null
+    },
+    {
+      "navio": "MAERSK CHACHAI",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "04/12/2026",
+      "data_hora_iso": "2026-12-04T00:00:00",
+      "calado": "11,40 EK",
+      "rota": "",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
@@ -122,13 +52,13 @@
       "posicao": null
     },
     {
-      "navio": "LE HAVRE",
+      "navio": "SAO PAULO EXPRESS",
       "status": "ManobraPrevista",
       "data_hora_texto": "05/12/2026",
       "data_hora_iso": "2026-12-05T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "JBS",
+      "berco": "PNAVE",
       "posicao": null
     },
     {
@@ -139,6 +69,26 @@
       "calado": "3,30/5,46",
       "rota": "",
       "berco": "TEPORTI",
+      "posicao": null
+    },
+    {
+      "navio": "MSC DOMITILLE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "05/12/2026",
+      "data_hora_iso": "2026-12-05T00:00:00",
+      "calado": "9,20/10,50",
+      "rota": "",
+      "berco": "JBS 4",
+      "posicao": null
+    },
+    {
+      "navio": "LE HAVRE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "06/12/2026",
+      "data_hora_iso": "2026-12-06T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
@@ -169,6 +119,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "BRASKARNE",
+      "posicao": null
+    },
+    {
+      "navio": "FRAGATA JERÔNIMO DE ALBUQUERQUE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "09/12/2026",
+      "data_hora_iso": "2026-12-09T00:00:00",
+      "calado": "4,00 EK",
+      "rota": "",
+      "berco": "DELEMAR",
       "posicao": null
     },
     {
@@ -209,16 +169,6 @@
       "calado": null,
       "rota": "",
       "berco": "BRASIL SUL",
-      "posicao": null
-    },
-    {
-      "navio": "FRAGATA JERÔNIMO DE ALBUQUERQUE",
-      "status": "Atracado",
-      "data_hora_texto": "27/11/2026 - 18:14",
-      "data_hora_iso": "2026-11-27T18:14:00",
-      "calado": null,
-      "rota": "",
-      "berco": "DELEMAR",
       "posicao": null
     },
     {
