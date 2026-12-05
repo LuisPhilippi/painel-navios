@@ -1,45 +1,6 @@
 {
-  "gerado_em": "2026-12-05T01:30:39.970376",
+  "gerado_em": "2026-12-05T10:08:08.771849",
   "navios": [
-    {
-      "navio": "Wieland",
-      "imo": "9654464",
-      "agencia": "ROCHAMAR",
-      "data_chegada_texto": "03/12/2026 15:12",
-      "data_chegada_iso": "2026-12-03T15:12:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "05/12/2026 01:00",
-      "data_manobra_iso": "2026-12-05T01:00:00",
-      "berco": "901 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Maersk Venezia",
-      "imo": "9344681",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "04/12/2026 07:30",
-      "data_chegada_iso": "2026-12-04T07:30:00",
-      "manobra": "Suspender e Atracar",
-      "data_manobra": "05/12/2026 01:00",
-      "data_manobra_iso": "2026-12-05T01:00:00",
-      "berco": "F5 901",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Sloman Discoverer",
-      "imo": "9620669",
-      "agencia": "ORION",
-      "data_chegada_texto": "04/12/2026 14:53",
-      "data_chegada_iso": "2026-12-04T14:53:00",
-      "manobra": "Suspender e Atracar",
-      "data_manobra": "05/12/2026 05:30",
-      "data_manobra_iso": "2026-12-05T05:30:00",
-      "berco": "LJ Grande 901",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
     {
       "navio": "CMA CGM Veracruz",
       "imo": "9418377",
@@ -50,7 +11,7 @@
       "data_manobra": "05/12/2026 09:00",
       "data_manobra_iso": "2026-12-05T09:00:00",
       "berco": "902 BARRA",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -63,7 +24,7 @@
       "data_manobra": "05/12/2026 09:00",
       "data_manobra_iso": "2026-12-05T09:00:00",
       "berco": "302 F1",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -78,6 +39,19 @@
       "berco": "BARRA 902",
       "situacao": "A Confirmar",
       "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Sloman Discoverer",
+      "imo": "9620669",
+      "agencia": "ORION",
+      "data_chegada_texto": "04/12/2026 14:53",
+      "data_chegada_iso": "2026-12-04T14:53:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "05/12/2026 16:00",
+      "data_manobra_iso": "2026-12-05T16:00:00",
+      "berco": "901 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
     },
     {
       "navio": "Independent",
@@ -114,7 +88,20 @@
       "manobra": "Desatracação e Fundeio",
       "data_manobra": "05/12/2026 22:30",
       "data_manobra_iso": "2026-12-05T22:30:00",
-      "berco": "101",
+      "berco": "101 F3",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Maersk Venezia",
+      "imo": "9344681",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "04/12/2026 07:30",
+      "data_chegada_iso": "2026-12-04T07:30:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "05/12/2026 23:00",
+      "data_manobra_iso": "2026-12-05T23:00:00",
+      "berco": "901 BARRA",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
