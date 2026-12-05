@@ -1,52 +1,12 @@
 {
-  "gerado_em": "2026-12-05T10:08:00.807669",
+  "gerado_em": "2026-12-05T19:03:06.565244",
   "navios": [
-    {
-      "navio": "COSTA DIADEMA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "05/12/2026",
-      "data_hora_iso": "2026-12-05T00:00:00",
-      "calado": "8,50 EK",
-      "rota": "Bacia 2",
-      "berco": "JBS 4",
-      "posicao": null
-    },
-    {
-      "navio": "EVER FINE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "05/12/2026",
-      "data_hora_iso": "2026-12-05T00:00:00",
-      "calado": "11,25 EK",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
-    {
-      "navio": "STELLAR ONTARIO",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "05/12/2026",
-      "data_hora_iso": "2026-12-05T00:00:00",
-      "calado": "3,30/5,46",
-      "rota": "",
-      "berco": "TEPORTI",
-      "posicao": null
-    },
-    {
-      "navio": "SAO PAULO EXPRESS",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "05/12/2026",
-      "data_hora_iso": "2026-12-05T00:00:00",
-      "calado": "9,20/10,40",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 01",
-      "posicao": null
-    },
     {
       "navio": "MAERSK CHACHAI",
       "status": "ManobraPrevista",
       "data_hora_texto": "05/12/2026",
       "data_hora_iso": "2026-12-05T00:00:00",
-      "calado": "11,00 EK",
+      "calado": "10,90/11,00",
       "rota": "Bacia 1",
       "berco": "JBS 2",
       "posicao": null
@@ -56,9 +16,19 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "05/12/2026",
       "data_hora_iso": "2026-12-05T00:00:00",
-      "calado": "TBC",
+      "calado": "10,20/10,40",
       "rota": "",
       "berco": "PNAVE 01",
+      "posicao": null
+    },
+    {
+      "navio": "COSTA DIADEMA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "05/12/2026",
+      "data_hora_iso": "2026-12-05T00:00:00",
+      "calado": "8,50 EK",
+      "rota": "",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
@@ -66,7 +36,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "05/12/2026",
       "data_hora_iso": "2026-12-05T00:00:00",
-      "calado": "10,85/10,90",
+      "calado": "11,00 EK",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
@@ -76,9 +46,19 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "05/12/2026",
       "data_hora_iso": "2026-12-05T00:00:00",
-      "calado": "9,20/10,50",
+      "calado": "9,30/10,70",
       "rota": "",
       "berco": "JBS 4",
+      "posicao": null
+    },
+    {
+      "navio": "EVER FINE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "06/12/2026",
+      "data_hora_iso": "2026-12-06T00:00:00",
+      "calado": "10,50 EK",
+      "rota": "",
+      "berco": "PNAVE 02",
       "posicao": null
     },
     {
@@ -92,13 +72,13 @@
       "posicao": null
     },
     {
-      "navio": "NC BRISA",
+      "navio": "STELLAR ONTARIO",
       "status": "ManobraPrevista",
       "data_hora_texto": "06/12/2026",
       "data_hora_iso": "2026-12-06T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "JBS 4",
+      "berco": "TEPORTI",
       "posicao": null
     },
     {
@@ -109,6 +89,26 @@
       "calado": "TBC",
       "rota": "",
       "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "MSC CAROLINA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "06/12/2026",
+      "data_hora_iso": "2026-12-06T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS 2",
+      "posicao": null
+    },
+    {
+      "navio": "NC BRISA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "07/12/2026",
+      "data_hora_iso": "2026-12-07T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
