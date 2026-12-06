@@ -1,19 +1,6 @@
 {
-  "gerado_em": "2026-12-06T01:27:07.291451",
+  "gerado_em": "2026-12-06T09:50:45.309938",
   "navios": [
-    {
-      "navio": "San Francisca",
-      "imo": "9698654",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "05/12/2026 19:59",
-      "data_chegada_iso": "2026-12-05T19:59:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "05/12/2026 20:00",
-      "data_manobra_iso": "2026-12-05T20:00:00",
-      "berco": "BARRA 901",
-      "situacao": "Em Andamento",
-      "secao": "Movimentações"
-    },
     {
       "navio": "Maersk San Vincent",
       "imo": "9717228",
@@ -44,14 +31,14 @@
       "navio": "Kypros Loyalty",
       "imo": "9717424",
       "agencia": "LITORAL",
-      "data_chegada_texto": "06/12/2026 03:00",
-      "data_chegada_iso": "2026-12-06T03:00:00",
+      "data_chegada_texto": "06/12/2026 02:36",
+      "data_chegada_iso": "2026-12-06T02:36:00",
       "manobra": "Entrada e Atracação",
       "data_manobra": "06/12/2026 11:45",
       "data_manobra_iso": "2026-12-06T11:45:00",
       "berco": "BARRA TGSC",
       "situacao": "A Confirmar",
-      "secao": "Navios Esperados"
+      "secao": "Movimentações"
     },
     {
       "navio": "Barcaça N09",
@@ -104,6 +91,19 @@
       "berco": "101 F3",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
+    },
+    {
+      "navio": "San Francisca",
+      "imo": "9698654",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "05/12/2026 19:59",
+      "data_chegada_iso": "2026-12-05T19:59:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "901",
+      "situacao": null,
+      "secao": "Navios Atracados"
     },
     {
       "navio": "Berge Rysy",
@@ -257,7 +257,7 @@
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
-      "berco": null,
+      "berco": "SFS",
       "situacao": null,
       "secao": "Navios Fundeados (Barra)"
     },
@@ -275,6 +275,19 @@
       "secao": "Navios Fundeados (Barra)"
     },
     {
+      "navio": "Maersk Luz",
+      "imo": "9526904",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "04/12/2026 22:30",
+      "data_chegada_iso": "2026-12-04T22:30:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Fundeados (Barra)"
+    },
+    {
       "navio": "Panopi",
       "imo": "9554183",
       "agencia": "ALPHAMAR",
@@ -283,48 +296,9 @@
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
-      "berco": "SFS",
+      "berco": "TESC",
       "situacao": null,
       "secao": "Navios Fundeados (Barra)"
-    },
-    {
-      "navio": "Kai Rui",
-      "imo": "9229623",
-      "agencia": "ZPORT AGENCIA",
-      "data_chegada_texto": "05/12/2026 10:00",
-      "data_chegada_iso": "2026-12-05T10:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "Maersk Luz",
-      "imo": "9526904",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "05/12/2026 14:00",
-      "data_chegada_iso": "2026-12-05T14:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "Orfa",
-      "imo": "9663099",
-      "agencia": "CARGONAVE",
-      "data_chegada_texto": "05/12/2026 15:00",
-      "data_chegada_iso": "2026-12-05T15:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
     },
     {
       "navio": "Pedro Alvares Cabral",
@@ -405,6 +379,19 @@
       "secao": "Navios Esperados"
     },
     {
+      "navio": "Kai Rui",
+      "imo": "9229623",
+      "agencia": "ZPORT AGENCIA",
+      "data_chegada_texto": "08/12/2026 15:00",
+      "data_chegada_iso": "2026-12-08T15:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
       "navio": "One Maxim",
       "imo": "9424936",
       "agencia": "UNIMAR",
@@ -479,6 +466,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Orfa",
+      "imo": "9663099",
+      "agencia": "CARGONAVE",
+      "data_chegada_texto": "10/12/2026 11:00",
+      "data_chegada_iso": "2026-12-10T11:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
       "situacao": null,
       "secao": "Navios Esperados"
     },
@@ -596,6 +596,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Federal SW",
+      "imo": "9443815",
+      "agencia": "ZPORT AGENCIA",
+      "data_chegada_texto": "13/12/2026 11:00",
+      "data_chegada_iso": "2026-12-13T11:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
       "situacao": null,
       "secao": "Navios Esperados"
     },
@@ -756,6 +769,19 @@
       "secao": "Navios Esperados"
     },
     {
+      "navio": "Ultra Ocelot",
+      "imo": "9871191",
+      "agencia": "ALPHAMAR",
+      "data_chegada_texto": "21/12/2026 11:00",
+      "data_chegada_iso": "2026-12-21T11:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
       "navio": "Pax Mundi",
       "imo": "9690509",
       "agencia": "WILSON SONS",
@@ -769,7 +795,7 @@
       "secao": "Navios Esperados"
     },
     {
-      "navio": "ATLANTIC SAMURAI",
+      "navio": "Atlantic Samurai",
       "imo": "9783980",
       "agencia": "LITORAL",
       "data_chegada_texto": "23/12/2026 00:00",
@@ -777,7 +803,7 @@
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
-      "berco": null,
+      "berco": "SFS",
       "situacao": null,
       "secao": "Navios Esperados"
     },

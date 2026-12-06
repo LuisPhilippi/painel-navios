@@ -1,12 +1,12 @@
 {
-  "gerado_em": "2026-12-06T01:27:01.288267",
+  "gerado_em": "2026-12-06T09:50:38.165345",
   "navios": [
     {
       "navio": "EVER FINE",
       "status": "ManobraPrevista",
       "data_hora_texto": "06/12/2026",
       "data_hora_iso": "2026-12-06T00:00:00",
-      "calado": "10,50 EK",
+      "calado": "9,20/10,10",
       "rota": "",
       "berco": "PNAVE 02",
       "posicao": null
@@ -46,7 +46,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "06/12/2026",
       "data_hora_iso": "2026-12-06T00:00:00",
-      "calado": "TBC",
+      "calado": "9,10/9,80",
       "rota": "Bacia 2",
       "berco": "JBS 4",
       "posicao": null
@@ -56,7 +56,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "06/12/2026",
       "data_hora_iso": "2026-12-06T00:00:00",
-      "calado": "10,70/11,00",
+      "calado": "10,80/11,00",
       "rota": "Bacia 2",
       "berco": "PNAVE 01",
       "posicao": null
