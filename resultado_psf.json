@@ -1,45 +1,6 @@
 {
-  "gerado_em": "2026-12-06T09:50:45.309938",
+  "gerado_em": "2026-12-06T18:29:54.491313",
   "navios": [
-    {
-      "navio": "Maersk San Vincent",
-      "imo": "9717228",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "02/12/2026 19:36",
-      "data_chegada_iso": "2026-12-02T19:36:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "06/12/2026 09:00",
-      "data_manobra_iso": "2026-12-06T09:00:00",
-      "berco": "BARRA 902",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "GSL Ningbo",
-      "imo": "9256482",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "05/12/2026 11:31",
-      "data_chegada_iso": "2026-12-05T11:31:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "06/12/2026 09:00",
-      "data_manobra_iso": "2026-12-06T09:00:00",
-      "berco": "902 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Kypros Loyalty",
-      "imo": "9717424",
-      "agencia": "LITORAL",
-      "data_chegada_texto": "06/12/2026 02:36",
-      "data_chegada_iso": "2026-12-06T02:36:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "06/12/2026 11:45",
-      "data_manobra_iso": "2026-12-06T11:45:00",
-      "berco": "BARRA TGSC",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
     {
       "navio": "Barcaça N09",
       "imo": "9326005",
@@ -50,6 +11,32 @@
       "data_manobra": "06/12/2026 19:00",
       "data_manobra_iso": "2026-12-06T19:00:00",
       "berco": "F4 (P2) BARRA",
+      "situacao": "Confirmado",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Maersk Luz",
+      "imo": "9526904",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "04/12/2026 22:30",
+      "data_chegada_iso": "2026-12-04T22:30:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "06/12/2026 21:00",
+      "data_manobra_iso": "2026-12-06T21:00:00",
+      "berco": "BARRA 901",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "San Francisca",
+      "imo": "9698654",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "05/12/2026 19:59",
+      "data_chegada_iso": "2026-12-05T19:59:00",
+      "manobra": "Desatracação e Fundeio",
+      "data_manobra": "06/12/2026 21:00",
+      "data_manobra_iso": "2026-12-06T21:00:00",
+      "berco": "901 F5",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
@@ -93,17 +80,56 @@
       "secao": "Movimentações"
     },
     {
-      "navio": "San Francisca",
-      "imo": "9698654",
+      "navio": "Cosco Shipping Uruguay",
+      "imo": "9945851",
+      "agencia": "UNIMAR",
+      "data_chegada_texto": "07/12/2026 06:00",
+      "data_chegada_iso": "2026-12-07T06:00:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "07/12/2026 10:00",
+      "data_manobra_iso": "2026-12-07T10:00:00",
+      "berco": "BARRA 902",
+      "situacao": "A Confirmar",
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Maersk San Vincent",
+      "imo": "9717228",
       "agencia": "LACHMANN",
-      "data_chegada_texto": "05/12/2026 19:59",
-      "data_chegada_iso": "2026-12-05T19:59:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "901",
-      "situacao": null,
-      "secao": "Navios Atracados"
+      "data_chegada_texto": "02/12/2026 19:36",
+      "data_chegada_iso": "2026-12-02T19:36:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "07/12/2026 10:00",
+      "data_manobra_iso": "2026-12-07T10:00:00",
+      "berco": "902 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Federal Tyne",
+      "imo": "9658903",
+      "agencia": "CARGONAVE",
+      "data_chegada_texto": "20/11/2026 06:18",
+      "data_chegada_iso": "2026-11-20T06:18:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "07/12/2026 12:30",
+      "data_manobra_iso": "2026-12-07T12:30:00",
+      "berco": "BARRA 102",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Lowlands Muze",
+      "imo": "9970210",
+      "agencia": "SEATRADE",
+      "data_chegada_texto": "28/11/2026 21:12",
+      "data_chegada_iso": "2026-11-28T21:12:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "07/12/2026 12:30",
+      "data_manobra_iso": "2026-12-07T12:30:00",
+      "berco": "301 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
     },
     {
       "navio": "Berge Rysy",
@@ -132,19 +158,6 @@
       "secao": "Navios Atracados"
     },
     {
-      "navio": "Lowlands Muze",
-      "imo": "9970210",
-      "agencia": "SEATRADE",
-      "data_chegada_texto": "28/11/2026 21:12",
-      "data_chegada_iso": "2026-11-28T21:12:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "301",
-      "situacao": null,
-      "secao": "Navios Atracados"
-    },
-    {
       "navio": "Independent",
       "imo": "9762895",
       "agencia": "WILSON SONS",
@@ -154,6 +167,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "302",
+      "situacao": null,
+      "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Kypros Loyalty",
+      "imo": "9717424",
+      "agencia": "LITORAL",
+      "data_chegada_texto": "06/12/2026 02:36",
+      "data_chegada_iso": "2026-12-06T02:36:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "TGSC",
       "situacao": null,
       "secao": "Navios Atracados"
     },
@@ -169,19 +195,6 @@
       "berco": "F4 (P1)",
       "situacao": null,
       "secao": "Navios Fundeados (Internos)"
-    },
-    {
-      "navio": "Federal Tyne",
-      "imo": "9658903",
-      "agencia": "CARGONAVE",
-      "data_chegada_texto": "20/11/2026 06:18",
-      "data_chegada_iso": "2026-11-20T06:18:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": null,
-      "situacao": null,
-      "secao": "Navios Fundeados (Barra)"
     },
     {
       "navio": "Star Pisces",
@@ -275,19 +288,6 @@
       "secao": "Navios Fundeados (Barra)"
     },
     {
-      "navio": "Maersk Luz",
-      "imo": "9526904",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "04/12/2026 22:30",
-      "data_chegada_iso": "2026-12-04T22:30:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Fundeados (Barra)"
-    },
-    {
       "navio": "Panopi",
       "imo": "9554183",
       "agencia": "ALPHAMAR",
@@ -319,19 +319,6 @@
       "agencia": "WILSON SONS",
       "data_chegada_texto": "06/12/2026 19:00",
       "data_chegada_iso": "2026-12-06T19:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "Cosco Shipping Uruguay",
-      "imo": "9945851",
-      "agencia": "UNIMAR",
-      "data_chegada_texto": "07/12/2026 06:00",
-      "data_chegada_iso": "2026-12-07T06:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
