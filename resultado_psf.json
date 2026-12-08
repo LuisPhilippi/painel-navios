@@ -1,32 +1,6 @@
 {
-  "gerado_em": "2026-12-07T23:32:48.729916",
+  "gerado_em": "2026-12-08T09:42:52.697607",
   "navios": [
-    {
-      "navio": "Federal Tyne",
-      "imo": "9658903",
-      "agencia": "CARGONAVE",
-      "data_chegada_texto": "20/11/2026 06:18",
-      "data_chegada_iso": "2026-11-20T06:18:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "08/12/2026 00:00",
-      "data_manobra_iso": "2026-12-08T00:00:00",
-      "berco": "BARRA 102",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Lowlands Muze",
-      "imo": "9970210",
-      "agencia": "SEATRADE",
-      "data_chegada_texto": "28/11/2026 21:12",
-      "data_chegada_iso": "2026-11-28T21:12:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "08/12/2026 00:00",
-      "data_manobra_iso": "2026-12-08T00:00:00",
-      "berco": "301 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
     {
       "navio": "Maersk Luz",
       "imo": "9526904",
@@ -37,7 +11,20 @@
       "data_manobra": "08/12/2026 06:30",
       "data_manobra_iso": "2026-12-08T06:30:00",
       "berco": "901 BARRA",
-      "situacao": "A Confirmar",
+      "situacao": "Em Andamento",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Lowlands Muze",
+      "imo": "9970210",
+      "agencia": "SEATRADE",
+      "data_chegada_texto": "28/11/2026 21:12",
+      "data_chegada_iso": "2026-11-28T21:12:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "08/12/2026 06:30",
+      "data_manobra_iso": "2026-12-08T06:30:00",
+      "berco": "301 BARRA",
+      "situacao": "Em Andamento",
       "secao": "Movimentações"
     },
     {
@@ -115,6 +102,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "101",
+      "situacao": null,
+      "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Federal Tyne",
+      "imo": "9658903",
+      "agencia": "CARGONAVE",
+      "data_chegada_texto": "20/11/2026 06:18",
+      "data_chegada_iso": "2026-11-20T06:18:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "102",
       "situacao": null,
       "secao": "Navios Atracados"
     },
@@ -735,6 +735,19 @@
       "agencia": "WILSON SONS",
       "data_chegada_texto": "18/12/2026 11:00",
       "data_chegada_iso": "2026-12-18T11:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Cape Kortia",
+      "imo": "9727613",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "20/12/2026 12:00",
+      "data_chegada_iso": "2026-12-20T12:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
