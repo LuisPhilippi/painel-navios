@@ -1,16 +1,6 @@
 {
-  "gerado_em": "2026-12-09T22:00:39.400882",
+  "gerado_em": "2026-12-10T10:17:41.013684",
   "navios": [
-    {
-      "navio": "GREEN PARK",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "09/12/2026",
-      "data_hora_iso": "2026-12-09T00:00:00",
-      "calado": "10,50/10,70",
-      "rota": "Bacia 1",
-      "berco": "JBS 1",
-      "posicao": null
-    },
     {
       "navio": "COSCO SHIPPING URUGUAY",
       "status": "ManobraPrevista",
@@ -32,6 +22,16 @@
       "posicao": null
     },
     {
+      "navio": "BALSA Z MAX XX + C TORMENTA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "10/12/2026",
+      "data_hora_iso": "2026-12-10T00:00:00",
+      "calado": "3,00 EK",
+      "rota": "",
+      "berco": "SEATRIUM",
+      "posicao": null
+    },
+    {
       "navio": "HYUNDAI FAITH",
       "status": "ManobraPrevista",
       "data_hora_texto": "10/12/2026",
@@ -46,7 +46,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "10/12/2026",
       "data_hora_iso": "2026-12-10T00:00:00",
-      "calado": "TBC",
+      "calado": "8,80/9,20",
       "rota": "Bacia 1",
       "berco": "PNAVE 01",
       "posicao": null
@@ -54,9 +54,9 @@
     {
       "navio": "MAERSK LOTA",
       "status": "ManobraPrevista",
-      "data_hora_texto": "10/12/2026",
-      "data_hora_iso": "2026-12-10T00:00:00",
-      "calado": "TBC",
+      "data_hora_texto": "11/12/2026",
+      "data_hora_iso": "2026-12-11T00:00:00",
+      "calado": "11,45/11,50",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
@@ -64,21 +64,11 @@
     {
       "navio": "MSC UNIFIC VI",
       "status": "ManobraPrevista",
-      "data_hora_texto": "10/12/2026",
-      "data_hora_iso": "2026-12-10T00:00:00",
+      "data_hora_texto": "11/12/2026",
+      "data_hora_iso": "2026-12-11T00:00:00",
       "calado": "10,50 EK",
       "rota": "",
       "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "CMA CGM LISA MARIE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "11/12/2026",
-      "data_hora_iso": "2026-12-11T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE",
       "posicao": null
     },
     {
@@ -87,6 +77,16 @@
       "data_hora_texto": "11/12/2026",
       "data_hora_iso": "2026-12-11T00:00:00",
       "calado": "11,30/11,40",
+      "rota": "",
+      "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "CMA CGM LISA MARIE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "11/12/2026",
+      "data_hora_iso": "2026-12-11T00:00:00",
+      "calado": "11,32/11,36",
       "rota": "",
       "berco": "PNAVE",
       "posicao": null
@@ -162,6 +162,16 @@
       "posicao": null
     },
     {
+      "navio": "BBC VOLGA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "13/12/2026",
+      "data_hora_iso": "2026-12-13T00:00:00",
+      "calado": "4,20/6,10",
+      "rota": "",
+      "berco": "TEPORTI",
+      "posicao": null
+    },
+    {
       "navio": "LOG-IN JATOBÁ",
       "status": "ManobraPrevista",
       "data_hora_texto": "13/12/2026",
@@ -199,6 +209,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "BBC WASHINGTON",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "15/12/2026",
+      "data_hora_iso": "2026-12-15T00:00:00",
+      "calado": "4,20/5,70",
+      "rota": "",
+      "berco": "BARRA DO RIO",
       "posicao": null
     },
     {
