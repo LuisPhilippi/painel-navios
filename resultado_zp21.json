@@ -1,26 +1,6 @@
 {
-  "gerado_em": "2026-12-11T04:06:42.088268",
+  "gerado_em": "2026-12-11T21:41:25.522153",
   "navios": [
-    {
-      "navio": "MAERSK LOTA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "11/12/2026",
-      "data_hora_iso": "2026-12-11T00:00:00",
-      "calado": "11,45/11,50",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "MSC UNIFIC VI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "11/12/2026",
-      "data_hora_iso": "2026-12-11T00:00:00",
-      "calado": "10,40 EK",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
     {
       "navio": "HAM 316",
       "status": "ManobraPrevista",
@@ -32,43 +12,23 @@
       "posicao": null
     },
     {
-      "navio": "LOG-IN EXPERIENCE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "11/12/2026",
-      "data_hora_iso": "2026-12-11T00:00:00",
-      "calado": "7,20/8,60",
-      "rota": "",
-      "berco": "PNAVE 01",
-      "posicao": null
-    },
-    {
-      "navio": "CMA CGM SILVER",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "11/12/2026",
-      "data_hora_iso": "2026-12-11T00:00:00",
-      "calado": "10,70 EK",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 01",
-      "posicao": null
-    },
-    {
-      "navio": "COSCO SHIPPING URUGUAY",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "11/12/2026",
-      "data_hora_iso": "2026-12-11T00:00:00",
-      "calado": "10,10/10,60",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
-    {
       "navio": "GSL NINGBO",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "11/12/2026",
+      "data_hora_iso": "2026-12-11T00:00:00",
+      "calado": "8,10/9,20",
+      "rota": "",
+      "berco": "JBS 4",
+      "posicao": null
+    },
+    {
+      "navio": "MSC UNIFIC VI",
       "status": "ManobraPrevista",
       "data_hora_texto": "12/12/2026",
       "data_hora_iso": "2026-12-12T00:00:00",
-      "calado": "8,00/9,00",
-      "rota": "",
-      "berco": "JBS 4",
+      "calado": "11,20/11,30",
+      "rota": "Bacia 2",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
@@ -92,33 +52,23 @@
       "posicao": null
     },
     {
+      "navio": "COSCO SHIPPING URUGUAY",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "12/12/2026",
+      "data_hora_iso": "2026-12-12T00:00:00",
+      "calado": "10,10/10,60",
+      "rota": "Bacia 2",
+      "berco": "PNAVE 02",
+      "posicao": null
+    },
+    {
       "navio": "CMA CGM LISA MARIE",
       "status": "ManobraPrevista",
       "data_hora_texto": "12/12/2026",
       "data_hora_iso": "2026-12-12T00:00:00",
       "calado": "11,32/11,36",
-      "rota": "",
-      "berco": "PNAVE",
-      "posicao": null
-    },
-    {
-      "navio": "SANTORINI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "12/12/2026",
-      "data_hora_iso": "2026-12-12T00:00:00",
-      "calado": "5,70 EK",
-      "rota": "Bacia 1",
-      "berco": "BRASKARNE",
-      "posicao": null
-    },
-    {
-      "navio": "LE HAVRE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "12/12/2026",
-      "data_hora_iso": "2026-12-12T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS",
+      "rota": "Bacia 2",
+      "berco": "PNAVE 02",
       "posicao": null
     },
     {
@@ -128,11 +78,51 @@
       "data_hora_iso": "2026-12-12T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "JBS",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
-      "navio": "MSC MIGSAN",
+      "navio": "CMA CGM SILVER",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "13/12/2026",
+      "data_hora_iso": "2026-12-13T00:00:00",
+      "calado": "9,70/9,90",
+      "rota": "",
+      "berco": "PNAVE 01",
+      "posicao": null
+    },
+    {
+      "navio": "MSC RIKKU",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "13/12/2026",
+      "data_hora_iso": "2026-12-13T00:00:00",
+      "calado": "8,00/10,70",
+      "rota": "",
+      "berco": "PNAVE 01",
+      "posicao": null
+    },
+    {
+      "navio": "MSC URSULA VI",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "13/12/2026",
+      "data_hora_iso": "2026-12-13T00:00:00",
+      "calado": "7,00/9,40",
+      "rota": "",
+      "berco": "JBS 2",
+      "posicao": null
+    },
+    {
+      "navio": "SANTA CATARINA EXPRESS",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "13/12/2026",
+      "data_hora_iso": "2026-12-13T00:00:00",
+      "calado": "11,30/11,40",
+      "rota": "",
+      "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "LOG-IN JATOBÁ",
       "status": "ManobraPrevista",
       "data_hora_texto": "13/12/2026",
       "data_hora_iso": "2026-12-13T00:00:00",
@@ -148,57 +138,7 @@
       "data_hora_iso": "2026-12-13T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "JBS",
-      "posicao": null
-    },
-    {
-      "navio": "MSC RIKKU",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "13/12/2026",
-      "data_hora_iso": "2026-12-13T00:00:00",
-      "calado": "8,00/10,70",
-      "rota": "",
-      "berco": "PNAVE",
-      "posicao": null
-    },
-    {
-      "navio": "SANTA CATARINA EXPRESS",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "13/12/2026",
-      "data_hora_iso": "2026-12-13T00:00:00",
-      "calado": "11,30/11,40",
-      "rota": "",
-      "berco": "PNAVE",
-      "posicao": null
-    },
-    {
-      "navio": "BBC VOLGA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "13/12/2026",
-      "data_hora_iso": "2026-12-13T00:00:00",
-      "calado": "4,20/6,10",
-      "rota": "",
-      "berco": "TEPORTI",
-      "posicao": null
-    },
-    {
-      "navio": "LOG-IN JATOBÁ",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "13/12/2026",
-      "data_hora_iso": "2026-12-13T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE",
-      "posicao": null
-    },
-    {
-      "navio": "MSC URSULA VI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "13/12/2026",
-      "data_hora_iso": "2026-12-13T00:00:00",
-      "calado": "7,00/9,40",
-      "rota": "",
-      "berco": "JBS",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
@@ -212,6 +152,16 @@
       "posicao": null
     },
     {
+      "navio": "SANTORINI",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "14/12/2026",
+      "data_hora_iso": "2026-12-14T00:00:00",
+      "calado": "5,70 EK",
+      "rota": "Bacia 1",
+      "berco": "BRASKARNE",
+      "posicao": null
+    },
+    {
       "navio": "FRAGATA JERÔNIMO DE ALBUQUERQUE",
       "status": "ManobraPrevista",
       "data_hora_texto": "14/12/2026",
@@ -219,6 +169,36 @@
       "calado": "4,00 EK",
       "rota": "",
       "berco": "DELEMAR",
+      "posicao": null
+    },
+    {
+      "navio": "MSC MIGSAN",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "14/12/2026",
+      "data_hora_iso": "2026-12-14T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "LE HAVRE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "14/12/2026",
+      "data_hora_iso": "2026-12-14T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "BBC VOLGA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "14/12/2026",
+      "data_hora_iso": "2026-12-14T00:00:00",
+      "calado": "4,20/6,10",
+      "rota": "",
+      "berco": "TEPORTI",
       "posicao": null
     },
     {
