@@ -1,45 +1,6 @@
 {
-  "gerado_em": "2026-12-11T21:41:31.759638",
+  "gerado_em": "2026-12-12T11:42:13.638019",
   "navios": [
-    {
-      "navio": "Mercosul Fortaleza",
-      "imo": "9784661",
-      "agencia": "UNIMAR",
-      "data_chegada_texto": "11/12/2026 09:46",
-      "data_chegada_iso": "2026-12-11T09:46:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "11/12/2026 18:00",
-      "data_manobra_iso": "2026-12-11T18:00:00",
-      "berco": "BARRA 902",
-      "situacao": "Em Andamento",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Cap San Tainaro",
-      "imo": "9633965",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "09/12/2026 19:14",
-      "data_chegada_iso": "2026-12-09T19:14:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "11/12/2026 18:00",
-      "data_manobra_iso": "2026-12-11T18:00:00",
-      "berco": "902 BARRA",
-      "situacao": "Em Andamento",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Petrel Arrow",
-      "imo": "9607083",
-      "agencia": "SEATRADE",
-      "data_chegada_texto": "03/12/2026 12:06",
-      "data_chegada_iso": "2026-12-03T12:06:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "11/12/2026 22:00",
-      "data_manobra_iso": "2026-12-11T22:00:00",
-      "berco": "BARRA 301",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
     {
       "navio": "Nordcheetah",
       "imo": "9673630",
@@ -50,7 +11,7 @@
       "data_manobra": "12/12/2026 08:00",
       "data_manobra_iso": "2026-12-12T08:00:00",
       "berco": "BARRA 901",
-      "situacao": "A Confirmar",
+      "situacao": "Em Andamento",
       "secao": "Movimentações"
     },
     {
@@ -63,21 +24,21 @@
       "data_manobra": "12/12/2026 08:00",
       "data_manobra_iso": "2026-12-12T08:00:00",
       "berco": "901 BARRA",
-      "situacao": "A Confirmar",
+      "situacao": "Em Andamento",
       "secao": "Movimentações"
     },
     {
-      "navio": "Maersk Eunapolis",
-      "imo": "9964510",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "12/12/2026 12:00",
-      "data_chegada_iso": "2026-12-12T12:00:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "12/12/2026 12:00",
-      "data_manobra_iso": "2026-12-12T12:00:00",
-      "berco": "BARRA 902",
+      "navio": "Mercosul Fortaleza",
+      "imo": "9784661",
+      "agencia": "UNIMAR",
+      "data_chegada_texto": "11/12/2026 09:46",
+      "data_chegada_iso": "2026-12-11T09:46:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "12/12/2026 13:00",
+      "data_manobra_iso": "2026-12-12T13:00:00",
+      "berco": "902 BARRA",
       "situacao": "A Confirmar",
-      "secao": "Navios Esperados"
+      "secao": "Movimentações"
     },
     {
       "navio": "Barcaça N12",
@@ -86,8 +47,8 @@
       "data_chegada_texto": "09/12/2026 01:19",
       "data_chegada_iso": "2026-12-09T01:19:00",
       "manobra": "Desatracação e Saída",
-      "data_manobra": "12/12/2026 15:30",
-      "data_manobra_iso": "2026-12-12T15:30:00",
+      "data_manobra": "12/12/2026 15:00",
+      "data_manobra_iso": "2026-12-12T15:00:00",
       "berco": "302 BARRA",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
@@ -104,6 +65,19 @@
       "berco": "BARRA 302",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
+    },
+    {
+      "navio": "Maersk Eunapolis",
+      "imo": "9964510",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "12/12/2026 12:00",
+      "data_chegada_iso": "2026-12-12T12:00:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "12/12/2026 17:00",
+      "data_manobra_iso": "2026-12-12T17:00:00",
+      "berco": "BARRA 902",
+      "situacao": "A Confirmar",
+      "secao": "Navios Esperados"
     },
     {
       "navio": "Fernão de Magalhães",
@@ -167,6 +141,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "201",
+      "situacao": null,
+      "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Petrel Arrow",
+      "imo": "9607083",
+      "agencia": "SEATRADE",
+      "data_chegada_texto": "03/12/2026 12:06",
+      "data_chegada_iso": "2026-12-03T12:06:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "301",
       "situacao": null,
       "secao": "Navios Atracados"
     },

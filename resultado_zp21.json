@@ -1,56 +1,6 @@
 {
-  "gerado_em": "2026-12-11T21:41:25.522153",
+  "gerado_em": "2026-12-12T11:42:07.752108",
   "navios": [
-    {
-      "navio": "HAM 316",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "11/12/2026",
-      "data_hora_iso": "2026-12-11T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS 1",
-      "posicao": null
-    },
-    {
-      "navio": "GSL NINGBO",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "11/12/2026",
-      "data_hora_iso": "2026-12-11T00:00:00",
-      "calado": "8,10/9,20",
-      "rota": "",
-      "berco": "JBS 4",
-      "posicao": null
-    },
-    {
-      "navio": "MSC UNIFIC VI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "12/12/2026",
-      "data_hora_iso": "2026-12-12T00:00:00",
-      "calado": "11,20/11,30",
-      "rota": "Bacia 2",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "MSC MAGNUM VII",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "12/12/2026",
-      "data_hora_iso": "2026-12-12T00:00:00",
-      "calado": "9,90/10,40",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "COSTA DIADEMA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "12/12/2026",
-      "data_hora_iso": "2026-12-12T00:00:00",
-      "calado": "8,50 EK",
-      "rota": "Bacia 2",
-      "berco": "JBS 4",
-      "posicao": null
-    },
     {
       "navio": "COSCO SHIPPING URUGUAY",
       "status": "ManobraPrevista",
@@ -72,13 +22,33 @@
       "posicao": null
     },
     {
+      "navio": "COSTA DIADEMA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "12/12/2026",
+      "data_hora_iso": "2026-12-12T00:00:00",
+      "calado": "8,50 EK",
+      "rota": "",
+      "berco": "JBS 4",
+      "posicao": null
+    },
+    {
       "navio": "AS SABINE",
       "status": "ManobraPrevista",
       "data_hora_texto": "12/12/2026",
       "data_hora_iso": "2026-12-12T00:00:00",
-      "calado": "TBC",
+      "calado": "5,10/7,20",
       "rota": "",
       "berco": "JBS 4",
+      "posicao": null
+    },
+    {
+      "navio": "MSC MAGNUM VII",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "13/12/2026",
+      "data_hora_iso": "2026-12-13T00:00:00",
+      "calado": "9,90/10,40",
+      "rota": "Bacia 2",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
@@ -96,7 +66,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "13/12/2026",
       "data_hora_iso": "2026-12-13T00:00:00",
-      "calado": "8,00/10,70",
+      "calado": "8,00/10,50",
       "rota": "",
       "berco": "PNAVE 01",
       "posicao": null
@@ -136,7 +106,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "13/12/2026",
       "data_hora_iso": "2026-12-13T00:00:00",
-      "calado": "TBC",
+      "calado": "10,45/11,05",
       "rota": "",
       "berco": "JBS 4",
       "posicao": null
