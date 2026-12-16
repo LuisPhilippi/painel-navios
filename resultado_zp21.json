@@ -1,64 +1,44 @@
 {
-  "gerado_em": "2026-12-16T13:56:36.709546",
+  "gerado_em": "2026-12-16T22:04:13.294534",
   "navios": [
     {
       "navio": "LOG-IN EVOLUTION",
       "status": "ManobraPrevista",
       "data_hora_texto": "16/12/2026",
       "data_hora_iso": "2026-12-16T00:00:00",
-      "calado": "7,50/8,80",
-      "rota": "Bacia 1",
+      "calado": "7,70/9,35",
+      "rota": "",
       "berco": "PNAVE 01",
-      "posicao": null
-    },
-    {
-      "navio": "SAO PAULO EXPRESS",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "16/12/2026",
-      "data_hora_iso": "2026-12-16T00:00:00",
-      "calado": "11,00 EK",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 02",
       "posicao": null
     },
     {
       "navio": "COSCO MALAYSIA",
       "status": "ManobraPrevista",
-      "data_hora_texto": "16/12/2026",
-      "data_hora_iso": "2026-12-16T00:00:00",
-      "calado": "10,90/11,10",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 02",
+      "data_hora_texto": "17/12/2026",
+      "data_hora_iso": "2026-12-17T00:00:00",
+      "calado": "9,60/9,90",
+      "rota": "",
+      "berco": "PNAVE 03",
       "posicao": null
     },
     {
-      "navio": "COSTA DIADEMA",
+      "navio": "JAZAN",
       "status": "ManobraPrevista",
-      "data_hora_texto": "16/12/2026",
-      "data_hora_iso": "2026-12-16T00:00:00",
-      "calado": "TBC",
+      "data_hora_texto": "17/12/2026",
+      "data_hora_iso": "2026-12-17T00:00:00",
+      "calado": "10,40/10,70",
       "rota": "",
-      "berco": "JBS 4",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
       "navio": "MSC AMALFI",
       "status": "ManobraPrevista",
-      "data_hora_texto": "16/12/2026",
-      "data_hora_iso": "2026-12-16T00:00:00",
-      "calado": "9,70/10,00",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 01",
-      "posicao": null
-    },
-    {
-      "navio": "BBC WASHINGTON",
-      "status": "ManobraPrevista",
       "data_hora_texto": "17/12/2026",
       "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "4,20/5,70",
-      "rota": "",
-      "berco": "BARRA DO RIO",
+      "calado": "9,70/10,00",
+      "rota": "Bacia 2",
+      "berco": "PNAVE 03",
       "posicao": null
     },
     {
@@ -72,23 +52,43 @@
       "posicao": null
     },
     {
+      "navio": "BBC WASHINGTON",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "17/12/2026",
+      "data_hora_iso": "2026-12-17T00:00:00",
+      "calado": "4,20/5,70",
+      "rota": "",
+      "berco": "BARRA DO RIO",
+      "posicao": null
+    },
+    {
       "navio": "HAPPY DELTA",
       "status": "ManobraPrevista",
       "data_hora_texto": "17/12/2026",
       "data_hora_iso": "2026-12-17T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "PNAVE",
+      "berco": "PNAVE 01",
       "posicao": null
     },
     {
-      "navio": "JAZAN",
+      "navio": "LE HAVRE",
       "status": "ManobraPrevista",
       "data_hora_texto": "17/12/2026",
       "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "10,40/10,70",
-      "rota": "",
-      "berco": "JBS",
+      "calado": "TBC",
+      "rota": "Bacia 2",
+      "berco": "JBS 4",
+      "posicao": null
+    },
+    {
+      "navio": "LOG-IN RESILIENTE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "17/12/2026",
+      "data_hora_iso": "2026-12-17T00:00:00",
+      "calado": "TBC",
+      "rota": "Bacia 1",
+      "berco": "PNAVE 02",
       "posicao": null
     },
     {
@@ -112,26 +112,6 @@
       "posicao": null
     },
     {
-      "navio": "LE HAVRE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "17/12/2026",
-      "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "LOG-IN RESILIENTE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "17/12/2026",
-      "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE",
-      "posicao": null
-    },
-    {
       "navio": "MAERSK PANGANI",
       "status": "ManobraPrevista",
       "data_hora_texto": "18/12/2026",
@@ -148,7 +128,7 @@
       "data_hora_iso": "2026-12-18T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "JBS",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
@@ -179,6 +159,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "COSTA DIADEMA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "19/12/2026",
+      "data_hora_iso": "2026-12-19T00:00:00",
+      "calado": "TBC",
+      "rota": "Bacia 2",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
@@ -269,6 +259,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "SANTA CATARINA EXPRESS",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "26/12/2026",
+      "data_hora_iso": "2026-12-26T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE",
       "posicao": null
     },
     {
