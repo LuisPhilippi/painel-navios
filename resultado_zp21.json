@@ -1,36 +1,6 @@
 {
-  "gerado_em": "2026-12-16T02:46:53.936985",
+  "gerado_em": "2026-12-16T13:56:36.709546",
   "navios": [
-    {
-      "navio": "COSTA DIADEMA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "16/12/2026",
-      "data_hora_iso": "2026-12-16T00:00:00",
-      "calado": "8,50 EK",
-      "rota": "Bacia 2",
-      "berco": "JBS 4",
-      "posicao": null
-    },
-    {
-      "navio": "MSC MIGSAN",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "16/12/2026",
-      "data_hora_iso": "2026-12-16T00:00:00",
-      "calado": "10,50/11,00",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 01",
-      "posicao": null
-    },
-    {
-      "navio": "CMA CGM MISSISSIPPI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "16/12/2026",
-      "data_hora_iso": "2026-12-16T00:00:00",
-      "calado": "10,35/11,25",
-      "rota": "Bacia 2",
-      "berco": "JBS 2",
-      "posicao": null
-    },
     {
       "navio": "LOG-IN EVOLUTION",
       "status": "ManobraPrevista",
@@ -52,16 +22,6 @@
       "posicao": null
     },
     {
-      "navio": "FRAGATA JERÔNIMO DE ALBUQUERQUE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "16/12/2026",
-      "data_hora_iso": "2026-12-16T00:00:00",
-      "calado": "4,00 EK",
-      "rota": "",
-      "berco": "BRASIL SUL",
-      "posicao": null
-    },
-    {
       "navio": "COSCO MALAYSIA",
       "status": "ManobraPrevista",
       "data_hora_texto": "16/12/2026",
@@ -72,23 +32,23 @@
       "posicao": null
     },
     {
-      "navio": "MSC AMALFI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "16/12/2026",
-      "data_hora_iso": "2026-12-16T00:00:00",
-      "calado": "TBC",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 01",
-      "posicao": null
-    },
-    {
-      "navio": "LE HAVRE",
+      "navio": "COSTA DIADEMA",
       "status": "ManobraPrevista",
       "data_hora_texto": "16/12/2026",
       "data_hora_iso": "2026-12-16T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "JBS 2",
+      "berco": "JBS 4",
+      "posicao": null
+    },
+    {
+      "navio": "MSC AMALFI",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "16/12/2026",
+      "data_hora_iso": "2026-12-16T00:00:00",
+      "calado": "9,70/10,00",
+      "rota": "Bacia 2",
+      "berco": "PNAVE 01",
       "posicao": null
     },
     {
@@ -99,6 +59,16 @@
       "calado": "4,20/5,70",
       "rota": "",
       "berco": "BARRA DO RIO",
+      "posicao": null
+    },
+    {
+      "navio": "FRAGATA JERÔNIMO DE ALBUQUERQUE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "17/12/2026",
+      "data_hora_iso": "2026-12-17T00:00:00",
+      "calado": "4,00 EK",
+      "rota": "",
+      "berco": "BRASIL SUL",
       "posicao": null
     },
     {
@@ -139,6 +109,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "BRASKARNE",
+      "posicao": null
+    },
+    {
+      "navio": "LE HAVRE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "17/12/2026",
+      "data_hora_iso": "2026-12-17T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS 2",
       "posicao": null
     },
     {

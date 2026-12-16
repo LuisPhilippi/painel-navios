@@ -1,32 +1,6 @@
 {
-  "gerado_em": "2026-12-16T02:47:00.314730",
+  "gerado_em": "2026-12-16T13:56:46.644376",
   "navios": [
-    {
-      "navio": "Amis Wealth",
-      "imo": "9897896",
-      "agencia": "LITORAL",
-      "data_chegada_texto": "04/12/2026 15:35",
-      "data_chegada_iso": "2026-12-04T15:35:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "16/12/2026 05:45",
-      "data_manobra_iso": "2026-12-16T05:45:00",
-      "berco": "BARRA 101",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Nikos",
-      "imo": "9588512",
-      "agencia": "BPA",
-      "data_chegada_texto": "01/12/2026 07:36",
-      "data_chegada_iso": "2026-12-01T07:36:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "16/12/2026 05:45",
-      "data_manobra_iso": "2026-12-16T05:45:00",
-      "berco": "101 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
     {
       "navio": "ONE Magnificence",
       "imo": "9424900",
@@ -37,7 +11,7 @@
       "data_manobra": "16/12/2026 10:30",
       "data_manobra_iso": "2026-12-16T10:30:00",
       "berco": "BARRA 902",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -50,33 +24,7 @@
       "data_manobra": "16/12/2026 10:30",
       "data_manobra_iso": "2026-12-16T10:30:00",
       "berco": "902 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Jamaica Bay",
-      "imo": "9610717",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "10/12/2026 19:00",
-      "data_chegada_iso": "2026-12-10T19:00:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "16/12/2026 14:30",
-      "data_manobra_iso": "2026-12-16T14:30:00",
-      "berco": "302 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Federal SW",
-      "imo": "9443815",
-      "agencia": "ZPORT AGENCIA",
-      "data_chegada_texto": "14/12/2026 14:18",
-      "data_chegada_iso": "2026-12-14T14:18:00",
-      "manobra": "Entrada e Fundeio",
-      "data_manobra": "16/12/2026 15:00",
-      "data_manobra_iso": "2026-12-16T15:00:00",
-      "berco": "BARRA F5",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -86,8 +34,8 @@
       "data_chegada_texto": "16/12/2026 10:00",
       "data_chegada_iso": "2026-12-16T10:00:00",
       "manobra": "Entrada e Atracação",
-      "data_manobra": "16/12/2026 17:00",
-      "data_manobra_iso": "2026-12-16T17:00:00",
+      "data_manobra": "16/12/2026 14:00",
+      "data_manobra_iso": "2026-12-16T14:00:00",
       "berco": "BARRA 901",
       "situacao": "A Confirmar",
       "secao": "Navios Esperados"
@@ -99,9 +47,48 @@
       "data_chegada_texto": "14/12/2026 16:48",
       "data_chegada_iso": "2026-12-14T16:48:00",
       "manobra": "Desatracação e Saída",
-      "data_manobra": "16/12/2026 17:00",
-      "data_manobra_iso": "2026-12-16T17:00:00",
+      "data_manobra": "16/12/2026 14:00",
+      "data_manobra_iso": "2026-12-16T14:00:00",
       "berco": "901 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Jamaica Bay",
+      "imo": "9610717",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "10/12/2026 19:00",
+      "data_chegada_iso": "2026-12-10T19:00:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "16/12/2026 17:30",
+      "data_manobra_iso": "2026-12-16T17:30:00",
+      "berco": "302 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Amis Wealth",
+      "imo": "9897896",
+      "agencia": "LITORAL",
+      "data_chegada_texto": "04/12/2026 15:35",
+      "data_chegada_iso": "2026-12-04T15:35:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "16/12/2026 19:15",
+      "data_manobra_iso": "2026-12-16T19:15:00",
+      "berco": "BARRA 101",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Nikos",
+      "imo": "9588512",
+      "agencia": "BPA",
+      "data_chegada_texto": "01/12/2026 07:36",
+      "data_chegada_iso": "2026-12-01T07:36:00",
+      "manobra": "Desatracação e Fundeio",
+      "data_manobra": "16/12/2026 19:15",
+      "data_manobra_iso": "2026-12-16T19:15:00",
+      "berco": "101 F3",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
@@ -184,6 +171,19 @@
       "secao": "Navios Fundeados (Barra)"
     },
     {
+      "navio": "Federal SW",
+      "imo": "9443815",
+      "agencia": "ZPORT AGENCIA",
+      "data_chegada_texto": "14/12/2026 14:18",
+      "data_chegada_iso": "2026-12-14T14:18:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": null,
+      "situacao": null,
+      "secao": "Navios Fundeados (Barra)"
+    },
+    {
       "navio": "Spar Indus",
       "imo": "9734991",
       "agencia": "SEATRADE",
@@ -226,27 +226,27 @@
       "navio": "San Francisca",
       "imo": "9698654",
       "agencia": "LACHMANN",
-      "data_chegada_texto": "16/12/2026 02:25",
-      "data_chegada_iso": "2026-12-16T02:25:00",
+      "data_chegada_texto": "16/12/2026 03:06",
+      "data_chegada_iso": "2026-12-16T03:06:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "ITAPOÁ",
       "situacao": null,
-      "secao": "Navios Esperados"
+      "secao": "Navios Fundeados (Barra)"
     },
     {
       "navio": "Kona Trader",
       "imo": "9374208",
       "agencia": "CARGONAVE",
-      "data_chegada_texto": "16/12/2026 06:00",
-      "data_chegada_iso": "2026-12-16T06:00:00",
+      "data_chegada_texto": "16/12/2026 06:20",
+      "data_chegada_iso": "2026-12-16T06:20:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "TESC",
       "situacao": null,
-      "secao": "Navios Esperados"
+      "secao": "Navios Fundeados (Barra)"
     },
     {
       "navio": "Birch Arrow",
