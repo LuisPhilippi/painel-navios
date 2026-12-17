@@ -1,45 +1,6 @@
 {
-  "gerado_em": "2026-12-17T09:31:37.628079",
+  "gerado_em": "2026-12-17T16:16:04.595121",
   "navios": [
-    {
-      "navio": "Bartolomeu Dias",
-      "imo": "9625384",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "17/12/2026 03:00",
-      "data_chegada_iso": "2026-12-17T03:00:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "17/12/2026 07:00",
-      "data_manobra_iso": "2026-12-17T07:00:00",
-      "berco": "BARRA 902",
-      "situacao": "Confirmado",
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "ONE Magnificence",
-      "imo": "9424900",
-      "agencia": "UNIMAR",
-      "data_chegada_texto": "15/12/2026 14:20",
-      "data_chegada_iso": "2026-12-15T14:20:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "17/12/2026 07:00",
-      "data_manobra_iso": "2026-12-17T07:00:00",
-      "berco": "902 BARRA",
-      "situacao": "Confirmado",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Pio Grande",
-      "imo": "9647863",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "15/12/2026 14:00",
-      "data_chegada_iso": "2026-12-15T14:00:00",
-      "manobra": "Entrada e Fundeio",
-      "data_manobra": "17/12/2026 08:30",
-      "data_manobra_iso": "2026-12-17T08:30:00",
-      "berco": "BARRA LJ Grande",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
     {
       "navio": "Amis Wealth",
       "imo": "9897896",
@@ -50,7 +11,7 @@
       "data_manobra": "17/12/2026 13:15",
       "data_manobra_iso": "2026-12-17T13:15:00",
       "berco": "BARRA 101",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -63,20 +24,7 @@
       "data_manobra": "17/12/2026 13:15",
       "data_manobra_iso": "2026-12-17T13:15:00",
       "berco": "101 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Maersk Labrea",
-      "imo": "9527063",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "16/12/2026 13:55",
-      "data_chegada_iso": "2026-12-16T13:55:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "17/12/2026 13:45",
-      "data_manobra_iso": "2026-12-17T13:45:00",
-      "berco": "901 BARRA",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -104,6 +52,32 @@
       "berco": "BARRA 901",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
+    },
+    {
+      "navio": "Maersk Labrea",
+      "imo": "9527063",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "16/12/2026 13:55",
+      "data_chegada_iso": "2026-12-16T13:55:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "17/12/2026 17:30",
+      "data_manobra_iso": "2026-12-17T17:30:00",
+      "berco": "901 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Bartolomeu Dias",
+      "imo": "9625384",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "17/12/2026 07:04",
+      "data_chegada_iso": "2026-12-17T07:04:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "902",
+      "situacao": null,
+      "secao": "Navios Atracados"
     },
     {
       "navio": "Delight Diva",
@@ -156,6 +130,19 @@
       "berco": "301",
       "situacao": null,
       "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Pio Grande",
+      "imo": "9647863",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "15/12/2026 14:00",
+      "data_chegada_iso": "2026-12-15T14:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "LJ Grande",
+      "situacao": null,
+      "secao": "Navios Fundeados (Internos)"
     },
     {
       "navio": "Barcaça N10",

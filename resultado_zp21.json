@@ -1,46 +1,6 @@
 {
-  "gerado_em": "2026-12-17T09:31:31.602742",
+  "gerado_em": "2026-12-17T16:15:58.606324",
   "navios": [
-    {
-      "navio": "COSCO MALAYSIA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "17/12/2026",
-      "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "9,60/9,90",
-      "rota": "",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
-      "navio": "JAZAN",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "17/12/2026",
-      "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "10,40/10,70",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "MSC AMALFI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "17/12/2026",
-      "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "9,70/10,00",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
-      "navio": "FRAGATA JERÔNIMO DE ALBUQUERQUE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "17/12/2026",
-      "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "4,00 EK",
-      "rota": "",
-      "berco": "BRASIL SUL",
-      "posicao": null
-    },
     {
       "navio": "BBC WASHINGTON",
       "status": "ManobraPrevista",
@@ -66,7 +26,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "17/12/2026",
       "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "TBC",
+      "calado": "9,90/10,40",
       "rota": "Bacia 2",
       "berco": "JBS 4",
       "posicao": null
@@ -99,6 +59,36 @@
       "calado": "TBC",
       "rota": "",
       "berco": "BRASKARNE",
+      "posicao": null
+    },
+    {
+      "navio": "JAZAN",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "18/12/2026",
+      "data_hora_iso": "2026-12-18T00:00:00",
+      "calado": "10,90/11,00",
+      "rota": "Bacia 2",
+      "berco": "JBS 2",
+      "posicao": null
+    },
+    {
+      "navio": "COSCO SHIPPING PERU",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "18/12/2026",
+      "data_hora_iso": "2026-12-18T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "MSC AMALFI",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "18/12/2026",
+      "data_hora_iso": "2026-12-18T00:00:00",
+      "calado": "11,30 EK",
+      "rota": "",
+      "berco": "PNAVE 03",
       "posicao": null
     },
     {
@@ -262,14 +252,14 @@
       "posicao": null
     },
     {
-      "navio": "COSCO SHIPPING PERU",
-      "status": "Fundeado",
-      "data_hora_texto": "16/12/2026 - 20:11",
-      "data_hora_iso": "2026-12-16T20:11:00",
-      "calado": "TBC",
+      "navio": "FRAGATA JERÔNIMO DE ALBUQUERQUE",
+      "status": "Atracado",
+      "data_hora_texto": "17/12/2026 - 13:14",
+      "data_hora_iso": "2026-12-17T13:14:00",
+      "calado": null,
       "rota": "",
-      "berco": null,
-      "posicao": "26 44,69 S / 048 26,65 W"
+      "berco": "BRASIL SUL",
+      "posicao": null
     },
     {
       "navio": "DIQUE FLUTUANTE DOCKSHORE I",
