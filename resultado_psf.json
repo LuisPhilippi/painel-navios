@@ -1,58 +1,6 @@
 {
-  "gerado_em": "2026-12-17T02:59:51.589093",
+  "gerado_em": "2026-12-17T09:31:37.628079",
   "navios": [
-    {
-      "navio": "Cape Agulhas",
-      "imo": "1096226",
-      "agencia": "SEATRADE",
-      "data_chegada_texto": "16/12/2026 23:58",
-      "data_chegada_iso": "2026-12-16T23:58:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "17/12/2026 00:00",
-      "data_manobra_iso": "2026-12-17T00:00:00",
-      "berco": "BARRA 300",
-      "situacao": "Em Andamento",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Kona Trader",
-      "imo": "9374208",
-      "agencia": "CARGONAVE",
-      "data_chegada_texto": "16/12/2026 06:20",
-      "data_chegada_iso": "2026-12-16T06:20:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "17/12/2026 02:15",
-      "data_manobra_iso": "2026-12-17T02:15:00",
-      "berco": "BARRA 301",
-      "situacao": "Confirmado",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Amis Wealth",
-      "imo": "9897896",
-      "agencia": "LITORAL",
-      "data_chegada_texto": "04/12/2026 15:35",
-      "data_chegada_iso": "2026-12-04T15:35:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "17/12/2026 06:30",
-      "data_manobra_iso": "2026-12-17T06:30:00",
-      "berco": "BARRA 101",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Nikos",
-      "imo": "9588512",
-      "agencia": "BPA",
-      "data_chegada_texto": "01/12/2026 07:36",
-      "data_chegada_iso": "2026-12-01T07:36:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "17/12/2026 06:30",
-      "data_manobra_iso": "2026-12-17T06:30:00",
-      "berco": "101 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
     {
       "navio": "Bartolomeu Dias",
       "imo": "9625384",
@@ -63,7 +11,7 @@
       "data_manobra": "17/12/2026 07:00",
       "data_manobra_iso": "2026-12-17T07:00:00",
       "berco": "BARRA 902",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Navios Esperados"
     },
     {
@@ -76,7 +24,7 @@
       "data_manobra": "17/12/2026 07:00",
       "data_manobra_iso": "2026-12-17T07:00:00",
       "berco": "902 BARRA",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -93,15 +41,28 @@
       "secao": "Movimentações"
     },
     {
-      "navio": "San Francisca",
-      "imo": "9698654",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "16/12/2026 03:06",
-      "data_chegada_iso": "2026-12-16T03:06:00",
+      "navio": "Amis Wealth",
+      "imo": "9897896",
+      "agencia": "LITORAL",
+      "data_chegada_texto": "04/12/2026 15:35",
+      "data_chegada_iso": "2026-12-04T15:35:00",
       "manobra": "Entrada e Atracação",
-      "data_manobra": "17/12/2026 13:45",
-      "data_manobra_iso": "2026-12-17T13:45:00",
-      "berco": "BARRA 901",
+      "data_manobra": "17/12/2026 13:15",
+      "data_manobra_iso": "2026-12-17T13:15:00",
+      "berco": "BARRA 101",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Nikos",
+      "imo": "9588512",
+      "agencia": "BPA",
+      "data_chegada_texto": "01/12/2026 07:36",
+      "data_chegada_iso": "2026-12-01T07:36:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "17/12/2026 13:15",
+      "data_manobra_iso": "2026-12-17T13:15:00",
+      "berco": "101 BARRA",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
@@ -132,6 +93,19 @@
       "secao": "Movimentações"
     },
     {
+      "navio": "San Francisca",
+      "imo": "9698654",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "16/12/2026 03:06",
+      "data_chegada_iso": "2026-12-16T03:06:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "17/12/2026 17:30",
+      "data_manobra_iso": "2026-12-17T17:30:00",
+      "berco": "BARRA 901",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
       "navio": "Delight Diva",
       "imo": "9959761",
       "agencia": "ZPORT AGENCIA",
@@ -154,6 +128,32 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "201",
+      "situacao": null,
+      "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Cape Agulhas",
+      "imo": "1096226",
+      "agencia": "SEATRADE",
+      "data_chegada_texto": "16/12/2026 23:58",
+      "data_chegada_iso": "2026-12-16T23:58:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "300",
+      "situacao": null,
+      "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Kona Trader",
+      "imo": "9374208",
+      "agencia": "CARGONAVE",
+      "data_chegada_texto": "16/12/2026 06:20",
+      "data_chegada_iso": "2026-12-16T06:20:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "301",
       "situacao": null,
       "secao": "Navios Atracados"
     },
