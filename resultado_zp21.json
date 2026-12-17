@@ -1,16 +1,6 @@
 {
-  "gerado_em": "2026-12-16T22:04:13.294534",
+  "gerado_em": "2026-12-17T02:59:45.316500",
   "navios": [
-    {
-      "navio": "LOG-IN EVOLUTION",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "16/12/2026",
-      "data_hora_iso": "2026-12-16T00:00:00",
-      "calado": "7,70/9,35",
-      "rota": "",
-      "berco": "PNAVE 01",
-      "posicao": null
-    },
     {
       "navio": "COSCO MALAYSIA",
       "status": "ManobraPrevista",
@@ -66,7 +56,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "17/12/2026",
       "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "TBC",
+      "calado": "6,60/7,10",
       "rota": "",
       "berco": "PNAVE 01",
       "posicao": null
@@ -86,7 +76,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "17/12/2026",
       "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "TBC",
+      "calado": "8,10/10,00",
       "rota": "Bacia 1",
       "berco": "PNAVE 02",
       "posicao": null
@@ -270,6 +260,16 @@
       "rota": "",
       "berco": "PNAVE",
       "posicao": null
+    },
+    {
+      "navio": "COSCO SHIPPING PERU",
+      "status": "Fundeado",
+      "data_hora_texto": "16/12/2026 - 20:11",
+      "data_hora_iso": "2026-12-16T20:11:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": null,
+      "posicao": "26 44,69 S / 048 26,65 W"
     },
     {
       "navio": "DIQUE FLUTUANTE DOCKSHORE I",

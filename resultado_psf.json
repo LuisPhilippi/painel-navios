@@ -1,18 +1,18 @@
 {
-  "gerado_em": "2026-12-16T22:04:19.515241",
+  "gerado_em": "2026-12-17T02:59:51.589093",
   "navios": [
     {
       "navio": "Cape Agulhas",
       "imo": "1096226",
       "agencia": "SEATRADE",
-      "data_chegada_texto": "16/12/2026 23:00",
-      "data_chegada_iso": "2026-12-16T23:00:00",
+      "data_chegada_texto": "16/12/2026 23:58",
+      "data_chegada_iso": "2026-12-16T23:58:00",
       "manobra": "Entrada e Atracação",
       "data_manobra": "17/12/2026 00:00",
       "data_manobra_iso": "2026-12-17T00:00:00",
       "berco": "BARRA 300",
-      "situacao": "A Confirmar",
-      "secao": "Navios Esperados"
+      "situacao": "Em Andamento",
+      "secao": "Movimentações"
     },
     {
       "navio": "Kona Trader",
@@ -24,7 +24,7 @@
       "data_manobra": "17/12/2026 02:15",
       "data_manobra_iso": "2026-12-17T02:15:00",
       "berco": "BARRA 301",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
