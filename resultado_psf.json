@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-18T00:11:33.432915",
+  "gerado_em": "2026-12-18T06:12:10.574348",
   "navios": [
     {
       "navio": "Delight Diva",
@@ -11,7 +11,7 @@
       "data_manobra": "18/12/2026 07:30",
       "data_manobra_iso": "2026-12-18T07:30:00",
       "berco": "102 BARRA",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -24,7 +24,7 @@
       "data_manobra": "18/12/2026 07:30",
       "data_manobra_iso": "2026-12-18T07:30:00",
       "berco": "F5 102",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -34,8 +34,8 @@
       "data_chegada_texto": "18/12/2026 06:00",
       "data_chegada_iso": "2026-12-18T06:00:00",
       "manobra": "Entrada e Atracação",
-      "data_manobra": "18/12/2026 08:00",
-      "data_manobra_iso": "2026-12-18T08:00:00",
+      "data_manobra": "18/12/2026 12:00",
+      "data_manobra_iso": "2026-12-18T12:00:00",
       "berco": "BARRA 902",
       "situacao": "A Confirmar",
       "secao": "Navios Esperados"
@@ -47,8 +47,8 @@
       "data_chegada_texto": "17/12/2026 07:04",
       "data_chegada_iso": "2026-12-17T07:04:00",
       "manobra": "Desatracação e Saída",
-      "data_manobra": "18/12/2026 08:00",
-      "data_manobra_iso": "2026-12-18T08:00:00",
+      "data_manobra": "18/12/2026 12:00",
+      "data_manobra_iso": "2026-12-18T12:00:00",
       "berco": "902 BARRA",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
@@ -60,8 +60,8 @@
       "data_chegada_texto": "15/12/2026 14:00",
       "data_chegada_iso": "2026-12-15T14:00:00",
       "manobra": "Suspender e Sair",
-      "data_manobra": "18/12/2026 12:00",
-      "data_manobra_iso": "2026-12-18T12:00:00",
+      "data_manobra": "18/12/2026 13:00",
+      "data_manobra_iso": "2026-12-18T13:00:00",
       "berco": "LJ Grande BARRA",
       "situacao": "A Confirmar",
       "secao": "Movimentações"

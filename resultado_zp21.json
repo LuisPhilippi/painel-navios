@@ -1,26 +1,6 @@
 {
-  "gerado_em": "2026-12-18T00:11:27.272572",
+  "gerado_em": "2026-12-18T06:12:04.382987",
   "navios": [
-    {
-      "navio": "SANTORINI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "17/12/2026",
-      "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "8,60/9,15",
-      "rota": "Bacia 1",
-      "berco": "BRASKARNE",
-      "posicao": null
-    },
-    {
-      "navio": "SILVER BREEZE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "17/12/2026",
-      "data_hora_iso": "2026-12-17T00:00:00",
-      "calado": "2,60/4,70",
-      "rota": "",
-      "berco": "BRASKARNE",
-      "posicao": null
-    },
     {
       "navio": "JAZAN",
       "status": "ManobraPrevista",
@@ -46,7 +26,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "18/12/2026",
       "data_hora_iso": "2026-12-18T00:00:00",
-      "calado": "TBC",
+      "calado": "9,70/11,10",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
@@ -76,7 +56,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "18/12/2026",
       "data_hora_iso": "2026-12-18T00:00:00",
-      "calado": "TBC",
+      "calado": "6,80/7,10",
       "rota": "Bacia 1",
       "berco": "PNAVE 01",
       "posicao": null
@@ -172,6 +152,16 @@
       "posicao": null
     },
     {
+      "navio": "SILVER BREEZE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "20/12/2026",
+      "data_hora_iso": "2026-12-20T00:00:00",
+      "calado": "TBC",
+      "rota": "Bacia 1",
+      "berco": "BRASKARNE",
+      "posicao": null
+    },
+    {
       "navio": "NC BREDA",
       "status": "ManobraPrevista",
       "data_hora_texto": "21/12/2026",
@@ -249,6 +239,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "INDUSTRIAL DART",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "26/12/2026",
+      "data_hora_iso": "2026-12-26T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "BARRA DO RIO",
       "posicao": null
     },
     {
