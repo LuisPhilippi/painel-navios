@@ -1,22 +1,12 @@
 {
-  "gerado_em": "2026-12-18T18:37:11.320154",
+  "gerado_em": "2026-12-18T22:37:54.618871",
   "navios": [
-    {
-      "navio": "HAPPY DELTA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "18/12/2026",
-      "data_hora_iso": "2026-12-18T00:00:00",
-      "calado": "6,80/7,20",
-      "rota": "Bacia 1",
-      "berco": "PNAVE 01",
-      "posicao": null
-    },
     {
       "navio": "LE HAVRE",
       "status": "ManobraPrevista",
       "data_hora_texto": "18/12/2026",
       "data_hora_iso": "2026-12-18T00:00:00",
-      "calado": "10,30/11,00",
+      "calado": "10,80/11,00",
       "rota": "",
       "berco": "PNAVE 02",
       "posicao": null
@@ -32,32 +22,22 @@
       "posicao": null
     },
     {
-      "navio": "TENO",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "19/12/2026",
-      "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "11,20 EK",
-      "rota": "Bacia 2",
-      "berco": "JBS 1",
-      "posicao": null
-    },
-    {
-      "navio": "COSCO SHIPPING PERU",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "19/12/2026",
-      "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "10,60 EK",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
       "navio": "MARIA H",
       "status": "ManobraPrevista",
       "data_hora_texto": "19/12/2026",
       "data_hora_iso": "2026-12-19T00:00:00",
       "calado": "9,60/10,80",
       "rota": "Bacia 2",
+      "berco": "JBS 2",
+      "posicao": null
+    },
+    {
+      "navio": "TENO",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "19/12/2026",
+      "data_hora_iso": "2026-12-19T00:00:00",
+      "calado": "11,20 EK",
+      "rota": "",
       "berco": "JBS 2",
       "posicao": null
     },
@@ -72,23 +52,23 @@
       "posicao": null
     },
     {
+      "navio": "COSCO SHIPPING PERU",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "19/12/2026",
+      "data_hora_iso": "2026-12-19T00:00:00",
+      "calado": "10,60 EK",
+      "rota": "Bacia 2",
+      "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
       "navio": "MSC LICIA X",
       "status": "ManobraPrevista",
       "data_hora_texto": "19/12/2026",
       "data_hora_iso": "2026-12-19T00:00:00",
       "calado": "11,50 EK",
       "rota": "",
-      "berco": "JBS",
-      "posicao": null
-    },
-    {
-      "navio": "ACASTOS",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "20/12/2026",
-      "data_hora_iso": "2026-12-20T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
@@ -106,7 +86,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "20/12/2026",
       "data_hora_iso": "2026-12-20T00:00:00",
-      "calado": "TBC",
+      "calado": "9,00 EK",
       "rota": "",
       "berco": "PNAVE",
       "posicao": null
@@ -129,6 +109,16 @@
       "calado": "TBC",
       "rota": "Bacia 1",
       "berco": "BRASKARNE",
+      "posicao": null
+    },
+    {
+      "navio": "ACASTOS",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "21/12/2026",
+      "data_hora_iso": "2026-12-21T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS",
       "posicao": null
     },
     {
