@@ -1,26 +1,6 @@
 {
-  "gerado_em": "2026-12-18T06:12:04.382987",
+  "gerado_em": "2026-12-18T13:37:27.931605",
   "navios": [
-    {
-      "navio": "JAZAN",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "18/12/2026",
-      "data_hora_iso": "2026-12-18T00:00:00",
-      "calado": "10,90/11,00",
-      "rota": "Bacia 2",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "MSC AMALFI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "18/12/2026",
-      "data_hora_iso": "2026-12-18T00:00:00",
-      "calado": "11,30 EK",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
     {
       "navio": "MARIA H",
       "status": "ManobraPrevista",
@@ -46,7 +26,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "18/12/2026",
       "data_hora_iso": "2026-12-18T00:00:00",
-      "calado": "TBC",
+      "calado": "10,40/8,60",
       "rota": "",
       "berco": "PNAVE 02",
       "posicao": null
@@ -66,9 +46,9 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "18/12/2026",
       "data_hora_iso": "2026-12-18T00:00:00",
-      "calado": "10,90/11,00",
+      "calado": "10,30/11,00",
       "rota": "",
-      "berco": "JBS 4",
+      "berco": "PNAVE 02",
       "posicao": null
     },
     {
@@ -86,7 +66,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "19/12/2026",
       "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "TBC",
+      "calado": "11,20 EK",
       "rota": "Bacia 2",
       "berco": "JBS 1",
       "posicao": null
@@ -106,7 +86,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "19/12/2026",
       "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "TBC",
+      "calado": "11,50 EK",
       "rota": "",
       "berco": "JBS",
       "posicao": null
@@ -246,6 +226,16 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "BARRA DO RIO",
+      "posicao": null
+    },
+    {
+      "navio": "UAL FORTITUDE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "29/12/2026",
+      "data_hora_iso": "2026-12-29T00:00:00",
       "calado": "TBC",
       "rota": "",
       "berco": "BARRA DO RIO",
