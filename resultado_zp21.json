@@ -1,36 +1,6 @@
 {
-  "gerado_em": "2026-12-19T13:49:28.843325",
+  "gerado_em": "2026-12-19T18:03:22.966572",
   "navios": [
-    {
-      "navio": "TENO",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "19/12/2026",
-      "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "11,20 EK",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "BBC VOLGA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "19/12/2026",
-      "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "7,25 EK",
-      "rota": "",
-      "berco": "TEPORTI",
-      "posicao": null
-    },
-    {
-      "navio": "COSCO SHIPPING PERU",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "19/12/2026",
-      "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "10,60 EK",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
     {
       "navio": "COSTA DIADEMA",
       "status": "ManobraPrevista",
@@ -46,7 +16,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "19/12/2026",
       "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "TBC",
+      "calado": "11,36 EK",
       "rota": "",
       "berco": "PNAVE 02",
       "posicao": null
@@ -57,8 +27,18 @@
       "data_hora_texto": "19/12/2026",
       "data_hora_iso": "2026-12-19T00:00:00",
       "calado": "11,50 EK",
-      "rota": "",
+      "rota": "Bacia 2",
       "berco": "JBS 4",
+      "posicao": null
+    },
+    {
+      "navio": "LOG-IN EXPERIENCE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "20/12/2026",
+      "data_hora_iso": "2026-12-20T00:00:00",
+      "calado": "9,00 EK",
+      "rota": "",
+      "berco": "PNAVE 03",
       "posicao": null
     },
     {
@@ -72,16 +52,6 @@
       "posicao": null
     },
     {
-      "navio": "LOG-IN EXPERIENCE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "20/12/2026",
-      "data_hora_iso": "2026-12-20T00:00:00",
-      "calado": "9,00 EK",
-      "rota": "",
-      "berco": "PNAVE",
-      "posicao": null
-    },
-    {
       "navio": "PIO GRANDE",
       "status": "ManobraPrevista",
       "data_hora_texto": "20/12/2026",
@@ -89,6 +59,16 @@
       "calado": "4,45/6,30",
       "rota": "",
       "berco": "TEPORTI",
+      "posicao": null
+    },
+    {
+      "navio": "TENO",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "20/12/2026",
+      "data_hora_iso": "2026-12-20T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
