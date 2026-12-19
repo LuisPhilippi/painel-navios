@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T18:03:28.677427",
+  "gerado_em": "2026-12-19T21:52:04.362628",
   "navios": [
     {
       "navio": "Lori",
@@ -10,8 +10,8 @@
       "manobra": "Desatracação e Saída",
       "data_manobra": "19/12/2026 18:00",
       "data_manobra_iso": "2026-12-19T18:00:00",
-      "berco": "902 BARRA",
-      "situacao": "A Confirmar",
+      "berco": "901 BARRA",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -23,8 +23,8 @@
       "manobra": "Suspender e Atracar",
       "data_manobra": "19/12/2026 18:00",
       "data_manobra_iso": "2026-12-19T18:00:00",
-      "berco": "F5 902",
-      "situacao": "A Confirmar",
+      "berco": "F5 901",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -54,17 +54,30 @@
       "secao": "Movimentações"
     },
     {
+      "navio": "Cape Kortia",
+      "imo": "9727613",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "19/12/2026 07:12",
+      "data_chegada_iso": "2026-12-19T07:12:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "20/12/2026 09:45",
+      "data_manobra_iso": "2026-12-20T09:45:00",
+      "berco": "BARRA 902",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
       "navio": "Maersk Venezia",
       "imo": "9344681",
       "agencia": "LACHMANN",
       "data_chegada_texto": "18/12/2026 08:36",
       "data_chegada_iso": "2026-12-18T08:36:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "902",
-      "situacao": null,
-      "secao": "Navios Atracados"
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "20/12/2026 09:45",
+      "data_manobra_iso": "2026-12-20T09:45:00",
+      "berco": "902 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
     },
     {
       "navio": "Federal SW",
@@ -205,7 +218,7 @@
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
-      "berco": "101",
+      "berco": "SFS",
       "situacao": null,
       "secao": "Navios Fundeados (Barra)"
     },
@@ -236,63 +249,11 @@
       "secao": "Navios Fundeados (Barra)"
     },
     {
-      "navio": "Cape Kortia",
-      "imo": "9727613",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "19/12/2026 07:12",
-      "data_chegada_iso": "2026-12-19T07:12:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Fundeados (Barra)"
-    },
-    {
-      "navio": "Birch Arrow",
-      "imo": "9419242",
-      "agencia": "SEATRADE",
-      "data_chegada_texto": "19/12/2026 11:00",
-      "data_chegada_iso": "2026-12-19T11:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "Orfa",
-      "imo": "9663099",
-      "agencia": "CARGONAVE",
-      "data_chegada_texto": "19/12/2026 11:00",
-      "data_chegada_iso": "2026-12-19T11:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
       "navio": "Américo Vespúcio",
       "imo": "9603233",
       "agencia": "LACHMANN",
-      "data_chegada_texto": "19/12/2026 19:00",
-      "data_chegada_iso": "2026-12-19T19:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "Maersk Lamanai",
-      "imo": "9527051",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "20/12/2026 19:00",
-      "data_chegada_iso": "2026-12-20T19:00:00",
+      "data_chegada_texto": "20/12/2026 21:00",
+      "data_chegada_iso": "2026-12-20T21:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
@@ -306,6 +267,19 @@
       "agencia": "WILSON SONS",
       "data_chegada_texto": "20/12/2026 23:00",
       "data_chegada_iso": "2026-12-20T23:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Maersk Lamanai",
+      "imo": "9527051",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "21/12/2026 00:30",
+      "data_chegada_iso": "2026-12-21T00:30:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
@@ -340,6 +314,19 @@
       "secao": "Navios Esperados"
     },
     {
+      "navio": "Orfa",
+      "imo": "9663099",
+      "agencia": "CARGONAVE",
+      "data_chegada_texto": "21/12/2026 15:00",
+      "data_chegada_iso": "2026-12-21T15:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
       "navio": "Barcaça N09",
       "imo": "9326005",
       "agencia": "WILSON SONS",
@@ -349,6 +336,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "TESC",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Birch Arrow",
+      "imo": "9419242",
+      "agencia": "SEATRADE",
+      "data_chegada_texto": "22/12/2026 15:00",
+      "data_chegada_iso": "2026-12-22T15:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
       "situacao": null,
       "secao": "Navios Esperados"
     },
@@ -478,7 +478,7 @@
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
-      "berco": null,
+      "berco": "SFS",
       "situacao": null,
       "secao": "Navios Esperados"
     },
@@ -517,7 +517,7 @@
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
-      "berco": "301",
+      "berco": "TESC",
       "situacao": null,
       "secao": "Navios Esperados"
     },
@@ -725,7 +725,7 @@
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
-      "berco": "102",
+      "berco": "SFS",
       "situacao": null,
       "secao": "Navios Esperados"
     },
@@ -751,7 +751,7 @@
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
-      "berco": "102",
+      "berco": "SFS",
       "situacao": null,
       "secao": "Navios Esperados"
     },
@@ -777,7 +777,7 @@
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
-      "berco": "101",
+      "berco": "SFS",
       "situacao": null,
       "secao": "Navios Esperados"
     },
