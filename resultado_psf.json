@@ -1,19 +1,6 @@
 {
-  "gerado_em": "2026-12-19T07:25:21.963822",
+  "gerado_em": "2026-12-19T13:49:34.764912",
   "navios": [
-    {
-      "navio": "Babitonga Bay",
-      "imo": "9663776",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "19/12/2026 08:30",
-      "data_chegada_iso": "2026-12-19T08:30:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "19/12/2026 08:30",
-      "data_manobra_iso": "2026-12-19T08:30:00",
-      "berco": "BARRA 302",
-      "situacao": "A Confirmar",
-      "secao": "Navios Esperados"
-    },
     {
       "navio": "Maersk Venezia",
       "imo": "9344681",
@@ -24,7 +11,7 @@
       "data_manobra": "19/12/2026 11:45",
       "data_manobra_iso": "2026-12-19T11:45:00",
       "berco": "BARRA 902",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -37,20 +24,20 @@
       "data_manobra": "19/12/2026 11:45",
       "data_manobra_iso": "2026-12-19T11:45:00",
       "berco": "902 BARRA",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
       "navio": "San Lorenzo Maersk",
       "imo": "9622227",
       "agencia": "LACHMANN",
-      "data_chegada_texto": "19/12/2026 11:00",
-      "data_chegada_iso": "2026-12-19T11:00:00",
+      "data_chegada_texto": "18/12/2026 18:00",
+      "data_chegada_iso": "2026-12-18T18:00:00",
       "manobra": "Entrada e Fundeio",
       "data_manobra": "19/12/2026 12:00",
       "data_manobra_iso": "2026-12-19T12:00:00",
       "berco": "BARRA F5",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Navios Esperados"
     },
     {
@@ -141,6 +128,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "301",
+      "situacao": null,
+      "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Babitonga Bay",
+      "imo": "9663776",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "19/12/2026 08:33",
+      "data_chegada_iso": "2026-12-19T08:33:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "302",
       "situacao": null,
       "secao": "Navios Atracados"
     },
@@ -252,14 +252,14 @@
       "navio": "Cape Kortia",
       "imo": "9727613",
       "agencia": "WILSON SONS",
-      "data_chegada_texto": "19/12/2026 08:00",
-      "data_chegada_iso": "2026-12-19T08:00:00",
+      "data_chegada_texto": "19/12/2026 07:12",
+      "data_chegada_iso": "2026-12-19T07:12:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "ITAPOÁ",
       "situacao": null,
-      "secao": "Navios Esperados"
+      "secao": "Navios Fundeados (Barra)"
     },
     {
       "navio": "Birch Arrow",

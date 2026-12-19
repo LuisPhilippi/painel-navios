@@ -1,26 +1,6 @@
 {
-  "gerado_em": "2026-12-19T07:25:15.711943",
+  "gerado_em": "2026-12-19T13:49:28.843325",
   "navios": [
-    {
-      "navio": "COSTA DIADEMA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "19/12/2026",
-      "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "8,50 EK",
-      "rota": "Bacia 2",
-      "berco": "JBS 4",
-      "posicao": null
-    },
-    {
-      "navio": "MARIA H",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "19/12/2026",
-      "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "9,60/10,80",
-      "rota": "Bacia 2",
-      "berco": "JBS 2",
-      "posicao": null
-    },
     {
       "navio": "TENO",
       "status": "ManobraPrevista",
@@ -36,7 +16,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "19/12/2026",
       "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "7,60 EK",
+      "calado": "7,25 EK",
       "rota": "",
       "berco": "TEPORTI",
       "posicao": null
@@ -49,6 +29,16 @@
       "calado": "10,60 EK",
       "rota": "Bacia 2",
       "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
+      "navio": "COSTA DIADEMA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "19/12/2026",
+      "data_hora_iso": "2026-12-19T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
