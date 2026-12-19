@@ -1,45 +1,6 @@
 {
-  "gerado_em": "2026-12-18T22:38:00.780751",
+  "gerado_em": "2026-12-19T01:52:48.427637",
   "navios": [
-    {
-      "navio": "Lori",
-      "imo": "9631125",
-      "agencia": "ROCHAMAR",
-      "data_chegada_texto": "16/12/2026 18:30",
-      "data_chegada_iso": "2026-12-16T18:30:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "18/12/2026 18:00",
-      "data_manobra_iso": "2026-12-18T18:00:00",
-      "berco": "BARRA 901",
-      "situacao": "Em Andamento",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "San Francisca",
-      "imo": "9698654",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "16/12/2026 03:06",
-      "data_chegada_iso": "2026-12-16T03:06:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "18/12/2026 18:00",
-      "data_manobra_iso": "2026-12-18T18:00:00",
-      "berco": "901 BARRA",
-      "situacao": "Em Andamento",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Maersk Monte Azul",
-      "imo": "9348053",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "18/12/2026 04:20",
-      "data_chegada_iso": "2026-12-18T04:20:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "18/12/2026 20:00",
-      "data_manobra_iso": "2026-12-18T20:00:00",
-      "berco": "BARRA 902",
-      "situacao": "Confirmado",
-      "secao": "Movimentações"
-    },
     {
       "navio": "Babitonga Bay",
       "imo": "9663776",
@@ -67,6 +28,19 @@
       "secao": "Movimentações"
     },
     {
+      "navio": "Maersk Monte Azul",
+      "imo": "9348053",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "18/12/2026 04:20",
+      "data_chegada_iso": "2026-12-18T04:20:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "19/12/2026 11:45",
+      "data_manobra_iso": "2026-12-19T11:45:00",
+      "berco": "902 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
       "navio": "San Lorenzo Maersk",
       "imo": "9622227",
       "agencia": "LACHMANN",
@@ -78,6 +52,19 @@
       "berco": "BARRA F5",
       "situacao": "A Confirmar",
       "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Lori",
+      "imo": "9631125",
+      "agencia": "ROCHAMAR",
+      "data_chegada_texto": "16/12/2026 18:30",
+      "data_chegada_iso": "2026-12-16T18:30:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "19/12/2026 18:00",
+      "data_manobra_iso": "2026-12-19T18:00:00",
+      "berco": "902 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
     },
     {
       "navio": "Mytikas",
@@ -98,10 +85,10 @@
       "agencia": "LITORAL",
       "data_chegada_texto": "04/12/2026 15:35",
       "data_chegada_iso": "2026-12-04T15:35:00",
-      "manobra": "Desatracação e Saída",
+      "manobra": "Desatracação e Fundeio",
       "data_manobra": "19/12/2026 22:00",
       "data_manobra_iso": "2026-12-19T22:00:00",
-      "berco": "101 BARRA",
+      "berco": "101 F3",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
