@@ -1,24 +1,14 @@
 {
-  "gerado_em": "2026-12-20T11:36:12.617805",
+  "gerado_em": "2026-12-20T16:46:50.098025",
   "navios": [
     {
       "navio": "LOG-IN EXPERIENCE",
       "status": "ManobraPrevista",
       "data_hora_texto": "20/12/2026",
       "data_hora_iso": "2026-12-20T00:00:00",
-      "calado": "8,90/9,60",
-      "rota": "Bacia 1",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
-    {
-      "navio": "PIO GRANDE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "20/12/2026",
-      "data_hora_iso": "2026-12-20T00:00:00",
-      "calado": "4,90/5,40",
+      "calado": "9,10/10,10",
       "rota": "",
-      "berco": "TEPORTI",
+      "berco": "PNAVE 02",
       "posicao": null
     },
     {
@@ -26,8 +16,8 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "20/12/2026",
       "data_hora_iso": "2026-12-20T00:00:00",
-      "calado": "TBC",
-      "rota": "Bacia 2",
+      "calado": "10,32/10,83",
+      "rota": "Bacia 1",
       "berco": "JBS 2",
       "posicao": null
     },
@@ -36,7 +26,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "20/12/2026",
       "data_hora_iso": "2026-12-20T00:00:00",
-      "calado": "TBC",
+      "calado": "10,80 EK",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
@@ -129,6 +119,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "PIO GRANDE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "24/12/2026",
+      "data_hora_iso": "2026-12-24T00:00:00",
+      "calado": "5,20/5,96",
+      "rota": "",
+      "berco": "TEPORTI",
       "posicao": null
     },
     {
