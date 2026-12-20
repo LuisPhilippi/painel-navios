@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-20T16:46:50.098025",
+  "gerado_em": "2026-12-20T20:26:13.331626",
   "navios": [
     {
       "navio": "LOG-IN EXPERIENCE",
@@ -32,16 +32,6 @@
       "posicao": null
     },
     {
-      "navio": "ACASTOS",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "21/12/2026",
-      "data_hora_iso": "2026-12-21T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS",
-      "posicao": null
-    },
-    {
       "navio": "MSC LICIA X",
       "status": "ManobraPrevista",
       "data_hora_texto": "21/12/2026",
@@ -49,6 +39,16 @@
       "calado": "10,70/11,00",
       "rota": "",
       "berco": "JBS 4",
+      "posicao": null
+    },
+    {
+      "navio": "GSL NINGBO",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "21/12/2026",
+      "data_hora_iso": "2026-12-21T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
@@ -79,16 +79,6 @@
       "calado": "TBC",
       "rota": "",
       "berco": "PNAVE",
-      "posicao": null
-    },
-    {
-      "navio": "GSL NINGBO",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "22/12/2026",
-      "data_hora_iso": "2026-12-22T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS",
       "posicao": null
     },
     {
@@ -129,6 +119,16 @@
       "calado": "5,20/5,96",
       "rota": "",
       "berco": "TEPORTI",
+      "posicao": null
+    },
+    {
+      "navio": "ACASTOS",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "25/12/2026",
+      "data_hora_iso": "2026-12-25T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS",
       "posicao": null
     },
     {
