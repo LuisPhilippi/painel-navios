@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-20T00:26:48.116276",
+  "gerado_em": "2026-12-20T05:53:02.962469",
   "navios": [
     {
       "navio": "Maersk Venezia",
@@ -47,8 +47,8 @@
       "data_chegada_texto": "19/12/2026 07:12",
       "data_chegada_iso": "2026-12-19T07:12:00",
       "manobra": "Entrada e Atracação",
-      "data_manobra": "20/12/2026 10:15",
-      "data_manobra_iso": "2026-12-20T10:15:00",
+      "data_manobra": "20/12/2026 10:00",
+      "data_manobra_iso": "2026-12-20T10:00:00",
       "berco": "BARRA 902",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
@@ -310,6 +310,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Good Prospect",
+      "imo": "9321031",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "22/12/2026 08:00",
+      "data_chegada_iso": "2026-12-22T08:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
       "situacao": null,
       "secao": "Navios Esperados"
     },

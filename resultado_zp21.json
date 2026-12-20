@@ -1,26 +1,6 @@
 {
-  "gerado_em": "2026-12-20T00:26:42.160164",
+  "gerado_em": "2026-12-20T05:52:57.076468",
   "navios": [
-    {
-      "navio": "LE HAVRE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "19/12/2026",
-      "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "11,35 EK",
-      "rota": "",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
-    {
-      "navio": "MSC LICIA X",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "19/12/2026",
-      "data_hora_iso": "2026-12-19T00:00:00",
-      "calado": "11,50 EK",
-      "rota": "Bacia 2",
-      "berco": "JBS 4",
-      "posicao": null
-    },
     {
       "navio": "LOG-IN EXPERIENCE",
       "status": "ManobraPrevista",
@@ -69,6 +49,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "MSC LICIA X",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "21/12/2026",
+      "data_hora_iso": "2026-12-21T00:00:00",
+      "calado": "10,70/11,00",
+      "rota": "",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
