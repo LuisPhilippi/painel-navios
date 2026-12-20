@@ -1,12 +1,12 @@
 {
-  "gerado_em": "2026-12-20T05:52:57.076468",
+  "gerado_em": "2026-12-20T11:36:12.617805",
   "navios": [
     {
       "navio": "LOG-IN EXPERIENCE",
       "status": "ManobraPrevista",
       "data_hora_texto": "20/12/2026",
       "data_hora_iso": "2026-12-20T00:00:00",
-      "calado": "9,00 EK",
+      "calado": "8,90/9,60",
       "rota": "Bacia 1",
       "berco": "PNAVE 02",
       "posicao": null
