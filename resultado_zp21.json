@@ -1,6 +1,16 @@
 {
-  "gerado_em": "2026-12-21T16:35:41.433904",
+  "gerado_em": "2026-12-21T23:26:11.491257",
   "navios": [
+    {
+      "navio": "GOODWOOD",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "21/12/2026",
+      "data_hora_iso": "2026-12-21T00:00:00",
+      "calado": "9,00/9,20",
+      "rota": "Bacia 1",
+      "berco": "JBS 4",
+      "posicao": null
+    },
     {
       "navio": "NC BREDA",
       "status": "ManobraPrevista",
@@ -19,26 +29,6 @@
       "calado": "10,40 EK",
       "rota": "",
       "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "GOODWOOD",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "21/12/2026",
-      "data_hora_iso": "2026-12-21T00:00:00",
-      "calado": "9,20 EK",
-      "rota": "Bacia 1",
-      "berco": "JBS 4",
-      "posicao": null
-    },
-    {
-      "navio": "MAERSK PANGANI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "22/12/2026",
-      "data_hora_iso": "2026-12-22T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS",
       "posicao": null
     },
     {
@@ -62,13 +52,23 @@
       "posicao": null
     },
     {
+      "navio": "ONE MAGDALENA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "22/12/2026",
+      "data_hora_iso": "2026-12-22T00:00:00",
+      "calado": "12,40 EK",
+      "rota": "Bacia 2",
+      "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
       "navio": "WIDE HOTEL",
       "status": "ManobraPrevista",
       "data_hora_texto": "22/12/2026",
       "data_hora_iso": "2026-12-22T00:00:00",
       "calado": "11,10/11,20",
       "rota": "",
-      "berco": "JBS",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
@@ -77,8 +77,8 @@
       "data_hora_texto": "22/12/2026",
       "data_hora_iso": "2026-12-22T00:00:00",
       "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE",
+      "rota": "Bacia 1",
+      "berco": "PNAVE 02",
       "posicao": null
     },
     {
@@ -88,7 +88,7 @@
       "data_hora_iso": "2026-12-22T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "JBS",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
@@ -99,6 +99,16 @@
       "calado": "TBC",
       "rota": "Bacia 1",
       "berco": "BRASKARNE",
+      "posicao": null
+    },
+    {
+      "navio": "MAERSK PANGANI",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "23/12/2026",
+      "data_hora_iso": "2026-12-23T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
@@ -149,6 +159,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "ADVENTURER",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "26/12/2026",
+      "data_hora_iso": "2026-12-26T00:00:00",
+      "calado": "4,00/5,90",
+      "rota": "",
+      "berco": "TEPORTI",
       "posicao": null
     },
     {

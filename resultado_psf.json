@@ -1,43 +1,17 @@
 {
-  "gerado_em": "2026-12-21T16:35:47.932908",
+  "gerado_em": "2026-12-21T23:26:17.669752",
   "navios": [
     {
-      "navio": "Cape Kortia",
-      "imo": "9727613",
+      "navio": "Barcaça N12",
+      "imo": "9326031",
       "agencia": "WILSON SONS",
-      "data_chegada_texto": "19/12/2026 07:12",
-      "data_chegada_iso": "2026-12-19T07:12:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "21/12/2026 12:45",
-      "data_manobra_iso": "2026-12-21T12:45:00",
-      "berco": "902 BARRA",
-      "situacao": "Em Andamento",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Barcaça N09",
-      "imo": "9326005",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "21/12/2026 12:45",
-      "data_chegada_iso": "2026-12-21T12:45:00",
+      "data_chegada_texto": "22/12/2026 08:00",
+      "data_chegada_iso": "2026-12-22T08:00:00",
       "manobra": "Entrada e Fundeio",
-      "data_manobra": "21/12/2026 12:45",
-      "data_manobra_iso": "2026-12-21T12:45:00",
-      "berco": "BARRA F4 (P2)",
-      "situacao": "Em Andamento",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "MSC Licia X",
-      "imo": "1031226",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "21/12/2026 14:00",
-      "data_chegada_iso": "2026-12-21T14:00:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "21/12/2026 14:45",
-      "data_manobra_iso": "2026-12-21T14:45:00",
-      "berco": "BARRA 902",
-      "situacao": "Confirmado",
+      "data_manobra": "22/12/2026 08:00",
+      "data_manobra_iso": "2026-12-22T08:00:00",
+      "berco": "BARRA F4 (P3)",
+      "situacao": "A Confirmar",
       "secao": "Navios Esperados"
     },
     {
@@ -47,8 +21,8 @@
       "data_chegada_texto": "18/12/2026 09:00",
       "data_chegada_iso": "2026-12-18T09:00:00",
       "manobra": "Entrada e Atracação",
-      "data_manobra": "21/12/2026 23:30",
-      "data_manobra_iso": "2026-12-21T23:30:00",
+      "data_manobra": "22/12/2026 11:45",
+      "data_manobra_iso": "2026-12-22T11:45:00",
       "berco": "BARRA 101",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
@@ -60,11 +34,24 @@
       "data_chegada_texto": "04/12/2026 13:24",
       "data_chegada_iso": "2026-12-04T13:24:00",
       "manobra": "Desatracação e Fundeio",
-      "data_manobra": "21/12/2026 23:30",
-      "data_manobra_iso": "2026-12-21T23:30:00",
+      "data_manobra": "22/12/2026 11:45",
+      "data_manobra_iso": "2026-12-22T11:45:00",
       "berco": "101 F3",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
+    },
+    {
+      "navio": "Good Prospect",
+      "imo": "9321031",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "22/12/2026 08:00",
+      "data_chegada_iso": "2026-12-22T08:00:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "22/12/2026 12:15",
+      "data_manobra_iso": "2026-12-22T12:15:00",
+      "berco": "BARRA 901",
+      "situacao": "A Confirmar",
+      "secao": "Navios Esperados"
     },
     {
       "navio": "Maersk Lamanai",
@@ -72,10 +59,23 @@
       "agencia": "LACHMANN",
       "data_chegada_texto": "21/12/2026 00:45",
       "data_chegada_iso": "2026-12-21T00:45:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "22/12/2026 12:15",
+      "data_manobra_iso": "2026-12-22T12:15:00",
+      "berco": "901 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "MSC Licia X",
+      "imo": "1031226",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "21/12/2026 14:39",
+      "data_chegada_iso": "2026-12-21T14:39:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
-      "berco": "901",
+      "berco": "902",
       "situacao": null,
       "secao": "Navios Atracados"
     },
@@ -130,6 +130,19 @@
       "berco": "302",
       "situacao": null,
       "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Barcaça N09",
+      "imo": "9326005",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "21/12/2026 12:45",
+      "data_chegada_iso": "2026-12-21T12:45:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "F4 (P2)",
+      "situacao": null,
+      "secao": "Navios Fundeados (Internos)"
     },
     {
       "navio": "Barcaça N10",
@@ -234,19 +247,6 @@
       "berco": "SFS",
       "situacao": null,
       "secao": "Navios Fundeados (Barra)"
-    },
-    {
-      "navio": "Good Prospect",
-      "imo": "9321031",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "22/12/2026 08:00",
-      "data_chegada_iso": "2026-12-22T08:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Esperados"
     },
     {
       "navio": "Birch Arrow",
@@ -453,19 +453,6 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "Barcaça N12",
-      "imo": "9326031",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "25/12/2026 13:00",
-      "data_chegada_iso": "2026-12-25T13:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "TESC",
       "situacao": null,
       "secao": "Navios Esperados"
     },
@@ -804,6 +791,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "NIKGENIOUS",
+      "imo": "9729922",
+      "agencia": "SEATRADE",
+      "data_chegada_texto": "16/01/2027 18:00",
+      "data_chegada_iso": "2027-01-16T18:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": null,
       "situacao": null,
       "secao": "Navios Esperados"
     },
