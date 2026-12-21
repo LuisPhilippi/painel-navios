@@ -1,32 +1,6 @@
 {
-  "gerado_em": "2026-12-21T00:09:59.445886",
+  "gerado_em": "2026-12-21T06:50:22.257233",
   "navios": [
-    {
-      "navio": "San Lorenzo Maersk",
-      "imo": "9622227",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "19/12/2026 11:59",
-      "data_chegada_iso": "2026-12-19T11:59:00",
-      "manobra": "Desatracação e Fundeio",
-      "data_manobra": "20/12/2026 22:45",
-      "data_manobra_iso": "2026-12-20T22:45:00",
-      "berco": "901 F5",
-      "situacao": "Confirmado",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Maersk Lamanai",
-      "imo": "9527051",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "21/12/2026 00:45",
-      "data_chegada_iso": "2026-12-21T00:45:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "21/12/2026 00:45",
-      "data_manobra_iso": "2026-12-21T00:45:00",
-      "berco": "BARRA 901",
-      "situacao": "Confirmado",
-      "secao": "Navios Esperados"
-    },
     {
       "navio": "Cape Agulhas",
       "imo": "1096226",
@@ -37,6 +11,19 @@
       "data_manobra": "21/12/2026 07:00",
       "data_manobra_iso": "2026-12-21T07:00:00",
       "berco": "300 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "San Lorenzo Maersk",
+      "imo": "9622227",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "19/12/2026 11:59",
+      "data_chegada_iso": "2026-12-19T11:59:00",
+      "manobra": "Suspender e Sair",
+      "data_manobra": "21/12/2026 07:00",
+      "data_manobra_iso": "2026-12-21T07:00:00",
+      "berco": "F5 BARRA",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
@@ -130,6 +117,19 @@
       "berco": "BARRA F4 (P2)",
       "situacao": "A Confirmar",
       "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Maersk Lamanai",
+      "imo": "9527051",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "21/12/2026 00:45",
+      "data_chegada_iso": "2026-12-21T00:45:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "901",
+      "situacao": null,
+      "secao": "Navios Atracados"
     },
     {
       "navio": "Federal SW",
@@ -771,7 +771,7 @@
     {
       "navio": "Belhawk",
       "imo": "9748461",
-      "agencia": "ORION",
+      "agencia": "SEATRADE",
       "data_chegada_texto": "15/01/2027 00:00",
       "data_chegada_iso": "2027-01-15T00:00:00",
       "manobra": null,

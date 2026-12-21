@@ -1,24 +1,14 @@
 {
-  "gerado_em": "2026-12-21T00:09:53.062372",
+  "gerado_em": "2026-12-21T06:50:16.270857",
   "navios": [
     {
-      "navio": "TENO",
+      "navio": "MSC LICIA X",
       "status": "ManobraPrevista",
-      "data_hora_texto": "20/12/2026",
-      "data_hora_iso": "2026-12-20T00:00:00",
-      "calado": "10,30/10,90",
-      "rota": "Bacia 1",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "NC BREDA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "20/12/2026",
-      "data_hora_iso": "2026-12-20T00:00:00",
-      "calado": "10,80 EK",
+      "data_hora_texto": "21/12/2026",
+      "data_hora_iso": "2026-12-21T00:00:00",
+      "calado": "10,70/11,00",
       "rota": "",
-      "berco": "JBS 2",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
@@ -32,13 +22,13 @@
       "posicao": null
     },
     {
-      "navio": "MSC LICIA X",
+      "navio": "NC BREDA",
       "status": "ManobraPrevista",
       "data_hora_texto": "21/12/2026",
       "data_hora_iso": "2026-12-21T00:00:00",
-      "calado": "10,70/11,00",
-      "rota": "",
-      "berco": "JBS 4",
+      "calado": "11,80 EK",
+      "rota": "Bacia 1",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
