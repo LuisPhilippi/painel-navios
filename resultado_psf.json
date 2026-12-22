@@ -1,57 +1,18 @@
 {
-  "gerado_em": "2026-12-22T13:27:11.771628",
+  "gerado_em": "2026-12-22T20:11:07.415900",
   "navios": [
-    {
-      "navio": "Sakizaya Future",
-      "imo": "9713818",
-      "agencia": "LITORAL",
-      "data_chegada_texto": "18/12/2026 09:00",
-      "data_chegada_iso": "2026-12-18T09:00:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "22/12/2026 11:45",
-      "data_manobra_iso": "2026-12-22T11:45:00",
-      "berco": "BARRA 101",
-      "situacao": "Confirmado",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Mytikas",
-      "imo": "1025992",
-      "agencia": "LITORAL",
-      "data_chegada_texto": "04/12/2026 13:24",
-      "data_chegada_iso": "2026-12-04T13:24:00",
-      "manobra": "Desatracação e Fundeio",
-      "data_manobra": "22/12/2026 11:45",
-      "data_manobra_iso": "2026-12-22T11:45:00",
-      "berco": "101 F3",
-      "situacao": "Confirmado",
-      "secao": "Movimentações"
-    },
     {
       "navio": "Good Prospect",
       "imo": "9321031",
       "agencia": "LACHMANN",
       "data_chegada_texto": "22/12/2026 03:42",
       "data_chegada_iso": "2026-12-22T03:42:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "22/12/2026 12:15",
-      "data_manobra_iso": "2026-12-22T12:15:00",
-      "berco": "BARRA 901",
-      "situacao": "Confirmado",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Maersk Lamanai",
-      "imo": "9527051",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "21/12/2026 00:45",
-      "data_chegada_iso": "2026-12-21T00:45:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "22/12/2026 12:15",
-      "data_manobra_iso": "2026-12-22T12:15:00",
-      "berco": "901 BARRA",
-      "situacao": "Confirmado",
-      "secao": "Movimentações"
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "901",
+      "situacao": null,
+      "secao": "Navios Atracados"
     },
     {
       "navio": "MSC Licia X",
@@ -63,6 +24,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "902",
+      "situacao": null,
+      "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Sakizaya Future",
+      "imo": "9713818",
+      "agencia": "LITORAL",
+      "data_chegada_texto": "18/12/2026 09:00",
+      "data_chegada_iso": "2026-12-18T09:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "101",
       "situacao": null,
       "secao": "Navios Atracados"
     },
@@ -117,6 +91,19 @@
       "berco": "302",
       "situacao": null,
       "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Mytikas",
+      "imo": "1025992",
+      "agencia": "LITORAL",
+      "data_chegada_texto": "04/12/2026 13:24",
+      "data_chegada_iso": "2026-12-04T13:24:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "F3",
+      "situacao": null,
+      "secao": "Navios Fundeados (Internos)"
     },
     {
       "navio": "Barcaça N12",
@@ -843,6 +830,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "ZETA P.",
+      "imo": "1078030",
+      "agencia": "LITORAL",
+      "data_chegada_texto": "19/01/2027 14:00",
+      "data_chegada_iso": "2027-01-19T14:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": null,
       "situacao": null,
       "secao": "Navios Esperados"
     }

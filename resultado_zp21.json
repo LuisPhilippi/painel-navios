@@ -1,36 +1,6 @@
 {
-  "gerado_em": "2026-12-22T13:27:05.693949",
+  "gerado_em": "2026-12-22T20:11:01.610871",
   "navios": [
-    {
-      "navio": "PIO GRANDE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "22/12/2026",
-      "data_hora_iso": "2026-12-22T00:00:00",
-      "calado": "5,60/6,00",
-      "rota": "",
-      "berco": "TEPORTI",
-      "posicao": null
-    },
-    {
-      "navio": "BBC WASHINGTON",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "22/12/2026",
-      "data_hora_iso": "2026-12-22T00:00:00",
-      "calado": "7,60 EK",
-      "rota": "",
-      "berco": "BARRA DO RIO",
-      "posicao": null
-    },
-    {
-      "navio": "WIDE HOTEL",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "22/12/2026",
-      "data_hora_iso": "2026-12-22T00:00:00",
-      "calado": "11,10/11,20",
-      "rota": "",
-      "berco": "JBS 4",
-      "posicao": null
-    },
     {
       "navio": "GSL NINGBO",
       "status": "ManobraPrevista",
@@ -42,21 +12,11 @@
       "posicao": null
     },
     {
-      "navio": "LOG-IN JACARANDA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "22/12/2026",
-      "data_hora_iso": "2026-12-22T00:00:00",
-      "calado": "TBC",
-      "rota": "Bacia 1",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
-    {
       "navio": "MAERSK LAMANAI",
       "status": "ManobraPrevista",
       "data_hora_texto": "22/12/2026",
       "data_hora_iso": "2026-12-22T00:00:00",
-      "calado": "9,20/10,00",
+      "calado": "9,35/10,05",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
@@ -74,8 +34,8 @@
     {
       "navio": "ONE MAGDALENA",
       "status": "ManobraPrevista",
-      "data_hora_texto": "23/12/2026",
-      "data_hora_iso": "2026-12-23T00:00:00",
+      "data_hora_texto": "22/12/2026",
+      "data_hora_iso": "2026-12-22T00:00:00",
       "calado": "12,40 EK",
       "rota": "",
       "berco": "PNAVE 03",
@@ -86,19 +46,19 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "23/12/2026",
       "data_hora_iso": "2026-12-23T00:00:00",
-      "calado": "TBC",
+      "calado": "10,50/10,60",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
     },
     {
-      "navio": "MSC JAGUAR IX",
+      "navio": "WIDE HOTEL",
       "status": "ManobraPrevista",
       "data_hora_texto": "23/12/2026",
       "data_hora_iso": "2026-12-23T00:00:00",
       "calado": "TBC",
-      "rota": "",
-      "berco": "JBS",
+      "rota": "Bacia 1",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
@@ -108,14 +68,34 @@
       "data_hora_iso": "2026-12-23T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "JBS",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
       "navio": "ACASTOS",
       "status": "ManobraPrevista",
-      "data_hora_texto": "25/12/2026",
-      "data_hora_iso": "2026-12-25T00:00:00",
+      "data_hora_texto": "23/12/2026",
+      "data_hora_iso": "2026-12-23T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS 1",
+      "posicao": null
+    },
+    {
+      "navio": "MERCOSUL SUAPE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "24/12/2026",
+      "data_hora_iso": "2026-12-24T00:00:00",
+      "calado": "TBC",
+      "rota": "Bacia 1",
+      "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
+      "navio": "MSC JAGUAR IX",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "24/12/2026",
+      "data_hora_iso": "2026-12-24T00:00:00",
       "calado": "TBC",
       "rota": "",
       "berco": "JBS",
@@ -136,7 +116,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "TBC",
+      "calado": "10,10/10,50",
       "rota": "",
       "berco": "PNAVE",
       "posicao": null
@@ -162,6 +142,26 @@
       "posicao": null
     },
     {
+      "navio": "COSTA DIADEMA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "26/12/2026",
+      "data_hora_iso": "2026-12-26T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS 4",
+      "posicao": null
+    },
+    {
+      "navio": "IRENES RULE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "28/12/2026",
+      "data_hora_iso": "2026-12-28T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS",
+      "posicao": null
+    },
+    {
       "navio": "UAL FORTITUDE",
       "status": "ManobraPrevista",
       "data_hora_texto": "29/12/2026",
@@ -169,6 +169,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "BARRA DO RIO",
+      "posicao": null
+    },
+    {
+      "navio": "COPIAPO",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "29/12/2026",
+      "data_hora_iso": "2026-12-29T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE",
       "posicao": null
     },
     {
