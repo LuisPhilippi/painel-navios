@@ -1,19 +1,6 @@
 {
-  "gerado_em": "2026-12-22T05:27:14.467602",
+  "gerado_em": "2026-12-22T13:27:11.771628",
   "navios": [
-    {
-      "navio": "Barcaça N12",
-      "imo": "9326031",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "22/12/2026 08:00",
-      "data_chegada_iso": "2026-12-22T08:00:00",
-      "manobra": "Entrada e Fundeio",
-      "data_manobra": "22/12/2026 08:00",
-      "data_manobra_iso": "2026-12-22T08:00:00",
-      "berco": "BARRA F4 (P3)",
-      "situacao": "A Confirmar",
-      "secao": "Navios Esperados"
-    },
     {
       "navio": "Sakizaya Future",
       "imo": "9713818",
@@ -24,7 +11,7 @@
       "data_manobra": "22/12/2026 11:45",
       "data_manobra_iso": "2026-12-22T11:45:00",
       "berco": "BARRA 101",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -37,21 +24,21 @@
       "data_manobra": "22/12/2026 11:45",
       "data_manobra_iso": "2026-12-22T11:45:00",
       "berco": "101 F3",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
       "navio": "Good Prospect",
       "imo": "9321031",
       "agencia": "LACHMANN",
-      "data_chegada_texto": "22/12/2026 08:00",
-      "data_chegada_iso": "2026-12-22T08:00:00",
+      "data_chegada_texto": "22/12/2026 03:42",
+      "data_chegada_iso": "2026-12-22T03:42:00",
       "manobra": "Entrada e Atracação",
       "data_manobra": "22/12/2026 12:15",
       "data_manobra_iso": "2026-12-22T12:15:00",
       "berco": "BARRA 901",
-      "situacao": "A Confirmar",
-      "secao": "Navios Esperados"
+      "situacao": "Confirmado",
+      "secao": "Movimentações"
     },
     {
       "navio": "Maersk Lamanai",
@@ -63,7 +50,7 @@
       "data_manobra": "22/12/2026 12:15",
       "data_manobra_iso": "2026-12-22T12:15:00",
       "berco": "901 BARRA",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -130,6 +117,19 @@
       "berco": "302",
       "situacao": null,
       "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Barcaça N12",
+      "imo": "9326031",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "22/12/2026 07:56",
+      "data_chegada_iso": "2026-12-22T07:56:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "F4 (P3)",
+      "situacao": null,
+      "secao": "Navios Fundeados (Internos)"
     },
     {
       "navio": "Barcaça N09",
@@ -262,19 +262,6 @@
       "secao": "Navios Esperados"
     },
     {
-      "navio": "Greenhouse",
-      "imo": "9926245",
-      "agencia": "UNIMAR",
-      "data_chegada_texto": "22/12/2026 15:00",
-      "data_chegada_iso": "2026-12-22T15:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
       "navio": "MSC Jaguar IX",
       "imo": "9466972",
       "agencia": "WILSON SONS",
@@ -306,19 +293,6 @@
       "agencia": "SEAPORT",
       "data_chegada_texto": "23/12/2026 15:00",
       "data_chegada_iso": "2026-12-23T15:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "Kai Rui",
-      "imo": "9229623",
-      "agencia": "ZPORT AGENCIA",
-      "data_chegada_texto": "23/12/2026 19:00",
-      "data_chegada_iso": "2026-12-23T19:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
@@ -587,6 +561,19 @@
       "secao": "Navios Esperados"
     },
     {
+      "navio": "Kai Rui",
+      "imo": "9229623",
+      "agencia": "ZPORT AGENCIA",
+      "data_chegada_texto": "27/12/2026 12:00",
+      "data_chegada_iso": "2026-12-27T12:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
       "navio": "Maersk Leon",
       "imo": "9526966",
       "agencia": "LACHMANN",
@@ -618,6 +605,19 @@
       "agencia": "SEATRADE",
       "data_chegada_texto": "28/12/2026 10:00",
       "data_chegada_iso": "2026-12-28T10:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Wisdom Diva",
+      "imo": "9959759",
+      "agencia": "ALPHAMAR",
+      "data_chegada_texto": "28/12/2026 12:00",
+      "data_chegada_iso": "2026-12-28T12:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
@@ -733,8 +733,8 @@
       "navio": "Delos Dawn",
       "imo": "9363675",
       "agencia": "ZPORT AGENCIA",
-      "data_chegada_texto": "05/01/2027 12:00",
-      "data_chegada_iso": "2027-01-05T12:00:00",
+      "data_chegada_texto": "07/01/2027 12:00",
+      "data_chegada_iso": "2027-01-07T12:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
@@ -746,8 +746,8 @@
       "navio": "Kaszuby",
       "imo": "9346847",
       "agencia": "ZPORT AGENCIA",
-      "data_chegada_texto": "05/01/2027 13:00",
-      "data_chegada_iso": "2027-01-05T13:00:00",
+      "data_chegada_texto": "08/01/2027 12:00",
+      "data_chegada_iso": "2027-01-08T12:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
