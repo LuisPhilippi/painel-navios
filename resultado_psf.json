@@ -1,45 +1,6 @@
 {
-  "gerado_em": "2026-12-23T07:01:58.705806",
+  "gerado_em": "2026-12-23T15:28:51.785533",
   "navios": [
-    {
-      "navio": "Babitonga Bay",
-      "imo": "9663776",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "19/12/2026 08:33",
-      "data_chegada_iso": "2026-12-19T08:33:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "23/12/2026 09:00",
-      "data_manobra_iso": "2026-12-23T09:00:00",
-      "berco": "302 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Barcaça N09",
-      "imo": "9326005",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "21/12/2026 12:45",
-      "data_chegada_iso": "2026-12-21T12:45:00",
-      "manobra": "Suspender e Atracar",
-      "data_manobra": "23/12/2026 09:30",
-      "data_manobra_iso": "2026-12-23T09:30:00",
-      "berco": "F4 (P2) 302",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Good Prospect",
-      "imo": "9321031",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "22/12/2026 03:42",
-      "data_chegada_iso": "2026-12-22T03:42:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "23/12/2026 10:15",
-      "data_manobra_iso": "2026-12-23T10:15:00",
-      "berco": "901 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
     {
       "navio": "San Raphael Maersk",
       "imo": "9622253",
@@ -50,7 +11,7 @@
       "data_manobra": "23/12/2026 12:45",
       "data_manobra_iso": "2026-12-23T12:45:00",
       "berco": "BARRA 901",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Navios Esperados"
     },
     {
@@ -63,8 +24,47 @@
       "data_manobra": "23/12/2026 12:45",
       "data_manobra_iso": "2026-12-23T12:45:00",
       "berco": "F3 BARRA",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
+    },
+    {
+      "navio": "Babitonga Bay",
+      "imo": "9663776",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "19/12/2026 08:33",
+      "data_chegada_iso": "2026-12-19T08:33:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "23/12/2026 13:00",
+      "data_manobra_iso": "2026-12-23T13:00:00",
+      "berco": "302 BARRA",
+      "situacao": "Confirmado",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Barcaça N09",
+      "imo": "9326005",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "21/12/2026 12:45",
+      "data_chegada_iso": "2026-12-21T12:45:00",
+      "manobra": "Suspender e Atracar",
+      "data_manobra": "23/12/2026 13:45",
+      "data_manobra_iso": "2026-12-23T13:45:00",
+      "berco": "F4 (P2) 302",
+      "situacao": "Confirmado",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Maersk Redwood",
+      "imo": "9943085",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "23/12/2026 20:00",
+      "data_chegada_iso": "2026-12-23T20:00:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "23/12/2026 20:00",
+      "data_manobra_iso": "2026-12-23T20:00:00",
+      "berco": "BARRA 902",
+      "situacao": "A Confirmar",
+      "secao": "Navios Esperados"
     },
     {
       "navio": "Greenhouse",
@@ -72,12 +72,12 @@
       "agencia": "UNIMAR",
       "data_chegada_texto": "22/12/2026 10:01",
       "data_chegada_iso": "2026-12-22T10:01:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "902",
-      "situacao": null,
-      "secao": "Navios Atracados"
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "23/12/2026 20:00",
+      "data_manobra_iso": "2026-12-23T20:00:00",
+      "berco": "902 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
     },
     {
       "navio": "Sakizaya Future",
@@ -236,45 +236,6 @@
       "secao": "Navios Fundeados (Barra)"
     },
     {
-      "navio": "Pax Mundi",
-      "imo": "9690509",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "26/11/2026 13:00",
-      "data_chegada_iso": "2026-11-26T13:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "MSC Jaguar IX",
-      "imo": "9466972",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "23/12/2026 07:00",
-      "data_chegada_iso": "2026-12-23T07:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "Maersk Redwood",
-      "imo": "9943085",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "23/12/2026 20:00",
-      "data_chegada_iso": "2026-12-23T20:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
       "navio": "Birch Arrow",
       "imo": "9419242",
       "agencia": "SEATRADE",
@@ -332,6 +293,19 @@
       "agencia": "LACHMANN",
       "data_chegada_texto": "24/12/2026 13:00",
       "data_chegada_iso": "2026-12-24T13:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "MSC Jaguar IX",
+      "imo": "9466972",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "24/12/2026 15:00",
+      "data_chegada_iso": "2026-12-24T15:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
@@ -483,6 +457,19 @@
       "secao": "Navios Esperados"
     },
     {
+      "navio": "Pax Mundi",
+      "imo": "9690509",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "26/12/2026 15:00",
+      "data_chegada_iso": "2026-12-26T15:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
       "navio": "Sebastião Caboto",
       "imo": "9602875",
       "agencia": "LACHMANN",
@@ -557,19 +544,6 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "CMA CGM Lisa Marie",
-      "imo": "9729099",
-      "agencia": "UNIMAR",
-      "data_chegada_texto": "28/12/2026 12:00",
-      "data_chegada_iso": "2026-12-28T12:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
       "situacao": null,
       "secao": "Navios Esperados"
     },
