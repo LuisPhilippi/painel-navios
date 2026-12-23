@@ -1,22 +1,12 @@
 {
-  "gerado_em": "2026-12-23T01:00:23.902947",
+  "gerado_em": "2026-12-23T07:01:52.284604",
   "navios": [
-    {
-      "navio": "ONE MAGDALENA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "22/12/2026",
-      "data_hora_iso": "2026-12-22T00:00:00",
-      "calado": "12,30 EK",
-      "rota": "",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
     {
       "navio": "MAERSK LAMANAI",
       "status": "ManobraPrevista",
       "data_hora_texto": "23/12/2026",
       "data_hora_iso": "2026-12-23T00:00:00",
-      "calado": "TBC",
+      "calado": "9,20/10,40",
       "rota": "Bacia 2",
       "berco": "JBS 2",
       "posicao": null
@@ -69,6 +59,16 @@
       "calado": "TBC",
       "rota": "Bacia 1",
       "berco": "BRASKARNE",
+      "posicao": null
+    },
+    {
+      "navio": "ONE MAGDALENA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "24/12/2026",
+      "data_hora_iso": "2026-12-24T00:00:00",
+      "calado": "TBC",
+      "rota": "Bacia 2",
+      "berco": "PNAVE 03",
       "posicao": null
     },
     {
