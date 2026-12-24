@@ -1,36 +1,6 @@
 {
-  "gerado_em": "2026-12-24T16:59:44.885693",
+  "gerado_em": "2026-12-24T21:55:16.025883",
   "navios": [
-    {
-      "navio": "NYK DIANA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "24/12/2026",
-      "data_hora_iso": "2026-12-24T00:00:00",
-      "calado": "8,12/9,78",
-      "rota": "Bacia 2",
-      "berco": "JBS 4",
-      "posicao": null
-    },
-    {
-      "navio": "SILVER BREEZE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "24/12/2026",
-      "data_hora_iso": "2026-12-24T00:00:00",
-      "calado": "5,60/6,00",
-      "rota": "Bacia 1",
-      "berco": "BRASKARNE",
-      "posicao": null
-    },
-    {
-      "navio": "MERCOSUL SUAPE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "24/12/2026",
-      "data_hora_iso": "2026-12-24T00:00:00",
-      "calado": "7,90/9,20",
-      "rota": "Bacia 1",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
     {
       "navio": "MAERSK PANGANI",
       "status": "ManobraPrevista",
@@ -52,13 +22,33 @@
       "posicao": null
     },
     {
-      "navio": "MSC INGRID",
+      "navio": "GOOD PROSPECT",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "25/12/2026",
+      "data_hora_iso": "2026-12-25T00:00:00",
+      "calado": "10,50/11,60",
+      "rota": "",
+      "berco": "JBS 2",
+      "posicao": null
+    },
+    {
+      "navio": "INDUSTRIAL DART",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "25/12/2026",
+      "data_hora_iso": "2026-12-25T00:00:00",
+      "calado": "5,10/5,30",
+      "rota": "",
+      "berco": "BARRA DO RIO",
+      "posicao": null
+    },
+    {
+      "navio": "MERCOSUL SUAPE",
       "status": "ManobraPrevista",
       "data_hora_texto": "25/12/2026",
       "data_hora_iso": "2026-12-25T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "JBS",
+      "berco": "PNAVE 02",
       "posicao": null
     },
     {
@@ -66,7 +56,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "25/12/2026",
       "data_hora_iso": "2026-12-25T00:00:00",
-      "calado": "10,45/10,65",
+      "calado": "10,35 EK",
       "rota": "",
       "berco": "JBS 1",
       "posicao": null
@@ -82,11 +72,11 @@
       "posicao": null
     },
     {
-      "navio": "GOOD PROSPECT",
+      "navio": "MSC INGRID",
       "status": "ManobraPrevista",
-      "data_hora_texto": "25/12/2026",
-      "data_hora_iso": "2026-12-25T00:00:00",
-      "calado": "10,50/11,60",
+      "data_hora_texto": "26/12/2026",
+      "data_hora_iso": "2026-12-26T00:00:00",
+      "calado": "TBC",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
@@ -96,9 +86,9 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "TBC",
+      "calado": "8,60/10,60",
       "rota": "",
-      "berco": "PNAVE",
+      "berco": "PNAVE 03",
       "posicao": null
     },
     {
@@ -109,16 +99,6 @@
       "calado": "TBC",
       "rota": "",
       "berco": "JBS 4",
-      "posicao": null
-    },
-    {
-      "navio": "INDUSTRIAL DART",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "26/12/2026",
-      "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "BARRA DO RIO",
       "posicao": null
     },
     {
