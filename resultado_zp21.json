@@ -1,26 +1,6 @@
 {
-  "gerado_em": "2026-12-23T21:02:09.898697",
+  "gerado_em": "2026-12-24T02:12:36.531460",
   "navios": [
-    {
-      "navio": "MAERSK PANGANI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "23/12/2026",
-      "data_hora_iso": "2026-12-23T00:00:00",
-      "calado": "10,50/10,60",
-      "rota": "Bacia 1",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "SILVER BREEZE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "23/12/2026",
-      "data_hora_iso": "2026-12-23T00:00:00",
-      "calado": "TBC",
-      "rota": "Bacia 1",
-      "berco": "BRASKARNE",
-      "posicao": null
-    },
     {
       "navio": "ONE MAGDALENA",
       "status": "ManobraPrevista",
@@ -36,19 +16,9 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "24/12/2026",
       "data_hora_iso": "2026-12-24T00:00:00",
-      "calado": "TBC",
+      "calado": "7,90/9,20",
       "rota": "Bacia 1",
       "berco": "PNAVE 02",
-      "posicao": null
-    },
-    {
-      "navio": "NYK DIANA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "24/12/2026",
-      "data_hora_iso": "2026-12-24T00:00:00",
-      "calado": "8,12/9,78",
-      "rota": "Bacia 2",
-      "berco": "JBS 4",
       "posicao": null
     },
     {
@@ -62,13 +32,33 @@
       "posicao": null
     },
     {
-      "navio": "MSC JAGUAR IX",
+      "navio": "SILVER BREEZE",
       "status": "ManobraPrevista",
       "data_hora_texto": "24/12/2026",
       "data_hora_iso": "2026-12-24T00:00:00",
-      "calado": "TBC",
+      "calado": "5,60/6,00",
+      "rota": "Bacia 1",
+      "berco": "BRASKARNE",
+      "posicao": null
+    },
+    {
+      "navio": "MAERSK PANGANI",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "24/12/2026",
+      "data_hora_iso": "2026-12-24T00:00:00",
+      "calado": "11,60 EK",
       "rota": "",
-      "berco": "JBS",
+      "berco": "JBS 2",
+      "posicao": null
+    },
+    {
+      "navio": "NYK DIANA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "24/12/2026",
+      "data_hora_iso": "2026-12-24T00:00:00",
+      "calado": "8,12/9,78",
+      "rota": "Bacia 2",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
@@ -99,6 +89,26 @@
       "calado": "10,45/10,65",
       "rota": "",
       "berco": "JBS 1",
+      "posicao": null
+    },
+    {
+      "navio": "MSC JAGUAR IX",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "25/12/2026",
+      "data_hora_iso": "2026-12-25T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "MACONDO",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "25/12/2026",
+      "data_hora_iso": "2026-12-25T00:00:00",
+      "calado": "2,50/4,50",
+      "rota": "",
+      "berco": "BRASKARNE",
       "posicao": null
     },
     {
@@ -199,6 +209,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "FERASET",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "29/12/2026",
+      "data_hora_iso": "2026-12-29T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "BRASKARNE",
       "posicao": null
     },
     {
