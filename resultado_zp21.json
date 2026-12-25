@@ -1,42 +1,12 @@
 {
-  "gerado_em": "2026-12-25T17:01:29.162810",
+  "gerado_em": "2026-12-25T22:27:06.986814",
   "navios": [
-    {
-      "navio": "ACASTOS",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "25/12/2026",
-      "data_hora_iso": "2026-12-25T00:00:00",
-      "calado": "10,35 EK",
-      "rota": "",
-      "berco": "JBS 1",
-      "posicao": null
-    },
-    {
-      "navio": "MERCOSUL SUAPE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "25/12/2026",
-      "data_hora_iso": "2026-12-25T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
-    {
-      "navio": "MACONDO",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "25/12/2026",
-      "data_hora_iso": "2026-12-25T00:00:00",
-      "calado": "2,50/4,50",
-      "rota": "",
-      "berco": "BRASKARNE",
-      "posicao": null
-    },
     {
       "navio": "GOOD PROSPECT",
       "status": "ManobraPrevista",
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "10,50/11,80",
+      "calado": "10,50/11,83",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
@@ -56,7 +26,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "8,60/10,60",
+      "calado": "8,60/10,62",
       "rota": "Bacia 2",
       "berco": "PNAVE 03",
       "posicao": null
@@ -66,7 +36,27 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
+      "calado": "8,50 EK",
+      "rota": "Bacia 2",
+      "berco": "JBS 4",
+      "posicao": null
+    },
+    {
+      "navio": "ACASTOS",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "26/12/2026",
+      "data_hora_iso": "2026-12-26T00:00:00",
       "calado": "TBC",
+      "rota": "Bacia 1",
+      "berco": "JBS 1",
+      "posicao": null
+    },
+    {
+      "navio": "MSC MUSICA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "27/12/2026",
+      "data_hora_iso": "2026-12-27T00:00:00",
+      "calado": "8,50 EK",
       "rota": "",
       "berco": "JBS 4",
       "posicao": null
@@ -79,16 +69,6 @@
       "calado": "4,00/5,90",
       "rota": "",
       "berco": "TEPORTI",
-      "posicao": null
-    },
-    {
-      "navio": "MSC MUSICA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "27/12/2026",
-      "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS 4",
       "posicao": null
     },
     {
@@ -139,6 +119,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "BARRA DO RIO",
+      "posicao": null
+    },
+    {
+      "navio": "MACONDO",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "28/12/2026",
+      "data_hora_iso": "2026-12-28T00:00:00",
+      "calado": "6,75/7,20",
+      "rota": "",
+      "berco": "BRASKARNE",
       "posicao": null
     },
     {
