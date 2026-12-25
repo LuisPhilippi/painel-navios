@@ -1,34 +1,14 @@
 {
-  "gerado_em": "2026-12-25T09:51:25.496531",
+  "gerado_em": "2026-12-25T17:01:29.162810",
   "navios": [
     {
-      "navio": "SANTA CATARINA EXPRESS",
+      "navio": "ACASTOS",
       "status": "ManobraPrevista",
       "data_hora_texto": "25/12/2026",
       "data_hora_iso": "2026-12-25T00:00:00",
-      "calado": "10,10/10,80",
+      "calado": "10,35 EK",
       "rota": "",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
-      "navio": "GOOD PROSPECT",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "25/12/2026",
-      "data_hora_iso": "2026-12-25T00:00:00",
-      "calado": "10,60/11,50",
-      "rota": "Bacia 2",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "INDUSTRIAL DART",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "25/12/2026",
-      "data_hora_iso": "2026-12-25T00:00:00",
-      "calado": "5,10/5,30",
-      "rota": "",
-      "berco": "BARRA DO RIO",
+      "berco": "JBS 1",
       "posicao": null
     },
     {
@@ -42,16 +22,6 @@
       "posicao": null
     },
     {
-      "navio": "ACASTOS",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "25/12/2026",
-      "data_hora_iso": "2026-12-25T00:00:00",
-      "calado": "10,35 EK",
-      "rota": "",
-      "berco": "JBS 1",
-      "posicao": null
-    },
-    {
       "navio": "MACONDO",
       "status": "ManobraPrevista",
       "data_hora_texto": "25/12/2026",
@@ -62,11 +32,21 @@
       "posicao": null
     },
     {
+      "navio": "GOOD PROSPECT",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "26/12/2026",
+      "data_hora_iso": "2026-12-26T00:00:00",
+      "calado": "10,50/11,80",
+      "rota": "",
+      "berco": "JBS 2",
+      "posicao": null
+    },
+    {
       "navio": "MSC INGRID",
       "status": "ManobraPrevista",
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "TBC",
+      "calado": "10,60/10,80",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
@@ -77,7 +57,7 @@
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
       "calado": "8,60/10,60",
-      "rota": "",
+      "rota": "Bacia 2",
       "berco": "PNAVE 03",
       "posicao": null
     },
@@ -149,6 +129,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "INDUSTRIAL DART",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "28/12/2026",
+      "data_hora_iso": "2026-12-28T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "BARRA DO RIO",
       "posicao": null
     },
     {

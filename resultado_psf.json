@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-25T09:51:31.460292",
+  "gerado_em": "2026-12-25T17:01:34.980247",
   "navios": [
     {
       "navio": "Kona Trader",
@@ -11,7 +11,7 @@
       "data_manobra": "25/12/2026 14:15",
       "data_manobra_iso": "2026-12-25T14:15:00",
       "berco": "F3 BARRA",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -239,14 +239,40 @@
       "navio": "CMA CGM Santos",
       "imo": "9649835",
       "agencia": "UNIMAR",
-      "data_chegada_texto": "25/12/2026 10:00",
-      "data_chegada_iso": "2026-12-25T10:00:00",
+      "data_chegada_texto": "25/12/2026 09:52",
+      "data_chegada_iso": "2026-12-25T09:52:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "ITAPOÁ",
       "situacao": null,
-      "secao": "Navios Esperados"
+      "secao": "Navios Fundeados (Barra)"
+    },
+    {
+      "navio": "Orion C",
+      "imo": "9767326",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "25/12/2026 12:20",
+      "data_chegada_iso": "2026-12-25T12:20:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Fundeados (Barra)"
+    },
+    {
+      "navio": "Aquarius Confidence",
+      "imo": "9878371",
+      "agencia": "SEAPORT",
+      "data_chegada_texto": "25/12/2026 12:42",
+      "data_chegada_iso": "2026-12-25T12:42:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Fundeados (Barra)"
     },
     {
       "navio": "Omorfi",
@@ -262,37 +288,11 @@
       "secao": "Navios Esperados"
     },
     {
-      "navio": "Orion C",
-      "imo": "9767326",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "25/12/2026 14:00",
-      "data_chegada_iso": "2026-12-25T14:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
       "navio": "Orfa",
       "imo": "9663099",
       "agencia": "CARGONAVE",
       "data_chegada_texto": "25/12/2026 15:00",
       "data_chegada_iso": "2026-12-25T15:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "Aquarius Confidence",
-      "imo": "9878371",
-      "agencia": "SEAPORT",
-      "data_chegada_texto": "26/12/2026 05:00",
-      "data_chegada_iso": "2026-12-26T05:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
