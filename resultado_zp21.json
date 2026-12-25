@@ -1,16 +1,6 @@
 {
-  "gerado_em": "2026-12-24T21:55:16.025883",
+  "gerado_em": "2026-12-25T02:08:06.388301",
   "navios": [
-    {
-      "navio": "MAERSK PANGANI",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "24/12/2026",
-      "data_hora_iso": "2026-12-24T00:00:00",
-      "calado": "11,60 EK",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
     {
       "navio": "SANTA CATARINA EXPRESS",
       "status": "ManobraPrevista",
