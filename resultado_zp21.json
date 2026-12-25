@@ -1,12 +1,12 @@
 {
-  "gerado_em": "2026-12-25T02:08:06.388301",
+  "gerado_em": "2026-12-25T09:51:25.496531",
   "navios": [
     {
       "navio": "SANTA CATARINA EXPRESS",
       "status": "ManobraPrevista",
       "data_hora_texto": "25/12/2026",
       "data_hora_iso": "2026-12-25T00:00:00",
-      "calado": "10,20/10,95",
+      "calado": "10,10/10,80",
       "rota": "",
       "berco": "PNAVE 03",
       "posicao": null
@@ -16,8 +16,8 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "25/12/2026",
       "data_hora_iso": "2026-12-25T00:00:00",
-      "calado": "10,50/11,60",
-      "rota": "",
+      "calado": "10,60/11,50",
+      "rota": "Bacia 2",
       "berco": "JBS 2",
       "posicao": null
     },

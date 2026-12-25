@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-25T02:08:12.201939",
+  "gerado_em": "2026-12-25T09:51:31.460292",
   "navios": [
     {
       "navio": "Kona Trader",
@@ -236,32 +236,6 @@
       "secao": "Navios Fundeados (Barra)"
     },
     {
-      "navio": "MSC Caterina",
-      "imo": "9705005",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "03/01/2026 12:00",
-      "data_chegada_iso": "2026-01-03T12:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "MSC Rayshmi",
-      "imo": "9785457",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "06/01/2026 21:00",
-      "data_chegada_iso": "2026-01-06T21:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
       "navio": "CMA CGM Santos",
       "imo": "9649835",
       "agencia": "UNIMAR",
@@ -392,6 +366,19 @@
       "secao": "Navios Esperados"
     },
     {
+      "navio": "Copiapo",
+      "imo": "9687526",
+      "agencia": "ROCHAMAR",
+      "data_chegada_texto": "27/12/2026 08:00",
+      "data_chegada_iso": "2026-12-27T08:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
       "navio": "CMA CGM Osmium",
       "imo": "9996757",
       "agencia": "UNIMAR",
@@ -431,19 +418,6 @@
       "secao": "Navios Esperados"
     },
     {
-      "navio": "Copiapo",
-      "imo": "9687526",
-      "agencia": "ROCHAMAR",
-      "data_chegada_texto": "28/12/2026 03:00",
-      "data_chegada_iso": "2026-12-28T03:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
       "navio": "Global Andes",
       "imo": "9633032",
       "agencia": "SEATRADE",
@@ -453,19 +427,6 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "Cosco Shipping Chile",
-      "imo": "9945887",
-      "agencia": "UNIMAR",
-      "data_chegada_texto": "28/12/2026 12:00",
-      "data_chegada_iso": "2026-12-28T12:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
       "situacao": null,
       "secao": "Navios Esperados"
     },
@@ -486,8 +447,8 @@
       "navio": "MSC Yamuna VI",
       "imo": "9288409",
       "agencia": "WILSON SONS",
-      "data_chegada_texto": "29/12/2026 01:00",
-      "data_chegada_iso": "2026-12-29T01:00:00",
+      "data_chegada_texto": "29/12/2026 07:00",
+      "data_chegada_iso": "2026-12-29T07:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
@@ -629,8 +590,8 @@
       "navio": "Maersk San Juan",
       "imo": "9717204",
       "agencia": "LACHMANN",
-      "data_chegada_texto": "02/01/2027 05:00",
-      "data_chegada_iso": "2027-01-02T05:00:00",
+      "data_chegada_texto": "02/01/2027 15:00",
+      "data_chegada_iso": "2027-01-02T15:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
@@ -652,6 +613,45 @@
       "secao": "Navios Esperados"
     },
     {
+      "navio": "MSC Caterina",
+      "imo": "9705005",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "03/01/2027 12:00",
+      "data_chegada_iso": "2027-01-03T12:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Cosco Shipping Chile",
+      "imo": "9945887",
+      "agencia": "UNIMAR",
+      "data_chegada_texto": "04/01/2027 12:00",
+      "data_chegada_iso": "2027-01-04T12:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "CMA CGM Yukon",
+      "imo": "9732606",
+      "agencia": "UNIMAR",
+      "data_chegada_texto": "04/01/2027 23:00",
+      "data_chegada_iso": "2027-01-04T23:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
       "navio": "Babitonga Bay",
       "imo": "9663776",
       "agencia": "WILSON SONS",
@@ -661,6 +661,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "TESC",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "MSC Rayshmi",
+      "imo": "9785457",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "06/01/2027 21:00",
+      "data_chegada_iso": "2027-01-06T21:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
       "situacao": null,
       "secao": "Navios Esperados"
     },
