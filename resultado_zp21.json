@@ -1,34 +1,14 @@
 {
-  "gerado_em": "2026-12-26T09:23:48.589611",
+  "gerado_em": "2026-12-26T15:59:56.497312",
   "navios": [
-    {
-      "navio": "CAPE KORTIA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "26/12/2026",
-      "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "8,50/10,50",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
     {
       "navio": "COSTA DIADEMA",
       "status": "ManobraPrevista",
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
       "calado": "8,50 EK",
-      "rota": "Bacia 2",
+      "rota": "",
       "berco": "JBS 4",
-      "posicao": null
-    },
-    {
-      "navio": "ACASTOS",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "26/12/2026",
-      "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "10,95/11,10",
-      "rota": "Bacia 1",
-      "berco": "JBS 1",
       "posicao": null
     },
     {
@@ -46,7 +26,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "11,70 EK",
+      "calado": "10,95/11,05",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
@@ -62,11 +42,21 @@
       "posicao": null
     },
     {
+      "navio": "CAPE KORTIA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "27/12/2026",
+      "data_hora_iso": "2026-12-27T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
       "navio": "ADVENTURER",
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
       "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "4,00/5,90",
+      "calado": "4,00/6,00",
       "rota": "",
       "berco": "TEPORTI",
       "posicao": null
@@ -82,16 +72,6 @@
       "posicao": null
     },
     {
-      "navio": "MSC BASEL V",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "27/12/2026",
-      "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS",
-      "posicao": null
-    },
-    {
       "navio": "CAPE ARTEMISIO",
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
@@ -102,6 +82,16 @@
       "posicao": null
     },
     {
+      "navio": "MSC JAGUAR IX",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "27/12/2026",
+      "data_hora_iso": "2026-12-27T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS 2",
+      "posicao": null
+    },
+    {
       "navio": "MSC LICIA X",
       "status": "ManobraPrevista",
       "data_hora_texto": "28/12/2026",
@@ -109,6 +99,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "MSC BASEL V",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "28/12/2026",
+      "data_hora_iso": "2026-12-28T00:00:00",
+      "calado": "5,60/8,10",
+      "rota": "",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
@@ -169,16 +169,6 @@
       "calado": "TBC",
       "rota": "",
       "berco": "PNAVE",
-      "posicao": null
-    },
-    {
-      "navio": "MSC JAGUAR IX",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "29/12/2026",
-      "data_hora_iso": "2026-12-29T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS",
       "posicao": null
     },
     {

@@ -1,32 +1,6 @@
 {
-  "gerado_em": "2026-12-26T09:23:57.249779",
+  "gerado_em": "2026-12-26T16:00:02.344646",
   "navios": [
-    {
-      "navio": "CMA CGM Santos",
-      "imo": "9649835",
-      "agencia": "UNIMAR",
-      "data_chegada_texto": "25/12/2026 09:52",
-      "data_chegada_iso": "2026-12-25T09:52:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "26/12/2026 05:00",
-      "data_manobra_iso": "2026-12-26T05:00:00",
-      "berco": "BARRA 902",
-      "situacao": "Em Andamento",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Maersk Eunapolis",
-      "imo": "9964510",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "24/12/2026 15:31",
-      "data_chegada_iso": "2026-12-24T15:31:00",
-      "manobra": "Desatracação e Fundeio",
-      "data_manobra": "26/12/2026 05:00",
-      "data_manobra_iso": "2026-12-26T05:00:00",
-      "berco": "902 F3",
-      "situacao": "Em Andamento",
-      "secao": "Movimentações"
-    },
     {
       "navio": "Federal Illinois",
       "imo": "9860647",
@@ -37,7 +11,7 @@
       "data_manobra": "26/12/2026 12:00",
       "data_manobra_iso": "2026-12-26T12:00:00",
       "berco": "BARRA F5",
-      "situacao": "A Confirmar",
+      "situacao": "Em Andamento",
       "secao": "Movimentações"
     },
     {
@@ -50,7 +24,7 @@
       "data_manobra": "26/12/2026 13:00",
       "data_manobra_iso": "2026-12-26T13:00:00",
       "berco": "BARRA 901",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -63,20 +37,7 @@
       "data_manobra": "26/12/2026 13:00",
       "data_manobra_iso": "2026-12-26T13:00:00",
       "berco": "901 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Barcaça N09",
-      "imo": "9326005",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "21/12/2026 12:45",
-      "data_chegada_iso": "2026-12-21T12:45:00",
-      "manobra": "Desatracação e Fundeio",
-      "data_manobra": "26/12/2026 20:15",
-      "data_manobra_iso": "2026-12-26T20:15:00",
-      "berco": "302 F4 (P1)",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -93,15 +54,15 @@
       "secao": "Movimentações"
     },
     {
-      "navio": "Barcaça N12",
-      "imo": "9326031",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "22/12/2026 07:56",
-      "data_chegada_iso": "2026-12-22T07:56:00",
-      "manobra": "Suspender e Atracar",
+      "navio": "CMA CGM Santos",
+      "imo": "9649835",
+      "agencia": "UNIMAR",
+      "data_chegada_texto": "25/12/2026 09:52",
+      "data_chegada_iso": "2026-12-25T09:52:00",
+      "manobra": "Desatracação e Saída",
       "data_manobra": "26/12/2026 22:00",
       "data_manobra_iso": "2026-12-26T22:00:00",
-      "berco": "F4 (P3) 302",
+      "berco": "902 BARRA",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
@@ -156,6 +117,32 @@
       "berco": "301",
       "situacao": null,
       "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Barcaça N09",
+      "imo": "9326005",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "21/12/2026 12:45",
+      "data_chegada_iso": "2026-12-21T12:45:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "302",
+      "situacao": null,
+      "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Barcaça N12",
+      "imo": "9326031",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "22/12/2026 07:56",
+      "data_chegada_iso": "2026-12-22T07:56:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "F4 (P3)",
+      "situacao": null,
+      "secao": "Navios Fundeados (Internos)"
     },
     {
       "navio": "Panopi",
