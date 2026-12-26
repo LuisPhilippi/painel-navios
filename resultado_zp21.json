@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-26T15:59:56.497312",
+  "gerado_em": "2026-12-26T20:01:22.785840",
   "navios": [
     {
       "navio": "COSTA DIADEMA",
@@ -36,7 +36,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
       "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "8,50 EK",
+      "calado": "7,50 EK",
       "rota": "Bacia 2",
       "berco": "JBS 4",
       "posicao": null
@@ -52,6 +52,16 @@
       "posicao": null
     },
     {
+      "navio": "LOG-IN RESILIENTE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "27/12/2026",
+      "data_hora_iso": "2026-12-27T00:00:00",
+      "calado": "10,70/10,80",
+      "rota": "Bacia 1",
+      "berco": "PNAVE 02",
+      "posicao": null
+    },
+    {
       "navio": "ADVENTURER",
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
@@ -62,23 +72,13 @@
       "posicao": null
     },
     {
-      "navio": "LOG-IN RESILIENTE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "27/12/2026",
-      "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE",
-      "posicao": null
-    },
-    {
       "navio": "CAPE ARTEMISIO",
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
       "data_hora_iso": "2026-12-27T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "PNAVE",
+      "berco": "PNAVE 03",
       "posicao": null
     },
     {
