@@ -1,32 +1,12 @@
 {
-  "gerado_em": "2026-12-26T02:44:39.928047",
+  "gerado_em": "2026-12-26T09:23:48.589611",
   "navios": [
-    {
-      "navio": "GOOD PROSPECT",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "26/12/2026",
-      "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "10,85/11,78",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "MSC INGRID",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "26/12/2026",
-      "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "10,60/10,80",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
     {
       "navio": "CAPE KORTIA",
       "status": "ManobraPrevista",
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "8,60/10,62",
+      "calado": "8,50/10,50",
       "rota": "Bacia 2",
       "berco": "PNAVE 03",
       "posicao": null
@@ -46,9 +26,19 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "TBC",
+      "calado": "10,95/11,10",
       "rota": "Bacia 1",
       "berco": "JBS 1",
+      "posicao": null
+    },
+    {
+      "navio": "MSC INGRID",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "26/12/2026",
+      "data_hora_iso": "2026-12-26T00:00:00",
+      "calado": "11,10/11,60",
+      "rota": "Bacia 2",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
