@@ -1,12 +1,12 @@
 {
-  "gerado_em": "2026-12-25T22:27:06.986814",
+  "gerado_em": "2026-12-26T02:44:39.928047",
   "navios": [
     {
       "navio": "GOOD PROSPECT",
       "status": "ManobraPrevista",
       "data_hora_texto": "26/12/2026",
       "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "10,50/11,83",
+      "calado": "10,85/11,78",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
@@ -52,12 +52,22 @@
       "posicao": null
     },
     {
+      "navio": "ZIM NORFOLK",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "26/12/2026",
+      "data_hora_iso": "2026-12-26T00:00:00",
+      "calado": "11,70 EK",
+      "rota": "",
+      "berco": "JBS 2",
+      "posicao": null
+    },
+    {
       "navio": "MSC MUSICA",
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
       "data_hora_iso": "2026-12-27T00:00:00",
       "calado": "8,50 EK",
-      "rota": "",
+      "rota": "Bacia 2",
       "berco": "JBS 4",
       "posicao": null
     },
