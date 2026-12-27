@@ -1,16 +1,6 @@
 {
-  "gerado_em": "2026-12-27T00:20:06.994131",
+  "gerado_em": "2026-12-27T06:49:32.685047",
   "navios": [
-    {
-      "navio": "ZIM NORFOLK",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "26/12/2026",
-      "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "10,95/11,05",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
     {
       "navio": "MSC MUSICA",
       "status": "ManobraPrevista",
@@ -26,7 +16,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
       "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "TBC",
+      "calado": "7,42/10,00",
       "rota": "",
       "berco": "PNAVE 03",
       "posicao": null
@@ -46,16 +36,26 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
       "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "4,00/6,00",
+      "calado": "4,90/6,00",
       "rota": "",
       "berco": "TEPORTI",
       "posicao": null
     },
     {
-      "navio": "MSC JAGUAR IX",
+      "navio": "ZIM NORFOLK",
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
       "data_hora_iso": "2026-12-27T00:00:00",
+      "calado": "11,60/11,70",
+      "rota": "Bacia 2",
+      "berco": "JBS 2",
+      "posicao": null
+    },
+    {
+      "navio": "MSC JAGUAR IX",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "28/12/2026",
+      "data_hora_iso": "2026-12-28T00:00:00",
       "calado": "TBC",
       "rota": "",
       "berco": "JBS 2",
