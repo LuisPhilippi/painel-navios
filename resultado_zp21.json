@@ -1,26 +1,6 @@
 {
-  "gerado_em": "2026-12-26T20:01:22.785840",
+  "gerado_em": "2026-12-27T00:20:06.994131",
   "navios": [
-    {
-      "navio": "COSTA DIADEMA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "26/12/2026",
-      "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "8,50 EK",
-      "rota": "",
-      "berco": "JBS 4",
-      "posicao": null
-    },
-    {
-      "navio": "MSC INGRID",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "26/12/2026",
-      "data_hora_iso": "2026-12-26T00:00:00",
-      "calado": "11,10/11,60",
-      "rota": "Bacia 2",
-      "berco": "JBS 2",
-      "posicao": null
-    },
     {
       "navio": "ZIM NORFOLK",
       "status": "ManobraPrevista",
@@ -72,16 +52,6 @@
       "posicao": null
     },
     {
-      "navio": "CAPE ARTEMISIO",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "27/12/2026",
-      "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
       "navio": "MSC JAGUAR IX",
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
@@ -119,6 +89,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "BARRA DO RIO",
+      "posicao": null
+    },
+    {
+      "navio": "CAPE ARTEMISIO",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "28/12/2026",
+      "data_hora_iso": "2026-12-28T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE 03",
       "posicao": null
     },
     {
