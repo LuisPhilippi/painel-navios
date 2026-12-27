@@ -1,32 +1,12 @@
 {
-  "gerado_em": "2026-12-27T14:11:44.824126",
+  "gerado_em": "2026-12-27T19:24:46.501524",
   "navios": [
-    {
-      "navio": "LOG-IN RESILIENTE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "27/12/2026",
-      "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "10,70/10,80",
-      "rota": "Bacia 1",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
-    {
-      "navio": "ADVENTURER",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "27/12/2026",
-      "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "4,90/6,00",
-      "rota": "",
-      "berco": "TEPORTI",
-      "posicao": null
-    },
     {
       "navio": "MSC MUSICA",
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
       "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "TBC",
+      "calado": "7,60/7,75",
       "rota": "",
       "berco": "JBS 4",
       "posicao": null
@@ -36,7 +16,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
       "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "11,60/11,70",
+      "calado": "9,50/11,00",
       "rota": "Bacia 2",
       "berco": "JBS 2",
       "posicao": null
@@ -46,19 +26,29 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
       "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "TBC",
+      "calado": "9,40 EK",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
     },
     {
-      "navio": "MSC LICIA X",
+      "navio": "LOG-IN RESILIENTE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "27/12/2026",
+      "data_hora_iso": "2026-12-27T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE 02",
+      "posicao": null
+    },
+    {
+      "navio": "COPIAPO",
       "status": "ManobraPrevista",
       "data_hora_texto": "28/12/2026",
       "data_hora_iso": "2026-12-28T00:00:00",
       "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE",
+      "rota": "Bacia 2",
+      "berco": "PNAVE 02",
       "posicao": null
     },
     {
@@ -76,19 +66,19 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "28/12/2026",
       "data_hora_iso": "2026-12-28T00:00:00",
-      "calado": "TBC",
+      "calado": "7,30/7,65",
       "rota": "",
       "berco": "BARRA DO RIO",
       "posicao": null
     },
     {
-      "navio": "CAPE ARTEMISIO",
+      "navio": "ADVENTURER",
       "status": "ManobraPrevista",
       "data_hora_texto": "28/12/2026",
       "data_hora_iso": "2026-12-28T00:00:00",
-      "calado": "TBC",
+      "calado": "4,00/5,90",
       "rota": "",
-      "berco": "PNAVE 03",
+      "berco": "TEPORTI",
       "posicao": null
     },
     {
@@ -112,16 +102,6 @@
       "posicao": null
     },
     {
-      "navio": "MSC DAKAR X",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "29/12/2026",
-      "data_hora_iso": "2026-12-29T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE",
-      "posicao": null
-    },
-    {
       "navio": "UAL FORTITUDE",
       "status": "ManobraPrevista",
       "data_hora_texto": "29/12/2026",
@@ -132,7 +112,7 @@
       "posicao": null
     },
     {
-      "navio": "COPIAPO",
+      "navio": "MSC LICIA X",
       "status": "ManobraPrevista",
       "data_hora_texto": "29/12/2026",
       "data_hora_iso": "2026-12-29T00:00:00",
@@ -146,6 +126,26 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "29/12/2026",
       "data_hora_iso": "2026-12-29T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "CAPE ARTEMISIO",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "29/12/2026",
+      "data_hora_iso": "2026-12-29T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
+      "navio": "MSC DAKAR X",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "30/12/2026",
+      "data_hora_iso": "2026-12-30T00:00:00",
       "calado": "TBC",
       "rota": "",
       "berco": "PNAVE",
