@@ -1,22 +1,12 @@
 {
-  "gerado_em": "2026-12-27T19:24:46.501524",
+  "gerado_em": "2026-12-27T23:28:26.744073",
   "navios": [
-    {
-      "navio": "MSC MUSICA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "27/12/2026",
-      "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "7,60/7,75",
-      "rota": "",
-      "berco": "JBS 4",
-      "posicao": null
-    },
     {
       "navio": "ZIM NORFOLK",
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
       "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "9,50/11,00",
+      "calado": "9,50/10,90",
       "rota": "Bacia 2",
       "berco": "JBS 2",
       "posicao": null
@@ -36,7 +26,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "27/12/2026",
       "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "TBC",
+      "calado": "10,60/10,80",
       "rota": "",
       "berco": "PNAVE 02",
       "posicao": null
@@ -46,19 +36,29 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "28/12/2026",
       "data_hora_iso": "2026-12-28T00:00:00",
-      "calado": "TBC",
+      "calado": "7,70/9,80",
       "rota": "Bacia 2",
       "berco": "PNAVE 02",
       "posicao": null
     },
     {
-      "navio": "MSC BASEL V",
+      "navio": "CMA CGM OSMIUM",
       "status": "ManobraPrevista",
       "data_hora_texto": "28/12/2026",
       "data_hora_iso": "2026-12-28T00:00:00",
-      "calado": "5,60/8,10",
+      "calado": "TBC",
+      "rota": "Bacia 2",
+      "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
+      "navio": "ADVENTURER",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "28/12/2026",
+      "data_hora_iso": "2026-12-28T00:00:00",
+      "calado": "5,00/6,00",
       "rota": "",
-      "berco": "JBS 2",
+      "berco": "TEPORTI",
       "posicao": null
     },
     {
@@ -72,13 +72,13 @@
       "posicao": null
     },
     {
-      "navio": "ADVENTURER",
+      "navio": "MSC BASEL V",
       "status": "ManobraPrevista",
       "data_hora_texto": "28/12/2026",
       "data_hora_iso": "2026-12-28T00:00:00",
-      "calado": "4,00/5,90",
+      "calado": "5,60/8,10",
       "rota": "",
-      "berco": "TEPORTI",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
@@ -102,17 +102,17 @@
       "posicao": null
     },
     {
-      "navio": "UAL FORTITUDE",
+      "navio": "MSC LICIA X",
       "status": "ManobraPrevista",
       "data_hora_texto": "29/12/2026",
       "data_hora_iso": "2026-12-29T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "BARRA DO RIO",
+      "berco": "PNAVE",
       "posicao": null
     },
     {
-      "navio": "MSC LICIA X",
+      "navio": "COSCO SHIPPING RHINE",
       "status": "ManobraPrevista",
       "data_hora_texto": "29/12/2026",
       "data_hora_iso": "2026-12-29T00:00:00",
@@ -159,6 +159,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "UAL FORTITUDE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "02/01/2027",
+      "data_hora_iso": "2027-01-02T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "BARRA DO RIO",
       "posicao": null
     },
     {
