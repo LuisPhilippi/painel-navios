@@ -1,36 +1,6 @@
 {
-  "gerado_em": "2026-12-27T23:28:26.744073",
+  "gerado_em": "2026-12-28T04:39:15.441638",
   "navios": [
-    {
-      "navio": "ZIM NORFOLK",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "27/12/2026",
-      "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "9,50/10,90",
-      "rota": "Bacia 2",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "MSC JAGUAR IX",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "27/12/2026",
-      "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "9,40 EK",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "LOG-IN RESILIENTE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "27/12/2026",
-      "data_hora_iso": "2026-12-27T00:00:00",
-      "calado": "10,60/10,80",
-      "rota": "",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
     {
       "navio": "COPIAPO",
       "status": "ManobraPrevista",
@@ -49,6 +19,16 @@
       "calado": "TBC",
       "rota": "Bacia 2",
       "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
+      "navio": "MSC JAGUAR IX",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "28/12/2026",
+      "data_hora_iso": "2026-12-28T00:00:00",
+      "calado": "8,40/8,60",
+      "rota": "Bacia 2",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
