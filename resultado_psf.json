@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-29T05:50:40.110931",
+  "gerado_em": "2026-12-29T14:30:15.174512",
   "navios": [
     {
       "navio": "Barcaça N12",
@@ -8,10 +8,10 @@
       "data_chegada_texto": "22/12/2026 07:56",
       "data_chegada_iso": "2026-12-22T07:56:00",
       "manobra": "Desatracação e Fundeio",
-      "data_manobra": "29/12/2026 10:30",
-      "data_manobra_iso": "2026-12-29T10:30:00",
+      "data_manobra": "29/12/2026 11:00",
+      "data_manobra_iso": "2026-12-29T11:00:00",
       "berco": "302 F1",
-      "situacao": "A Confirmar",
+      "situacao": "Em Andamento",
       "secao": "Movimentações"
     },
     {
@@ -24,44 +24,18 @@
       "data_manobra": "29/12/2026 12:30",
       "data_manobra_iso": "2026-12-29T12:30:00",
       "berco": "BARRA 302",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Ultra Ocelot",
-      "imo": "9871191",
-      "agencia": "ALPHAMAR",
-      "data_chegada_texto": "21/12/2026 09:48",
-      "data_chegada_iso": "2026-12-21T09:48:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "29/12/2026 12:45",
-      "data_manobra_iso": "2026-12-29T12:45:00",
-      "berco": "BARRA 101",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Atlantic Samurai",
-      "imo": "9783980",
-      "agencia": "LITORAL",
-      "data_chegada_texto": "21/12/2026 10:45",
-      "data_chegada_iso": "2026-12-21T10:45:00",
-      "manobra": "Desatracação e Fundeio",
-      "data_manobra": "29/12/2026 12:45",
-      "data_manobra_iso": "2026-12-29T12:45:00",
-      "berco": "101 F5",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
       "navio": "YM Movement",
       "imo": "9660011",
       "agencia": "UNIMAR",
-      "data_chegada_texto": "29/12/2026 13:00",
-      "data_chegada_iso": "2026-12-29T13:00:00",
+      "data_chegada_texto": "29/12/2026 14:30",
+      "data_chegada_iso": "2026-12-29T14:30:00",
       "manobra": "Entrada e Fundeio",
-      "data_manobra": "29/12/2026 13:00",
-      "data_manobra_iso": "2026-12-29T13:00:00",
+      "data_manobra": "29/12/2026 14:30",
+      "data_manobra_iso": "2026-12-29T14:30:00",
       "berco": "BARRA F5",
       "situacao": "A Confirmar",
       "secao": "Navios Esperados"
@@ -70,14 +44,14 @@
       "navio": "MSC Yamuna VI",
       "imo": "9288409",
       "agencia": "WILSON SONS",
-      "data_chegada_texto": "29/12/2026 11:00",
-      "data_chegada_iso": "2026-12-29T11:00:00",
+      "data_chegada_texto": "29/12/2026 10:30",
+      "data_chegada_iso": "2026-12-29T10:30:00",
       "manobra": "Entrada e Atracação",
       "data_manobra": "29/12/2026 16:00",
       "data_manobra_iso": "2026-12-29T16:00:00",
       "berco": "BARRA 902",
       "situacao": "A Confirmar",
-      "secao": "Navios Esperados"
+      "secao": "Movimentações"
     },
     {
       "navio": "Maersk Leon",
@@ -89,6 +63,32 @@
       "data_manobra": "29/12/2026 16:00",
       "data_manobra_iso": "2026-12-29T16:00:00",
       "berco": "902 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Ultra Ocelot",
+      "imo": "9871191",
+      "agencia": "ALPHAMAR",
+      "data_chegada_texto": "21/12/2026 09:48",
+      "data_chegada_iso": "2026-12-21T09:48:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "29/12/2026 17:45",
+      "data_manobra_iso": "2026-12-29T17:45:00",
+      "berco": "BARRA 101",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Atlantic Samurai",
+      "imo": "9783980",
+      "agencia": "LITORAL",
+      "data_chegada_texto": "21/12/2026 10:45",
+      "data_chegada_iso": "2026-12-21T10:45:00",
+      "manobra": "Desatracação e Fundeio",
+      "data_manobra": "29/12/2026 17:45",
+      "data_manobra_iso": "2026-12-29T17:45:00",
+      "berco": "101 F3",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
@@ -249,24 +249,24 @@
       "secao": "Navios Fundeados (Barra)"
     },
     {
-      "navio": "Wisdom Diva",
-      "imo": "9959759",
-      "agencia": "ALPHAMAR",
-      "data_chegada_texto": "29/12/2026 12:00",
-      "data_chegada_iso": "2026-12-29T12:00:00",
+      "navio": "Global Andes",
+      "imo": "9633032",
+      "agencia": "SEATRADE",
+      "data_chegada_texto": "29/12/2026 10:40",
+      "data_chegada_iso": "2026-12-29T10:40:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "SFS",
       "situacao": null,
-      "secao": "Navios Esperados"
+      "secao": "Navios Fundeados (Barra)"
     },
     {
-      "navio": "Global Andes",
-      "imo": "9633032",
-      "agencia": "SEATRADE",
-      "data_chegada_texto": "29/12/2026 13:00",
-      "data_chegada_iso": "2026-12-29T13:00:00",
+      "navio": "Wisdom Diva",
+      "imo": "9959759",
+      "agencia": "ALPHAMAR",
+      "data_chegada_texto": "29/12/2026 12:00",
+      "data_chegada_iso": "2026-12-29T12:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,

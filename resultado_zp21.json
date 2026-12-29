@@ -1,54 +1,14 @@
 {
-  "gerado_em": "2026-12-29T05:50:34.039155",
+  "gerado_em": "2026-12-29T14:30:08.737924",
   "navios": [
-    {
-      "navio": "MSC BASEL V",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "29/12/2026",
-      "data_hora_iso": "2026-12-29T00:00:00",
-      "calado": "TBC",
-      "rota": "Bacia 1",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "INDUSTRIAL DART",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "29/12/2026",
-      "data_hora_iso": "2026-12-29T00:00:00",
-      "calado": "7,30/7,55",
-      "rota": "",
-      "berco": "BARRA DO RIO",
-      "posicao": null
-    },
     {
       "navio": "MSC LICIA X",
       "status": "ManobraPrevista",
       "data_hora_texto": "29/12/2026",
       "data_hora_iso": "2026-12-29T00:00:00",
       "calado": "10,10/10,30",
-      "rota": "Bacia 1",
+      "rota": "Bacia 2",
       "berco": "PNAVE 02",
-      "posicao": null
-    },
-    {
-      "navio": "MACONDO",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "29/12/2026",
-      "data_hora_iso": "2026-12-29T00:00:00",
-      "calado": "6,75/7,20",
-      "rota": "Bacia 1",
-      "berco": "BRASKARNE",
-      "posicao": null
-    },
-    {
-      "navio": "FERASET",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "29/12/2026",
-      "data_hora_iso": "2026-12-29T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "BRASKARNE",
       "posicao": null
     },
     {
@@ -56,7 +16,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "30/12/2026",
       "data_hora_iso": "2026-12-30T00:00:00",
-      "calado": "TBC",
+      "calado": "10,20/11,20",
       "rota": "",
       "berco": "JBS 2",
       "posicao": null
@@ -79,6 +39,26 @@
       "calado": "9,80/10,10",
       "rota": "",
       "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
+      "navio": "MACONDO",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "30/12/2026",
+      "data_hora_iso": "2026-12-30T00:00:00",
+      "calado": "6,75/7,20",
+      "rota": "Bacia 1",
+      "berco": "BRASKARNE",
+      "posicao": null
+    },
+    {
+      "navio": "FERASET",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "30/12/2026",
+      "data_hora_iso": "2026-12-30T00:00:00",
+      "calado": "3,45/5,80",
+      "rota": "",
+      "berco": "BRASKARNE",
       "posicao": null
     },
     {
@@ -136,19 +116,9 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "01/01/2027",
       "data_hora_iso": "2027-01-01T00:00:00",
-      "calado": "TBC",
+      "calado": "11,40/12,20",
       "rota": "",
       "berco": "PNAVE",
-      "posicao": null
-    },
-    {
-      "navio": "UAL FORTITUDE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "02/01/2027",
-      "data_hora_iso": "2027-01-02T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "BARRA DO RIO",
       "posicao": null
     },
     {
@@ -169,6 +139,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "UAL FORTITUDE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "04/01/2027",
+      "data_hora_iso": "2027-01-04T00:00:00",
+      "calado": "6,05/6,30",
+      "rota": "",
+      "berco": "BARRA DO RIO",
       "posicao": null
     },
     {
