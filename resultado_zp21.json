@@ -1,56 +1,6 @@
 {
-  "gerado_em": "2026-12-30T10:15:59.501995",
+  "gerado_em": "2026-12-30T18:14:42.583448",
   "navios": [
-    {
-      "navio": "CMA CGM OSMIUM",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "30/12/2026",
-      "data_hora_iso": "2026-12-30T00:00:00",
-      "calado": "7,90/10,20",
-      "rota": "",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
-      "navio": "COSCO SHIPPING RHINE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "30/12/2026",
-      "data_hora_iso": "2026-12-30T00:00:00",
-      "calado": "9,80/10,10",
-      "rota": "Bacia 2",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
-      "navio": "MAERSK LEON",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "30/12/2026",
-      "data_hora_iso": "2026-12-30T00:00:00",
-      "calado": "10,10/11,40",
-      "rota": "",
-      "berco": "JBS 2",
-      "posicao": null
-    },
-    {
-      "navio": "MSC LICIA X",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "30/12/2026",
-      "data_hora_iso": "2026-12-30T00:00:00",
-      "calado": "10,40/10,60",
-      "rota": "",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
-    {
-      "navio": "HMM JADE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "30/12/2026",
-      "data_hora_iso": "2026-12-30T00:00:00",
-      "calado": "11,40/12,20",
-      "rota": "Bacia 1",
-      "berco": "PNAVE 02",
-      "posicao": null
-    },
     {
       "navio": "MACONDO",
       "status": "ManobraPrevista",
@@ -72,10 +22,20 @@
       "posicao": null
     },
     {
-      "navio": "HMM PLATINUM",
+      "navio": "COSCO SHIPPING RHINE",
       "status": "ManobraPrevista",
       "data_hora_texto": "30/12/2026",
       "data_hora_iso": "2026-12-30T00:00:00",
+      "calado": "7,20/9,40",
+      "rota": "",
+      "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
+      "navio": "HMM PLATINUM",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "31/12/2026",
+      "data_hora_iso": "2026-12-31T00:00:00",
       "calado": "10,80/11,70",
       "rota": "Bacia 1",
       "berco": "PNAVE 03",
@@ -119,6 +79,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "JBS 2",
+      "posicao": null
+    },
+    {
+      "navio": "HMM JADE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "02/01/2027",
+      "data_hora_iso": "2027-01-02T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE",
       "posicao": null
     },
     {
@@ -192,16 +162,6 @@
       "posicao": null
     },
     {
-      "navio": "BBC GENEVA",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "05/01/2027",
-      "data_hora_iso": "2027-01-05T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "TEPORTI",
-      "posicao": null
-    },
-    {
       "navio": "MSC NERISSA V",
       "status": "ManobraPrevista",
       "data_hora_texto": "05/01/2027",
@@ -209,6 +169,26 @@
       "calado": "TBC",
       "rota": "",
       "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "CAPE PIONEER",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "07/01/2027",
+      "data_hora_iso": "2027-01-07T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "BBC GENEVA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "07/01/2027",
+      "data_hora_iso": "2027-01-07T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "TEPORTI",
       "posicao": null
     },
     {
