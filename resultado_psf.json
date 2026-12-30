@@ -1,32 +1,6 @@
 {
-  "gerado_em": "2026-12-29T21:43:02.412971",
+  "gerado_em": "2026-12-30T02:24:15.144926",
   "navios": [
-    {
-      "navio": "Ultra Ocelot",
-      "imo": "9871191",
-      "agencia": "ALPHAMAR",
-      "data_chegada_texto": "21/12/2026 09:48",
-      "data_chegada_iso": "2026-12-21T09:48:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "30/12/2026 00:30",
-      "data_manobra_iso": "2026-12-30T00:30:00",
-      "berco": "BARRA 101",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Atlantic Samurai",
-      "imo": "9783980",
-      "agencia": "LITORAL",
-      "data_chegada_texto": "21/12/2026 10:45",
-      "data_chegada_iso": "2026-12-21T10:45:00",
-      "manobra": "Desatracação e Fundeio",
-      "data_manobra": "30/12/2026 00:30",
-      "data_manobra_iso": "2026-12-30T00:30:00",
-      "berco": "101 F3",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
     {
       "navio": "YM Movement",
       "imo": "9660011",
@@ -50,6 +24,32 @@
       "data_manobra": "30/12/2026 05:00",
       "data_manobra_iso": "2026-12-30T05:00:00",
       "berco": "901 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Ultra Ocelot",
+      "imo": "9871191",
+      "agencia": "ALPHAMAR",
+      "data_chegada_texto": "21/12/2026 09:48",
+      "data_chegada_iso": "2026-12-21T09:48:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "30/12/2026 06:30",
+      "data_manobra_iso": "2026-12-30T06:30:00",
+      "berco": "BARRA 101",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Atlantic Samurai",
+      "imo": "9783980",
+      "agencia": "LITORAL",
+      "data_chegada_texto": "21/12/2026 10:45",
+      "data_chegada_iso": "2026-12-21T10:45:00",
+      "manobra": "Desatracação e Fundeio",
+      "data_manobra": "30/12/2026 06:30",
+      "data_manobra_iso": "2026-12-30T06:30:00",
+      "berco": "101 F3",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
