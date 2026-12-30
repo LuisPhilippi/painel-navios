@@ -1,24 +1,14 @@
 {
-  "gerado_em": "2026-12-30T02:24:09.163888",
+  "gerado_em": "2026-12-30T10:15:59.501995",
   "navios": [
     {
       "navio": "CMA CGM OSMIUM",
       "status": "ManobraPrevista",
       "data_hora_texto": "30/12/2026",
       "data_hora_iso": "2026-12-30T00:00:00",
-      "calado": "7,80/10,00",
+      "calado": "7,90/10,20",
       "rota": "",
       "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
-      "navio": "MAERSK LEON",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "30/12/2026",
-      "data_hora_iso": "2026-12-30T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "JBS 2",
       "posicao": null
     },
     {
@@ -29,6 +19,16 @@
       "calado": "9,80/10,10",
       "rota": "Bacia 2",
       "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
+      "navio": "MAERSK LEON",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "30/12/2026",
+      "data_hora_iso": "2026-12-30T00:00:00",
+      "calado": "10,10/11,40",
+      "rota": "",
+      "berco": "JBS 2",
       "posicao": null
     },
     {
@@ -86,7 +86,7 @@
       "status": "ManobraPrevista",
       "data_hora_texto": "31/12/2026",
       "data_hora_iso": "2026-12-31T00:00:00",
-      "calado": "TBC",
+      "calado": "9,75 EK",
       "rota": "",
       "berco": "PNAVE",
       "posicao": null
