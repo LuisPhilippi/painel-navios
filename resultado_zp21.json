@@ -1,16 +1,6 @@
 {
-  "gerado_em": "2026-12-31T07:39:36.311230",
+  "gerado_em": "2026-12-31T15:57:23.758791",
   "navios": [
-    {
-      "navio": "COSCO SHIPPING RHINE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "31/12/2026",
-      "data_hora_iso": "2026-12-31T00:00:00",
-      "calado": "7,20/9,40",
-      "rota": "",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
     {
       "navio": "LOG-IN POLARIS",
       "status": "ManobraPrevista",
@@ -24,8 +14,8 @@
     {
       "navio": "HMM JADE",
       "status": "ManobraPrevista",
-      "data_hora_texto": "31/12/2026",
-      "data_hora_iso": "2026-12-31T00:00:00",
+      "data_hora_texto": "01/01/2027",
+      "data_hora_iso": "2027-01-01T00:00:00",
       "calado": "10,80/11,70",
       "rota": "",
       "berco": "PNAVE 02",
@@ -79,6 +69,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "PNAVE",
+      "posicao": null
+    },
+    {
+      "navio": "MSC MUSICA",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "03/01/2027",
+      "data_hora_iso": "2027-01-03T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS",
       "posicao": null
     },
     {
