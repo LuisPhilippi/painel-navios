@@ -1,43 +1,13 @@
 {
-  "gerado_em": "2026-12-30T18:14:42.583448",
+  "gerado_em": "2026-12-31T00:18:11.705542",
   "navios": [
-    {
-      "navio": "MACONDO",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "30/12/2026",
-      "data_hora_iso": "2026-12-30T00:00:00",
-      "calado": "6,75/7,20",
-      "rota": "Bacia 1",
-      "berco": "BRASKARNE",
-      "posicao": null
-    },
-    {
-      "navio": "FERASET",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "30/12/2026",
-      "data_hora_iso": "2026-12-30T00:00:00",
-      "calado": "3,45/5,80",
-      "rota": "",
-      "berco": "BRASKARNE",
-      "posicao": null
-    },
     {
       "navio": "COSCO SHIPPING RHINE",
       "status": "ManobraPrevista",
-      "data_hora_texto": "30/12/2026",
-      "data_hora_iso": "2026-12-30T00:00:00",
-      "calado": "7,20/9,40",
-      "rota": "",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
-    {
-      "navio": "HMM PLATINUM",
-      "status": "ManobraPrevista",
       "data_hora_texto": "31/12/2026",
       "data_hora_iso": "2026-12-31T00:00:00",
-      "calado": "10,80/11,70",
-      "rota": "Bacia 1",
+      "calado": "7,20/9,40",
+      "rota": "",
       "berco": "PNAVE 03",
       "posicao": null
     },
@@ -48,7 +18,27 @@
       "data_hora_iso": "2026-12-31T00:00:00",
       "calado": "9,75 EK",
       "rota": "",
-      "berco": "PNAVE",
+      "berco": "PNAVE 03",
+      "posicao": null
+    },
+    {
+      "navio": "HMM JADE",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "31/12/2026",
+      "data_hora_iso": "2026-12-31T00:00:00",
+      "calado": "10,80/11,70",
+      "rota": "",
+      "berco": "PNAVE 02",
+      "posicao": null
+    },
+    {
+      "navio": "HMM PLATINUM",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "01/01/2027",
+      "data_hora_iso": "2027-01-01T00:00:00",
+      "calado": "10,80/11,70",
+      "rota": "",
+      "berco": "PNAVE 01",
       "posicao": null
     },
     {
@@ -58,17 +48,7 @@
       "data_hora_iso": "2027-01-01T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "PNAVE",
-      "posicao": null
-    },
-    {
-      "navio": "XIAMEN EXPRESS",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "01/01/2027",
-      "data_hora_iso": "2027-01-01T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE",
+      "berco": "PNAVE 03",
       "posicao": null
     },
     {
@@ -82,23 +62,13 @@
       "posicao": null
     },
     {
-      "navio": "HMM JADE",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "02/01/2027",
-      "data_hora_iso": "2027-01-02T00:00:00",
-      "calado": "TBC",
-      "rota": "",
-      "berco": "PNAVE",
-      "posicao": null
-    },
-    {
       "navio": "COSTA DIADEMA",
       "status": "ManobraPrevista",
       "data_hora_texto": "02/01/2027",
       "data_hora_iso": "2027-01-02T00:00:00",
       "calado": "TBC",
       "rota": "",
-      "berco": "JBS",
+      "berco": "JBS 4",
       "posicao": null
     },
     {
@@ -132,6 +102,16 @@
       "posicao": null
     },
     {
+      "navio": "HAM 316",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "04/01/2027",
+      "data_hora_iso": "2027-01-04T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS 1",
+      "posicao": null
+    },
+    {
       "navio": "NC BRUMA",
       "status": "ManobraPrevista",
       "data_hora_texto": "04/01/2027",
@@ -139,6 +119,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "FERASET",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "04/01/2027",
+      "data_hora_iso": "2027-01-04T00:00:00",
+      "calado": "TBC",
+      "rota": "Bacia 1",
+      "berco": "BRASKARNE",
       "posicao": null
     },
     {
@@ -189,6 +179,36 @@
       "calado": "TBC",
       "rota": "",
       "berco": "TEPORTI",
+      "posicao": null
+    },
+    {
+      "navio": "MAERSK KARUN",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "08/01/2027",
+      "data_hora_iso": "2027-01-08T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "SANTA INES",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "09/01/2027",
+      "data_hora_iso": "2027-01-09T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "JBS",
+      "posicao": null
+    },
+    {
+      "navio": "XIAMEN EXPRESS",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "09/01/2027",
+      "data_hora_iso": "2027-01-09T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE",
       "posicao": null
     },
     {

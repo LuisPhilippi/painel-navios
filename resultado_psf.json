@@ -1,31 +1,18 @@
 {
-  "gerado_em": "2026-12-30T18:14:48.799154",
+  "gerado_em": "2026-12-31T00:18:19.757969",
   "navios": [
     {
-      "navio": "San Felix",
-      "imo": "9698630",
+      "navio": "San Lorenzo Maersk",
+      "imo": "9622227",
       "agencia": "LACHMANN",
-      "data_chegada_texto": "30/12/2026 11:15",
-      "data_chegada_iso": "2026-12-30T11:15:00",
+      "data_chegada_texto": "31/12/2026 02:00",
+      "data_chegada_iso": "2026-12-31T02:00:00",
       "manobra": "Entrada e Atracação",
-      "data_manobra": "30/12/2026 19:00",
-      "data_manobra_iso": "2026-12-30T19:00:00",
-      "berco": "BARRA 902",
+      "data_manobra": "31/12/2026 05:00",
+      "data_manobra_iso": "2026-12-31T05:00:00",
+      "berco": "BARRA 901",
       "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "MSC Yamuna VI",
-      "imo": "9288409",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "29/12/2026 10:30",
-      "data_chegada_iso": "2026-12-29T10:30:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "30/12/2026 19:00",
-      "data_manobra_iso": "2026-12-30T19:00:00",
-      "berco": "902 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
+      "secao": "Navios Esperados"
     },
     {
       "navio": "YM Movement",
@@ -33,12 +20,64 @@
       "agencia": "UNIMAR",
       "data_chegada_texto": "30/12/2026 04:57",
       "data_chegada_iso": "2026-12-30T04:57:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "901",
-      "situacao": null,
-      "secao": "Navios Atracados"
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "31/12/2026 05:00",
+      "data_manobra_iso": "2026-12-31T05:00:00",
+      "berco": "901 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Pax Mundi",
+      "imo": "9690509",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "28/12/2026 06:45",
+      "data_chegada_iso": "2026-12-28T06:45:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "31/12/2026 07:15",
+      "data_manobra_iso": "2026-12-31T07:15:00",
+      "berco": "BARRA 102",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Federal Illinois",
+      "imo": "9860647",
+      "agencia": "OCEÂNICA",
+      "data_chegada_texto": "18/12/2026 17:06",
+      "data_chegada_iso": "2026-12-18T17:06:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "31/12/2026 07:15",
+      "data_manobra_iso": "2026-12-31T07:15:00",
+      "berco": "102 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Maersk Ganges",
+      "imo": "9694581",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "30/12/2026 19:00",
+      "data_chegada_iso": "2026-12-30T19:00:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "31/12/2026 14:45",
+      "data_manobra_iso": "2026-12-31T14:45:00",
+      "berco": "BARRA 902",
+      "situacao": "A Confirmar",
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "San Felix",
+      "imo": "9698630",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "30/12/2026 11:15",
+      "data_chegada_iso": "2026-12-30T11:15:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "31/12/2026 14:45",
+      "data_manobra_iso": "2026-12-31T14:45:00",
+      "berco": "902 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
     },
     {
       "navio": "Ultra Ocelot",
@@ -50,19 +89,6 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "101",
-      "situacao": null,
-      "secao": "Navios Atracados"
-    },
-    {
-      "navio": "Federal Illinois",
-      "imo": "9860647",
-      "agencia": "OCEÂNICA",
-      "data_chegada_texto": "18/12/2026 17:06",
-      "data_chegada_iso": "2026-12-18T17:06:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "102",
       "situacao": null,
       "secao": "Navios Atracados"
     },
@@ -223,19 +249,6 @@
       "secao": "Navios Fundeados (Barra)"
     },
     {
-      "navio": "Pax Mundi",
-      "imo": "9690509",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "28/12/2026 06:45",
-      "data_chegada_iso": "2026-12-28T06:45:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Fundeados (Barra)"
-    },
-    {
       "navio": "Global Andes",
       "imo": "9633032",
       "agencia": "SEATRADE",
@@ -288,43 +301,17 @@
       "secao": "Navios Fundeados (Barra)"
     },
     {
-      "navio": "Orfa",
-      "imo": "9663099",
-      "agencia": "CARGONAVE",
-      "data_chegada_texto": "30/12/2026 15:00",
-      "data_chegada_iso": "2026-12-30T15:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "Maersk Ganges",
-      "imo": "9694581",
+      "navio": "Maersk Venezia",
+      "imo": "9344681",
       "agencia": "LACHMANN",
-      "data_chegada_texto": "30/12/2026 19:00",
-      "data_chegada_iso": "2026-12-30T19:00:00",
+      "data_chegada_texto": "30/12/2026 19:06",
+      "data_chegada_iso": "2026-12-30T19:06:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "ITAPOÁ",
       "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
-      "navio": "San Lorenzo Maersk",
-      "imo": "9622227",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "31/12/2026 02:00",
-      "data_chegada_iso": "2026-12-31T02:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Esperados"
+      "secao": "Navios Fundeados (Barra)"
     },
     {
       "navio": "ESL Mundra",
@@ -366,19 +353,6 @@
       "secao": "Navios Esperados"
     },
     {
-      "navio": "Maersk Venezia",
-      "imo": "9344681",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "01/01/2027 20:00",
-      "data_chegada_iso": "2027-01-01T20:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "ITAPOÁ",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
       "navio": "Maersk San Juan",
       "imo": "9717204",
       "agencia": "LACHMANN",
@@ -388,6 +362,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Orfa",
+      "imo": "9663099",
+      "agencia": "CARGONAVE",
+      "data_chegada_texto": "02/01/2027 13:00",
+      "data_chegada_iso": "2027-01-02T13:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
       "situacao": null,
       "secao": "Navios Esperados"
     },
@@ -665,6 +652,19 @@
       "secao": "Navios Esperados"
     },
     {
+      "navio": "Unity Triton",
+      "imo": "9764104",
+      "agencia": "LITORAL",
+      "data_chegada_texto": "12/01/2027 00:00",
+      "data_chegada_iso": "2027-01-12T00:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
       "navio": "Ever Far",
       "imo": "9850862",
       "agencia": "SEATRADE",
@@ -774,6 +774,19 @@
       "agencia": "ORION",
       "data_chegada_texto": "27/01/2027 13:00",
       "data_chegada_iso": "2027-01-27T13:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "MY Mira",
+      "imo": "9559690",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "30/01/2027 07:00",
+      "data_chegada_iso": "2027-01-30T07:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
