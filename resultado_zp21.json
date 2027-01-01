@@ -1,16 +1,6 @@
 {
-  "gerado_em": "2026-12-31T21:45:07.104176",
+  "gerado_em": "2027-01-01T02:24:07.568558",
   "navios": [
-    {
-      "navio": "LOG-IN POLARIS",
-      "status": "ManobraPrevista",
-      "data_hora_texto": "31/12/2026",
-      "data_hora_iso": "2026-12-31T00:00:00",
-      "calado": "9,75 EK",
-      "rota": "Bacia 1",
-      "berco": "PNAVE 03",
-      "posicao": null
-    },
     {
       "navio": "HMM JADE",
       "status": "ManobraPrevista",
@@ -39,6 +29,16 @@
       "calado": "TBC",
       "rota": "",
       "berco": "JBS 2",
+      "posicao": null
+    },
+    {
+      "navio": "LOG-IN POLARIS",
+      "status": "ManobraPrevista",
+      "data_hora_texto": "01/01/2027",
+      "data_hora_iso": "2027-01-01T00:00:00",
+      "calado": "TBC",
+      "rota": "",
+      "berco": "PNAVE 03",
       "posicao": null
     },
     {
