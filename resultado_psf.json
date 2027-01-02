@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2027-01-01T18:43:10.739436",
+  "gerado_em": "2027-01-02T00:26:56.071117",
   "navios": [
     {
       "navio": "Maersk Acadia",
@@ -8,10 +8,10 @@
       "data_chegada_texto": "30/12/2026 13:12",
       "data_chegada_iso": "2026-12-30T13:12:00",
       "manobra": "Entrada e Atracação",
-      "data_manobra": "01/01/2027 18:00",
-      "data_manobra_iso": "2027-01-01T18:00:00",
+      "data_manobra": "01/01/2027 23:00",
+      "data_manobra_iso": "2027-01-01T23:00:00",
       "berco": "BARRA 901",
-      "situacao": "A Confirmar",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
@@ -20,11 +20,11 @@
       "agencia": "LACHMANN",
       "data_chegada_texto": "31/12/2026 05:00",
       "data_chegada_iso": "2026-12-31T05:00:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "01/01/2027 18:00",
-      "data_manobra_iso": "2027-01-01T18:00:00",
-      "berco": "901 BARRA",
-      "situacao": "A Confirmar",
+      "manobra": "Desatracação e Fundeio",
+      "data_manobra": "01/01/2027 23:00",
+      "data_manobra_iso": "2027-01-01T23:00:00",
+      "berco": "901 F5",
+      "situacao": "Confirmado",
       "secao": "Movimentações"
     },
     {
