@@ -1,32 +1,6 @@
 {
-  "gerado_em": "2027-01-02T00:26:56.071117",
+  "gerado_em": "2027-01-02T07:28:23.230580",
   "navios": [
-    {
-      "navio": "Maersk Acadia",
-      "imo": "9928188",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "30/12/2026 13:12",
-      "data_chegada_iso": "2026-12-30T13:12:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "01/01/2027 23:00",
-      "data_manobra_iso": "2027-01-01T23:00:00",
-      "berco": "BARRA 901",
-      "situacao": "Confirmado",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "San Lorenzo Maersk",
-      "imo": "9622227",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "31/12/2026 05:00",
-      "data_chegada_iso": "2026-12-31T05:00:00",
-      "manobra": "Desatracação e Fundeio",
-      "data_manobra": "01/01/2027 23:00",
-      "data_manobra_iso": "2027-01-01T23:00:00",
-      "berco": "901 F5",
-      "situacao": "Confirmado",
-      "secao": "Movimentações"
-    },
     {
       "navio": "Global Andes",
       "imo": "9633032",
@@ -37,6 +11,19 @@
       "data_manobra": "02/01/2027 03:00",
       "data_manobra_iso": "2027-01-02T03:00:00",
       "berco": "BARRA 301",
+      "situacao": "Em Andamento",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "San Lorenzo Maersk",
+      "imo": "9622227",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "31/12/2026 05:00",
+      "data_chegada_iso": "2026-12-31T05:00:00",
+      "manobra": "Suspender e Sair",
+      "data_manobra": "02/01/2027 07:30",
+      "data_manobra_iso": "2027-01-02T07:30:00",
+      "berco": "F5 BARRA",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
@@ -141,6 +128,19 @@
       "data_manobra": "02/01/2027 21:15",
       "data_manobra_iso": "2027-01-02T21:15:00",
       "berco": "101 F3",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Maersk Acadia",
+      "imo": "9928188",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "30/12/2026 13:12",
+      "data_chegada_iso": "2026-12-30T13:12:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "02/01/2027 23:30",
+      "data_manobra_iso": "2027-01-02T23:30:00",
+      "berco": "901 BARRA",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
@@ -301,30 +301,17 @@
       "secao": "Navios Fundeados (Barra)"
     },
     {
-      "navio": "Orfa",
-      "imo": "9663099",
-      "agencia": "CARGONAVE",
-      "data_chegada_texto": "02/01/2027 13:00",
-      "data_chegada_iso": "2027-01-02T13:00:00",
-      "manobra": null,
-      "data_manobra": null,
-      "data_manobra_iso": null,
-      "berco": "SFS",
-      "situacao": null,
-      "secao": "Navios Esperados"
-    },
-    {
       "navio": "Pedro Alvares Cabral",
       "imo": "9603219",
       "agencia": "LACHMANN",
-      "data_chegada_texto": "02/01/2027 19:00",
-      "data_chegada_iso": "2027-01-02T19:00:00",
+      "data_chegada_texto": "01/01/2027 22:00",
+      "data_chegada_iso": "2027-01-01T22:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "ITAPOÁ",
       "situacao": null,
-      "secao": "Navios Esperados"
+      "secao": "Navios Fundeados (Barra)"
     },
     {
       "navio": "Wisdom Diva",
@@ -414,6 +401,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "TESC",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "Orfa",
+      "imo": "9663099",
+      "agencia": "CARGONAVE",
+      "data_chegada_texto": "05/01/2027 13:00",
+      "data_chegada_iso": "2027-01-05T13:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "SFS",
       "situacao": null,
       "secao": "Navios Esperados"
     },
@@ -574,6 +574,19 @@
       "secao": "Navios Esperados"
     },
     {
+      "navio": "MSC Michela",
+      "imo": "9720512",
+      "agencia": "WILSON SONS",
+      "data_chegada_texto": "09/01/2027 12:00",
+      "data_chegada_iso": "2027-01-09T12:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
       "navio": "Cap San Maleas",
       "imo": "9633941",
       "agencia": "LACHMANN",
@@ -587,11 +600,11 @@
       "secao": "Navios Esperados"
     },
     {
-      "navio": "MSC Michela",
-      "imo": "9720512",
-      "agencia": "WILSON SONS",
-      "data_chegada_texto": "09/01/2027 22:00",
-      "data_chegada_iso": "2027-01-09T22:00:00",
+      "navio": "Fernão de Magalhães",
+      "imo": "9603221",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "09/01/2027 15:00",
+      "data_chegada_iso": "2027-01-09T15:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
@@ -652,6 +665,19 @@
       "secao": "Navios Esperados"
     },
     {
+      "navio": "Maersk Chambal",
+      "imo": "9525376",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "12/01/2027 07:00",
+      "data_chegada_iso": "2027-01-12T07:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
       "navio": "Conti Courage",
       "imo": "9293789",
       "agencia": "WILSON SONS",
@@ -670,6 +696,19 @@
       "agencia": "SEATRADE",
       "data_chegada_texto": "14/01/2027 16:00",
       "data_chegada_iso": "2027-01-14T16:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "MSC SAMIA",
+      "imo": "1016707",
+      "agencia": "MSC",
+      "data_chegada_texto": "14/01/2027 18:00",
+      "data_chegada_iso": "2027-01-14T18:00:00",
       "manobra": null,
       "data_manobra": null,
       "data_manobra_iso": null,
@@ -804,6 +843,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "SFS",
+      "situacao": null,
+      "secao": "Navios Esperados"
+    },
+    {
+      "navio": "CMA CGM Veracruz",
+      "imo": "9418377",
+      "agencia": "UNIMAR",
+      "data_chegada_texto": "12/02/2027 08:00",
+      "data_chegada_iso": "2027-02-12T08:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "ITAPOÁ",
       "situacao": null,
       "secao": "Navios Esperados"
     }
