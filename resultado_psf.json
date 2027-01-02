@@ -1,83 +1,18 @@
 {
-  "gerado_em": "2027-01-02T07:28:23.230580",
+  "gerado_em": "2027-01-02T15:01:57.691175",
   "navios": [
-    {
-      "navio": "Global Andes",
-      "imo": "9633032",
-      "agencia": "SEATRADE",
-      "data_chegada_texto": "29/12/2026 10:40",
-      "data_chegada_iso": "2026-12-29T10:40:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "02/01/2027 03:00",
-      "data_manobra_iso": "2027-01-02T03:00:00",
-      "berco": "BARRA 301",
-      "situacao": "Em Andamento",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "San Lorenzo Maersk",
-      "imo": "9622227",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "31/12/2026 05:00",
-      "data_chegada_iso": "2026-12-31T05:00:00",
-      "manobra": "Suspender e Sair",
-      "data_manobra": "02/01/2027 07:30",
-      "data_manobra_iso": "2027-01-02T07:30:00",
-      "berco": "F5 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
     {
       "navio": "Mykonos",
       "imo": "9633410",
       "agencia": "SEAPORT",
       "data_chegada_texto": "27/12/2026 11:30",
       "data_chegada_iso": "2026-12-27T11:30:00",
-      "manobra": "Suspender e Sair",
+      "manobra": "Reposicionamento (Garrou)",
       "data_manobra": "02/01/2027 09:30",
       "data_manobra_iso": "2027-01-02T09:30:00",
-      "berco": "F3 BARRA",
-      "situacao": "A Confirmar",
+      "berco": "F3 F3",
+      "situacao": "Em Andamento",
       "secao": "Movimentações"
-    },
-    {
-      "navio": "Maersk Venezia",
-      "imo": "9344681",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "30/12/2026 19:06",
-      "data_chegada_iso": "2026-12-30T19:06:00",
-      "manobra": "Entrada e Atracação",
-      "data_manobra": "02/01/2027 14:00",
-      "data_manobra_iso": "2027-01-02T14:00:00",
-      "berco": "BARRA 902",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Maersk Ganges",
-      "imo": "9694581",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "31/12/2026 06:45",
-      "data_chegada_iso": "2026-12-31T06:45:00",
-      "manobra": "Desatracação e Saída",
-      "data_manobra": "02/01/2027 14:00",
-      "data_manobra_iso": "2027-01-02T14:00:00",
-      "berco": "902 BARRA",
-      "situacao": "A Confirmar",
-      "secao": "Movimentações"
-    },
-    {
-      "navio": "Maersk San Juan",
-      "imo": "9717204",
-      "agencia": "LACHMANN",
-      "data_chegada_texto": "02/01/2027 17:00",
-      "data_chegada_iso": "2027-01-02T17:00:00",
-      "manobra": "Entrada e Fundeio",
-      "data_manobra": "02/01/2027 17:00",
-      "data_manobra_iso": "2027-01-02T17:00:00",
-      "berco": "BARRA F5",
-      "situacao": "A Confirmar",
-      "secao": "Navios Esperados"
     },
     {
       "navio": "Medi Roma",
@@ -127,7 +62,20 @@
       "manobra": "Desatracação e Fundeio",
       "data_manobra": "02/01/2027 21:15",
       "data_manobra_iso": "2027-01-02T21:15:00",
-      "berco": "101 F3",
+      "berco": "101 F5",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
+      "navio": "Maersk Venezia",
+      "imo": "9344681",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "30/12/2026 19:06",
+      "data_chegada_iso": "2026-12-30T19:06:00",
+      "manobra": "Entrada e Atracação",
+      "data_manobra": "02/01/2027 23:30",
+      "data_manobra_iso": "2027-01-02T23:30:00",
+      "berco": "BARRA 901",
       "situacao": "A Confirmar",
       "secao": "Movimentações"
     },
@@ -145,6 +93,19 @@
       "secao": "Movimentações"
     },
     {
+      "navio": "Maersk Ganges",
+      "imo": "9694581",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "31/12/2026 06:45",
+      "data_chegada_iso": "2026-12-31T06:45:00",
+      "manobra": "Desatracação e Saída",
+      "data_manobra": "02/01/2027 23:45",
+      "data_manobra_iso": "2027-01-02T23:45:00",
+      "berco": "902 BARRA",
+      "situacao": "A Confirmar",
+      "secao": "Movimentações"
+    },
+    {
       "navio": "Pax Mundi",
       "imo": "9690509",
       "agencia": "WILSON SONS",
@@ -154,6 +115,19 @@
       "data_manobra": null,
       "data_manobra_iso": null,
       "berco": "102",
+      "situacao": null,
+      "secao": "Navios Atracados"
+    },
+    {
+      "navio": "Global Andes",
+      "imo": "9633032",
+      "agencia": "SEATRADE",
+      "data_chegada_texto": "29/12/2026 10:40",
+      "data_chegada_iso": "2026-12-29T10:40:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": "301",
       "situacao": null,
       "secao": "Navios Atracados"
     },
@@ -312,6 +286,19 @@
       "berco": "ITAPOÁ",
       "situacao": null,
       "secao": "Navios Fundeados (Barra)"
+    },
+    {
+      "navio": "Maersk San Juan",
+      "imo": "9717204",
+      "agencia": "LACHMANN",
+      "data_chegada_texto": "02/01/2027 17:00",
+      "data_chegada_iso": "2027-01-02T17:00:00",
+      "manobra": null,
+      "data_manobra": null,
+      "data_manobra_iso": null,
+      "berco": null,
+      "situacao": null,
+      "secao": "Navios Esperados"
     },
     {
       "navio": "Wisdom Diva",
